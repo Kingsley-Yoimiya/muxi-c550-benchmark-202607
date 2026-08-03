@@ -1,0 +1,13 @@
+.DS_Store
+*.pyc
+__pycache__/
+*.lock
+*.pid
+advance.lock
+.vscode/
+.idea/
+
+# 跳板/集群密钥与 kubeconfig（不应出现在本包）
+*.pem
+*kubeconfig*
+*vault*

@@ -1,0 +1,7 @@
+total 136
+-rw-r--r-- 1 root root  241 Jul 12 08:36 mccl.60067.2026_07_12_08_35_59.log
+-rw-r--r-- 1 root root  241 Jul 12 08:36 mccl.60071.2026_07_12_08_35_59.log
+-rw-r--r-- 1 root root 1156 Jul 12 08:36 mccl.60073.2026_07_12_08_35_59.log
+-rw-r--r-- 1 root root  916 Jul 12 08:36 mccl.60066.2026_07_12_08_35_59.log
+FILE=/root/mxlog/mccl/mccl.60067.2026_07_12_08_35_59.log
+yushan-muxi-card-screen-128-cp-copy-master-0:60067:60204 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.180<58949> failed : Connection reset by peer

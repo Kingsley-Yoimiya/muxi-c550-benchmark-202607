@@ -1,0 +1,23 @@
+{
+  "run_dir": "results/muxi-mohe/muxi-card-stall-smoke-20260731_195522",
+  "n_cards": 64,
+  "n_cards_with_stall": 1,
+  "total_stall_events": 1,
+  "total_card_sec": 3840.1,
+  "total_ops": 33265465,
+  "lambda_per_card_per_s": 0.0002604121230176449,
+  "lambda_per_card_per_min": 0.015624727381058695,
+  "ops_per_s_median": 8736.0,
+  "p_sync": 2.9809080015756055e-08,
+  "p_sync_one_in_N": 33546825.312000047,
+  "Lambda_cluster_per_s": 0.016666375873129274,
+  "stall_gap_ms_p50_across_hot_cards": 200.54024690762162,
+  "hot_cards_top10": [
+    {
+      "card_id": "yjr-fs64-h14412_dev6",
+      "n_stall_events": 1,
+      "rate_per_min": 0.9999833336111065,
+      "gap_ms_p50": 200.54024690762162
+    }
+  ]
+}

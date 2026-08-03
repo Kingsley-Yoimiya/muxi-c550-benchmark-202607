@@ -1,0 +1,10 @@
+---- 2026-07-17T11:08:16+08:00 ----
+/Users/yinjinrun/random-thing/logs/muxi-ib-rerun-20260717_103913/advance_one.sh: line 20: flock: command not found
+busy
+---- 2026-07-17T11:08:36+08:00 ----
+w8 ok=? fail=? alive=?
+FIRE w=8 port=29711
+Error from server (NotFound): pods "yinjinrun-cs512-master-0" not found
+FIRE scale=8 nnodes=1 port=29711 out=/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-rerun-20260717_103913/scale_8.jsonl
+  fired node_rank=0 pod=yinjinrun-cs512-20260716-221823-master-0 -> 1723 /tmp/run_nccl_scale_8_node_0.sh STARTED 28212 28197 bash -lc setsid nohup bash /tmp/run_nccl_scale_8_node_0.sh </dev/null >/dev/null 2>&1 & echo STARTED $!; sleep 2; pgrep -af torchrun | head -3 28216 /opt/conda/bin/python3.12 /opt/conda/bin/torchrun --nnodes=1 --node_rank=0 --nproc_per_node=8 --master_addr=10.120.19.4 --master_port=29711 /tmp/nccl_torch_bench.py --ops all_reduce --sizes 256M --out /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-rerun-20260717_103913/scale_8.jsonl 
+FIRE_DONE scale=8

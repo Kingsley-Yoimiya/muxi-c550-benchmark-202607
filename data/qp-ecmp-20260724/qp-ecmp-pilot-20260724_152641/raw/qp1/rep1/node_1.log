@@ -1,0 +1,1110 @@
+W0724 15:28:33.234000 3549 site-packages/torch/distributed/run.py:792] 
+W0724 15:28:33.234000 3549 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 15:28:33.234000 3549 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 15:28:33.234000 3549 site-packages/torch/distributed/run.py:792] *****************************************
+GPU_MAPPING rank=12 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=11 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=8 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=15 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=14 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=10 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unsetGPU_MAPPING rank=9 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+
+GPU_MAPPING rank=13 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-0:3614:3614 [1] MCCL INFO /root/mxlog/mccl/mccl.3614.2026_07_24_15_28_46.log
+muxi-eval-copy-worker-0:3614:3614 [1] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3614:3614 [1] MCCL INFO Bootstrap : Using eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3614:3614 [1] MCCL INFO NUMA auto balancing enabled which can lead to variability in the MCCL performance! Disable by "sudo sysctl kernel.numa_balancing=0"
+muxi-eval-copy-worker-0:3618:3618 [5] MCCL INFO /root/mxlog/mccl/mccl.3618.2026_07_24_15_28_46.log
+muxi-eval-copy-worker-0:3618:3618 [5] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3620:3620 [7] MCCL INFO /root/mxlog/mccl/mccl.3620.2026_07_24_15_28_46.log
+muxi-eval-copy-worker-0:3620:3620 [7] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3617:3617 [4] MCCL INFO /root/mxlog/mccl/mccl.3617.2026_07_24_15_28_46.log
+muxi-eval-copy-worker-0:3616:3616 [3] MCCL INFO /root/mxlog/mccl/mccl.3616.2026_07_24_15_28_46.log
+muxi-eval-copy-worker-0:3617:3617 [4] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3616:3616 [3] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3619:3619 [6] MCCL INFO /root/mxlog/mccl/mccl.3619.2026_07_24_15_28_46.log
+muxi-eval-copy-worker-0:3619:3619 [6] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3613:3613 [0] MCCL INFO /root/mxlog/mccl/mccl.3613.2026_07_24_15_28_46.log
+muxi-eval-copy-worker-0:3613:3613 [0] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3615:3615 [2] MCCL INFO /root/mxlog/mccl/mccl.3615.2026_07_24_15_28_46.log
+muxi-eval-copy-worker-0:3615:3615 [2] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3618:3618 [5] MCCL INFO Bootstrap : Using eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3618:3618 [5] MCCL INFO NUMA auto balancing enabled which can lead to variability in the MCCL performance! Disable by "sudo sysctl kernel.numa_balancing=0"
+muxi-eval-copy-worker-0:3620:3620 [7] MCCL INFO Bootstrap : Using eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3620:3620 [7] MCCL INFO NUMA auto balancing enabled which can lead to variability in the MCCL performance! Disable by "sudo sysctl kernel.numa_balancing=0"
+muxi-eval-copy-worker-0:3619:3619 [6] MCCL INFO Bootstrap : Using eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3616:3616 [3] MCCL INFO Bootstrap : Using eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3613:3613 [0] MCCL INFO Bootstrap : Using eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3617:3617 [4] MCCL INFO Bootstrap : Using eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3615:3615 [2] MCCL INFO Bootstrap : Using eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3619:3619 [6] MCCL INFO NUMA auto balancing enabled which can lead to variability in the MCCL performance! Disable by "sudo sysctl kernel.numa_balancing=0"
+muxi-eval-copy-worker-0:3616:3616 [3] MCCL INFO NUMA auto balancing enabled which can lead to variability in the MCCL performance! Disable by "sudo sysctl kernel.numa_balancing=0"
+muxi-eval-copy-worker-0:3613:3613 [0] MCCL INFO NUMA auto balancing enabled which can lead to variability in the MCCL performance! Disable by "sudo sysctl kernel.numa_balancing=0"
+muxi-eval-copy-worker-0:3617:3617 [4] MCCL INFO NUMA auto balancing enabled which can lead to variability in the MCCL performance! Disable by "sudo sysctl kernel.numa_balancing=0"
+muxi-eval-copy-worker-0:3615:3615 [2] MCCL INFO NUMA auto balancing enabled which can lead to variability in the MCCL performance! Disable by "sudo sysctl kernel.numa_balancing=0"
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO Using network IB
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO comm=0x56167dcb4900, lastStream is initialized
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO Using network IB
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO comm=0x557b3b189fe0, lastStream is initialized
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO Using network IB
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO comm=0x5573faed26f0, lastStream is initialized
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO Using network IB
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO comm=0x562bb9d27500, lastStream is initialized
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO Using network IB
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO comm=0x5610a32019a0, lastStream is initialized
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO Using network IB
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO Using network IB
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.21.180<0>
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO Using network IB
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO comm=0x5572a82831b0, lastStream is initialized
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO comm=0x55fbdb1739d0, lastStream is initialized
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO comm=0x562311ceac50, lastStream is initialized
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO RAS client listening socket at ::1<28028>
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO RAS client listening socket at ::1<28028>
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO RAS client listening socket at ::1<28028>
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO RAS client listening socket at ::1<28028>
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO RAS client listening socket at ::1<28028>
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO RAS client listening socket at ::1<28028>
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO RAS client listening socket at ::1<28028>
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO RAS client listening socket at ::1<28028>
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO rank 15 cudeDev 7, local 6 socket 6 peer -1, fabricId 0 index 0 directLinkGroup 0 totalGpu 0, switchId 0
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO type:0, uuid: local 0x26b81326, remote 0xd54f50f9 0x0, topology 3, isa: 10.4
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO rank 9 cudeDev 1, local 0 socket 0 peer -1, fabricId 0 index 0 directLinkGroup 0 totalGpu 0, switchId 0
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO rank 8 cudeDev 0, local 1 socket 1 peer -1, fabricId 0 index 0 directLinkGroup 0 totalGpu 0, switchId 0
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO type:0, uuid: local 0x26b81326, remote 0xd54f50f9 0x0, topology 3, isa: 10.4
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO type:0, uuid: local 0x26b81326, remote 0xd54f50f9 0x0, topology 3, isa: 10.4
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO rank 14 cudeDev 6, local 7 socket 7 peer -1, fabricId 0 index 0 directLinkGroup 0 totalGpu 0, switchId 0
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO type:0, uuid: local 0x26b81326, remote 0xd54f50f9 0x0, topology 3, isa: 10.4
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO rank 13 cudeDev 5, local 4 socket 4 peer -1, fabricId 0 index 0 directLinkGroup 0 totalGpu 0, switchId 0
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO type:0, uuid: local 0x26b81326, remote 0xd54f50f9 0x0, topology 3, isa: 10.4
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO rank 12 cudeDev 4, local 5 socket 5 peer -1, fabricId 0 index 0 directLinkGroup 0 totalGpu 0, switchId 0
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO type:0, uuid: local 0x26b81326, remote 0xd54f50f9 0x0, topology 3, isa: 10.4
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO rank 10 cudeDev 2, local 3 socket 3 peer -1, fabricId 0 index 0 directLinkGroup 0 totalGpu 0, switchId 0
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO type:0, uuid: local 0x26b81326, remote 0xd54f50f9 0x0, topology 3, isa: 10.4
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO rank 11 cudeDev 3, local 2 socket 2 peer -1, fabricId 0 index 0 directLinkGroup 0 totalGpu 0, switchId 0
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO type:0, uuid: local 0x26b81326, remote 0xd54f50f9 0x0, topology 3, isa: 10.4
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO MCCL_ENABLE_VSWITCH set by environment to 1.
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO MCCL_ENABLE_VSWITCH set by environment to 1.
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO MCCL_ENABLE_VSWITCH set by environment to 1.
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO MCCL_ENABLE_VSWITCH set by environment to 1.
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO MCCL_ENABLE_VSWITCH set by environment to 1.
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO MCCL_ENABLE_VSWITCH set by environment to 1.
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO MCCL_ENABLE_VSWITCH set by environment to 1.
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO MCCL_ENABLE_VSWITCH set by environment to 1.
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO Setting affinity for GPU 0 to ffff,00000000,00000000,00000000,0000ffff
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO Setting affinity for GPU 6 to ffff,00000000,00000000,00000000,0000ffff,00000000,00000000,00000000
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO Setting affinity for GPU 7 to ffff,00000000,00000000,00000000,0000ffff,00000000,00000000,00000000
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO Setting affinity for GPU 3 to ffff,00000000,00000000,00000000,0000ffff,00000000
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO Setting affinity for GPU 5 to ffff,00000000,00000000,00000000,0000ffff,00000000,00000000
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO Setting affinity for GPU 2 to ffff,00000000,00000000,00000000,0000ffff,00000000
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO Setting affinity for GPU 1 to ffff,00000000,00000000,00000000,0000ffff
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO Setting affinity for GPU 4 to ffff,00000000,00000000,00000000,0000ffff,00000000,00000000
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO Disabling clique-based kernels due to topology (ignore with CLIQUE_IGNORE_TOPO)
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO Clique kernels disabled
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO MCCL_PCIE_BUFFER_MODE set by environment to 0.
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO MCCL pcie buffer mode 0, rcCount 4, nodeType 0x0, minAp 104
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO Disabling clique-based kernels due to topology (ignore with CLIQUE_IGNORE_TOPO)
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO Clique kernels disabled
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO MCCL_PCIE_BUFFER_MODE set by environment to 0.
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO MCCL pcie buffer mode 0, rcCount 4, nodeType 0x0, minAp 104
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO Disabling clique-based kernels due to topology (ignore with CLIQUE_IGNORE_TOPO)
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO Clique kernels disabled
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO MCCL_PCIE_BUFFER_MODE set by environment to 0.
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO MCCL pcie buffer mode 0, rcCount 4, nodeType 0x0, minAp 104
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO Disabling clique-based kernels due to topology (ignore with CLIQUE_IGNORE_TOPO)
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO Clique kernels disabled
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO MCCL_PCIE_BUFFER_MODE set by environment to 0.
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO MCCL pcie buffer mode 0, rcCount 4, nodeType 0x0, minAp 104
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO Disabling clique-based kernels due to topology (ignore with CLIQUE_IGNORE_TOPO)
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO Clique kernels disabled
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO MCCL_PCIE_BUFFER_MODE set by environment to 0.
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO MCCL pcie buffer mode 0, rcCount 4, nodeType 0x0, minAp 104
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO Disabling clique-based kernels due to topology (ignore with CLIQUE_IGNORE_TOPO)
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO Clique kernels disabled
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO MCCL_PCIE_BUFFER_MODE set by environment to 0.
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO MCCL pcie buffer mode 0, rcCount 4, nodeType 0x0, minAp 104
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO Disabling clique-based kernels due to topology (ignore with CLIQUE_IGNORE_TOPO)
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO Clique kernels disabled
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO MCCL_PCIE_BUFFER_MODE set by environment to 0.
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO MCCL pcie buffer mode 0, rcCount 4, nodeType 0x0, minAp 104
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO Disabling clique-based kernels due to topology (ignore with CLIQUE_IGNORE_TOPO)
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO Clique kernels disabled
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO MCCL_PCIE_BUFFER_MODE set by environment to 0.
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO MCCL pcie buffer mode 0, rcCount 4, nodeType 0x0, minAp 104
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO Trees [0] 10/-1/-1->9->8 [1] -1/-1/-1->9->15 [2] 11/-1/-1->9->14 [3] 12/-1/-1->9->11 [4] 10/-1/-1->9->8 [5] -1/-1/-1->9->15 [6] 11/-1/-1->9->14 [7] 12/-1/-1->9->11 [8] 10/-1/-1->9->8 [9] -1/-1/-1->9->15 [10] 11/-1/-1->9->14 [11] 12/-1/-1->9->11 [12] 10/-1/-1->9->8 [13] -1/-1/-1->9->15 [14] 11/-1/-1->9->14 [15] 12/-1/-1->9->11 [16] 10/-1/-1->9->8 [17] -1/-1/-1->9->15 [18] 11/-1/-1->9->14 [19] 12/-1/-1->9->11 [20] 10/-1/-1->9->8 [21] -1/-1/-1->9->15 [22] 11/-1/-1->9->14 [23] 12/-1/-1->9->11 [24] 10/-1/-1->9->8 [25] -1/-1/-1->9->15 [26] 11/-1/-1->9->14 [27] 12/-1/-1->9->11 [28] 10/-1/-1->9->8 [29] -1/-1/-1->9->15 [30] 11/-1/-1->9->14 [31] 12/-1/-1->9->11 comm 0x557b3b189fe0 nRanks 16 busId 26000
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO P2P Chunksize set to 131072
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO disable groupWriteback
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO Trees [0] 11/-1/-1->10->9 [1] 12/-1/-1->10->11 [2] 14/-1/-1->10->8 [3] 13/-1/-1->10->14 [4] 11/-1/-1->10->9 [5] 12/-1/-1->10->11 [6] 14/-1/-1->10->8 [7] 13/-1/-1->10->14 [8] 11/-1/-1->10->9 [9] 12/-1/-1->10->11 [10] 14/-1/-1->10->8 [11] 13/-1/-1->10->14 [12] 11/-1/-1->10->9 [13] 12/-1/-1->10->11 [14] 14/-1/-1->10->8 [15] 13/-1/-1->10->14 [16] 11/-1/-1->10->9 [17] 12/-1/-1->10->11 [18] 14/-1/-1->10->8 [19] 13/-1/-1->10->14 [20] 11/-1/-1->10->9 [21] 12/-1/-1->10->11 [22] 14/-1/-1->10->8 [23] 13/-1/-1->10->14 [24] 11/-1/-1->10->9 [25] 12/-1/-1->10->11 [26] 14/-1/-1->10->8 [27] 13/-1/-1->10->14 [28] 11/-1/-1->10->9 [29] 12/-1/-1->10->11 [30] 14/-1/-1->10->8 [31] 13/-1/-1->10->14 comm 0x5610a32019a0 nRanks 16 busId 63000
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO P2P Chunksize set to 131072
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO disable groupWriteback
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO Trees [0] 15/-1/-1->14->13 [1] 8/-1/-1->14->12 [2] 9/-1/-1->14->10 [3] 10/-1/-1->14->15 [4] 15/-1/-1->14->13 [5] 8/-1/-1->14->12 [6] 9/-1/-1->14->10 [7] 10/-1/-1->14->15 [8] 15/-1/-1->14->13 [9] 8/-1/-1->14->12 [10] 9/-1/-1->14->10 [11] 10/-1/-1->14->15 [12] 15/-1/-1->14->13 [13] 8/-1/-1->14->12 [14] 9/-1/-1->14->10 [15] 10/-1/-1->14->15 [16] 15/-1/-1->14->13 [17] 8/-1/-1->14->12 [18] 9/-1/-1->14->10 [19] 10/-1/-1->14->15 [20] 15/-1/-1->14->13 [21] 8/-1/-1->14->12 [22] 9/-1/-1->14->10 [23] 10/-1/-1->14->15 [24] 15/-1/-1->14->13 [25] 8/-1/-1->14->12 [26] 9/-1/-1->14->10 [27] 10/-1/-1->14->15 [28] 15/-1/-1->14->13 [29] 8/-1/-1->14->12 [30] 9/-1/-1->14->10 [31] 10/-1/-1->14->15 comm 0x56167dcb4900 nRanks 16 busId e3000
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO Trees [0] -1/-1/-1->15->14 [1] 9/-1/-1->15->13 [2] 8/-1/-1->15->12 [3] 14/-1/-1->15->7 [4] -1/-1/-1->15->14 [5] 9/-1/-1->15->13 [6] 8/-1/-1->15->12 [7] 14/7/-1->15->-1 [8] -1/-1/-1->15->14 [9] 9/-1/-1->15->13 [10] 8/-1/-1->15->12 [11] 14/-1/-1->15->7 [12] -1/-1/-1->15->14 [13] 9/-1/-1->15->13 [14] 8/-1/-1->15->12 [15] 14/7/-1->15->-1 [16] -1/-1/-1->15->14 [17] 9/-1/-1->15->13 [18] 8/-1/-1->15->12 [19] 14/-1/-1->15->7 [20] -1/-1/-1->15->14 [21] 9/-1/-1->15->13 [22] 8/-1/-1->15->12 [23] 14/7/-1->15->-1 [24] -1/-1/-1->15->14 [25] 9/-1/-1->15->13 [26] 8/-1/-1->15->12 [27] 14/-1/-1->15->7 [28] -1/-1/-1->15->14 [29] 9/-1/-1->15->13 [30] 8/-1/-1->15->12 [31] 14/7/-1->15->-1 comm 0x55fbdb1739d0 nRanks 16 busId e4000
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO Trees [0] 14/-1/-1->13->12 [1] 15/-1/-1->13->8 [2] 12/-1/-1->13->5 [3] 8/-1/-1->13->10 [4] 14/-1/-1->13->12 [5] 15/-1/-1->13->8 [6] 12/5/-1->13->-1 [7] 8/-1/-1->13->10 [8] 14/-1/-1->13->12 [9] 15/-1/-1->13->8 [10] 12/-1/-1->13->5 [11] 8/-1/-1->13->10 [12] 14/-1/-1->13->12 [13] 15/-1/-1->13->8 [14] 12/5/-1->13->-1 [15] 8/-1/-1->13->10 [16] 14/-1/-1->13->12 [17] 15/-1/-1->13->8 [18] 12/-1/-1->13->5 [19] 8/-1/-1->13->10 [20] 14/-1/-1->13->12 [21] 15/-1/-1->13->8 [22] 12/5/-1->13->-1 [23] 8/-1/-1->13->10 [24] 14/-1/-1->13->12 [25] 15/-1/-1->13->8 [26] 12/-1/-1->13->5 [27] 8/-1/-1->13->10 [28] 14/-1/-1->13->12 [29] 15/-1/-1->13->8 [30] 12/5/-1->13->-1 [31] 8/-1/-1->13->10 comm 0x562311ceac50 nRanks 16 busId a4000
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO Trees [0] 12/-1/-1->11->10 [1] 10/-1/-1->11->3 [2] -1/-1/-1->11->9 [3] 9/-1/-1->11->8 [4] 12/-1/-1->11->10 [5] 10/3/-1->11->-1 [6] -1/-1/-1->11->9 [7] 9/-1/-1->11->8 [8] 12/-1/-1->11->10 [9] 10/-1/-1->11->3 [10] -1/-1/-1->11->9 [11] 9/-1/-1->11->8 [12] 12/-1/-1->11->10 [13] 10/3/-1->11->-1 [14] -1/-1/-1->11->9 [15] 9/-1/-1->11->8 [16] 12/-1/-1->11->10 [17] 10/-1/-1->11->3 [18] -1/-1/-1->11->9 [19] 9/-1/-1->11->8 [20] 12/-1/-1->11->10 [21] 10/3/-1->11->-1 [22] -1/-1/-1->11->9 [23] 9/-1/-1->11->8 [24] 12/-1/-1->11->10 [25] 10/-1/-1->11->3 [26] -1/-1/-1->11->9 [27] 9/-1/-1->11->8 [28] 12/-1/-1->11->10 [29] 10/3/-1->11->-1 [30] -1/-1/-1->11->9 [31] 9/-1/-1->11->8 comm 0x5573faed26f0 nRanks 16 busId 66000
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO P2P Chunksize set to 131072
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO P2P Chunksize set to 131072
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO disable groupWriteback
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO P2P Chunksize set to 131072
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO P2P Chunksize set to 131072
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO disable groupWriteback
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO disable groupWriteback
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO Trees [0] 13/-1/-1->12->11 [1] 14/-1/-1->12->10 [2] 15/-1/-1->12->13 [3] -1/-1/-1->12->9 [4] 13/-1/-1->12->11 [5] 14/-1/-1->12->10 [6] 15/-1/-1->12->13 [7] -1/-1/-1->12->9 [8] 13/-1/-1->12->11 [9] 14/-1/-1->12->10 [10] 15/-1/-1->12->13 [11] -1/-1/-1->12->9 [12] 13/-1/-1->12->11 [13] 14/-1/-1->12->10 [14] 15/-1/-1->12->13 [15] -1/-1/-1->12->9 [16] 13/-1/-1->12->11 [17] 14/-1/-1->12->10 [18] 15/-1/-1->12->13 [19] -1/-1/-1->12->9 [20] 13/-1/-1->12->11 [21] 14/-1/-1->12->10 [22] 15/-1/-1->12->13 [23] -1/-1/-1->12->9 [24] 13/-1/-1->12->11 [25] 14/-1/-1->12->10 [26] 15/-1/-1->12->13 [27] -1/-1/-1->12->9 [28] 13/-1/-1->12->11 [29] 14/-1/-1->12->10 [30] 15/-1/-1->12->13 [31] -1/-1/-1->12->9 comm 0x562bb9d27500 nRanks 16 busId a3000
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO disable groupWriteback
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO P2P Chunksize set to 131072
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO disable groupWriteback
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO Trees [0] 9/-1/-1->8->0 [1] 13/-1/-1->8->14 [2] 10/-1/-1->8->15 [3] 11/-1/-1->8->13 [4] 9/0/-1->8->-1 [5] 13/-1/-1->8->14 [6] 10/-1/-1->8->15 [7] 11/-1/-1->8->13 [8] 9/-1/-1->8->0 [9] 13/-1/-1->8->14 [10] 10/-1/-1->8->15 [11] 11/-1/-1->8->13 [12] 9/0/-1->8->-1 [13] 13/-1/-1->8->14 [14] 10/-1/-1->8->15 [15] 11/-1/-1->8->13 [16] 9/-1/-1->8->0 [17] 13/-1/-1->8->14 [18] 10/-1/-1->8->15 [19] 11/-1/-1->8->13 [20] 9/0/-1->8->-1 [21] 13/-1/-1->8->14 [22] 10/-1/-1->8->15 [23] 11/-1/-1->8->13 [24] 9/-1/-1->8->0 [25] 13/-1/-1->8->14 [26] 10/-1/-1->8->15 [27] 11/-1/-1->8->13 [28] 9/0/-1->8->-1 [29] 13/-1/-1->8->14 [30] 10/-1/-1->8->15 [31] 11/-1/-1->8->13 comm 0x5572a82831b0 nRanks 16 busId 23000
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO P2P Chunksize set to 131072
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO disable groupWriteback
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO threadThresholds 8/8/64 | 8/8/64 | 256 | 256
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO 32 coll channels, 32 p2p channels, 4 p2p channels per peer
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO threadThresholds 8/8/64 | 8/8/64 | 256 | 256
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO 32 coll channels, 32 p2p channels, 4 p2p channels per peer
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO threadThresholds 8/8/64 | 8/8/64 | 256 | 256
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO 32 coll channels, 32 p2p channels, 4 p2p channels per peer
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO threadThresholds 8/8/64 | 8/8/64 | 256 | 256
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO 32 coll channels, 32 p2p channels, 4 p2p channels per peer
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO threadThresholds 8/8/64 | 8/8/64 | 256 | 256
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO 32 coll channels, 32 p2p channels, 4 p2p channels per peer
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO threadThresholds 8/8/64 | 8/8/64 | 256 | 256
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO 32 coll channels, 32 p2p channels, 4 p2p channels per peer
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO threadThresholds 8/8/64 | 8/8/64 | 256 | 256
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO 32 coll channels, 32 p2p channels, 4 p2p channels per peer
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO threadThresholds 8/8/64 | 8/8/64 | 256 | 256
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO 32 coll channels, 32 p2p channels, 4 p2p channels per peer
+muxi-eval-copy-worker-0:3618:3717 [5] MCCL INFO comm 0x562311ceac50 rank 13 nranks 16 macaDev 5 busId a4000 localSize 0 used 67724896 bytes - Init COMPLETE
+muxi-eval-copy-worker-0:3616:3722 [3] MCCL INFO comm 0x5573faed26f0 rank 11 nranks 16 macaDev 3 busId 66000 localSize 0 used 67724896 bytes - Init COMPLETE
+muxi-eval-copy-worker-0:3620:3719 [7] MCCL INFO comm 0x55fbdb1739d0 rank 15 nranks 16 macaDev 7 busId e4000 localSize 0 used 67724896 bytes - Init COMPLETE
+muxi-eval-copy-worker-0:3614:3715 [1] MCCL INFO comm 0x557b3b189fe0 rank 9 nranks 16 macaDev 1 busId 26000 localSize 0 used 67724896 bytes - Init COMPLETE
+muxi-eval-copy-worker-0:3619:3721 [6] MCCL INFO comm 0x56167dcb4900 rank 14 nranks 16 macaDev 6 busId e3000 localSize 0 used 67724896 bytes - Init COMPLETE
+muxi-eval-copy-worker-0:3615:3720 [2] MCCL INFO comm 0x5610a32019a0 rank 10 nranks 16 macaDev 2 busId 63000 localSize 0 used 67724896 bytes - Init COMPLETE
+muxi-eval-copy-worker-0:3617:3718 [4] MCCL INFO comm 0x562bb9d27500 rank 12 nranks 16 macaDev 4 busId a3000 localSize 0 used 67724896 bytes - Init COMPLETE
+muxi-eval-copy-worker-0:3613:3716 [0] MCCL INFO comm 0x5572a82831b0 rank 8 nranks 16 macaDev 0 busId 23000 localSize 0 used 67724896 bytes - Init COMPLETE
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 01/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 05/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 02/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 09/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 13/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 06/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 17/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 10/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 21/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 14/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 25/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 18/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 29/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 01/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 22/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 26/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 30/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 05/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 02/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 09/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 06/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 13/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 10/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 17/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 14/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 21/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 18/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 25/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 22/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 29/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 26/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 30/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 03/0 : 9[26000] -> 13[a4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 07/0 : 9[26000] -> 13[a4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 03/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 11/0 : 9[26000] -> 13[a4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 07/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 15/0 : 9[26000] -> 13[a4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 11/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 19/0 : 9[26000] -> 13[a4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 15/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 23/0 : 9[26000] -> 13[a4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 19/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 27/0 : 9[26000] -> 13[a4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 23/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 31/0 : 9[26000] -> 13[a4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 27/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 31/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 03/0 : 10[63000] -> 15[e4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 07/0 : 10[63000] -> 15[e4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 11/0 : 10[63000] -> 15[e4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 15/0 : 10[63000] -> 15[e4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 02/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 19/0 : 10[63000] -> 15[e4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 06/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 23/0 : 10[63000] -> 15[e4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 10/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 27/0 : 10[63000] -> 15[e4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 14/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 31/0 : 10[63000] -> 15[e4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 18/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 22/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 26/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 30/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 01/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 05/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 09/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 13/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 17/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 21/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 25/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 29/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 02/0 : 5[a4000] -> 12[a3000] [receive] via NET/IB/2/GDRDMA comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 06/0 : 5[a4000] -> 12[a3000] [receive] via NET/IB/2/GDRDMA comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 10/0 : 5[a4000] -> 12[a3000] [receive] via NET/IB/2/GDRDMA comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 14/0 : 5[a4000] -> 12[a3000] [receive] via NET/IB/2/GDRDMA comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 18/0 : 5[a4000] -> 12[a3000] [receive] via NET/IB/2/GDRDMA comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 22/0 : 5[a4000] -> 12[a3000] [receive] via NET/IB/2/GDRDMA comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 26/0 : 5[a4000] -> 12[a3000] [receive] via NET/IB/2/GDRDMA comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 30/0 : 5[a4000] -> 12[a3000] [receive] via NET/IB/2/GDRDMA comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 02/0 : 13[a4000] -> 4[a3000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 06/0 : 13[a4000] -> 4[a3000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 10/0 : 13[a4000] -> 4[a3000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 14/0 : 13[a4000] -> 4[a3000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 18/0 : 13[a4000] -> 4[a3000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 22/0 : 13[a4000] -> 4[a3000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 26/0 : 13[a4000] -> 4[a3000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 30/0 : 13[a4000] -> 4[a3000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 01/0 : 3[66000] -> 10[63000] [receive] via NET/IB/1/GDRDMA comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 05/0 : 3[66000] -> 10[63000] [receive] via NET/IB/1/GDRDMA comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 09/0 : 3[66000] -> 10[63000] [receive] via NET/IB/1/GDRDMA comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 01/0 : 9[26000] -> 15[e4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 13/0 : 3[66000] -> 10[63000] [receive] via NET/IB/1/GDRDMA comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 05/0 : 9[26000] -> 15[e4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 17/0 : 3[66000] -> 10[63000] [receive] via NET/IB/1/GDRDMA comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 21/0 : 3[66000] -> 10[63000] [receive] via NET/IB/1/GDRDMA comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 09/0 : 9[26000] -> 15[e4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 25/0 : 3[66000] -> 10[63000] [receive] via NET/IB/1/GDRDMA comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 03/0 : 7[e4000] -> 14[e3000] [receive] via NET/IB/3/GDRDMA comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 29/0 : 3[66000] -> 10[63000] [receive] via NET/IB/1/GDRDMA comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 07/0 : 7[e4000] -> 14[e3000] [receive] via NET/IB/3/GDRDMA comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 13/0 : 9[26000] -> 15[e4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 11/0 : 7[e4000] -> 14[e3000] [receive] via NET/IB/3/GDRDMA comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 15/0 : 7[e4000] -> 14[e3000] [receive] via NET/IB/3/GDRDMA comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 17/0 : 9[26000] -> 15[e4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 19/0 : 7[e4000] -> 14[e3000] [receive] via NET/IB/3/GDRDMA comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 00/0 : 1[26000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO MCCL_IB_QPS_PER_CONNECTION set by environment to 1.
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 23/0 : 7[e4000] -> 14[e3000] [receive] via NET/IB/3/GDRDMA comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 04/0 : 1[26000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 27/0 : 7[e4000] -> 14[e3000] [receive] via NET/IB/3/GDRDMA comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 21/0 : 9[26000] -> 15[e4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 08/0 : 1[26000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 31/0 : 7[e4000] -> 14[e3000] [receive] via NET/IB/3/GDRDMA comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 12/0 : 1[26000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 25/0 : 9[26000] -> 15[e4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 16/0 : 1[26000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO MCCL_IB_GID_INDEX set by environment to 5.
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 20/0 : 1[26000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 24/0 : 1[26000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 29/0 : 9[26000] -> 15[e4000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 28/0 : 1[26000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 00/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 04/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 08/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 12/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO MCCL_IB_GID_INDEX set by environment to 5.
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO MCCL_IB_QPS_PER_CONNECTION set by environment to 1.
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 16/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:3792 [2] MCCL INFO MCCL_IB_TC set by environment to 128.
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 20/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 24/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Channel 28/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 00/0 : 9[26000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 04/0 : 9[26000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 08/0 : 9[26000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 12/0 : 9[26000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 16/0 : 9[26000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 20/0 : 9[26000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 24/0 : 9[26000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 28/0 : 9[26000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 03/0 : 15[e4000] -> 6[e3000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 07/0 : 15[e4000] -> 6[e3000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 11/0 : 15[e4000] -> 6[e3000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 15/0 : 15[e4000] -> 6[e3000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 19/0 : 15[e4000] -> 6[e3000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 23/0 : 15[e4000] -> 6[e3000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 27/0 : 15[e4000] -> 6[e3000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 31/0 : 15[e4000] -> 6[e3000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO MCCL_IB_QPS_PER_CONNECTION set by environment to 1.
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO MCCL_IB_GID_INDEX set by environment to 5.
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO MCCL_IB_GID_INDEX set by environment to 5.
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO MCCL_IB_QPS_PER_CONNECTION set by environment to 1.
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO MCCL_IB_TC set by environment to 128.
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 03/0 : 13[a4000] -> 11[66000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 07/0 : 13[a4000] -> 11[66000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 11/0 : 13[a4000] -> 11[66000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 15/0 : 13[a4000] -> 11[66000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 19/0 : 13[a4000] -> 11[66000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 23/0 : 13[a4000] -> 11[66000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 01/0 : 11[66000] -> 2[63000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 27/0 : 13[a4000] -> 11[66000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 05/0 : 11[66000] -> 2[63000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 09/0 : 11[66000] -> 2[63000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 13/0 : 11[66000] -> 2[63000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 31/0 : 13[a4000] -> 11[66000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 17/0 : 11[66000] -> 2[63000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 21/0 : 11[66000] -> 2[63000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 25/0 : 11[66000] -> 2[63000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 29/0 : 11[66000] -> 2[63000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO MCCL_IB_QPS_PER_CONNECTION set by environment to 1.
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO MCCL_IB_GID_INDEX set by environment to 5.
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 01/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 05/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 09/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 01/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 13/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 17/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 05/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 21/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 09/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 25/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 13/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 29/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 17/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 21/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 25/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 29/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO MCCL_IB_GID_INDEX set by environment to 5.
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO MCCL_IB_QPS_PER_CONNECTION set by environment to 1.
+muxi-eval-copy-worker-0:3617:3793 [4] MCCL INFO MCCL_IB_TC set by environment to 128.
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 03/0 : 11[66000] -> 8[23000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 07/0 : 11[66000] -> 8[23000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 11/0 : 11[66000] -> 8[23000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 15/0 : 11[66000] -> 8[23000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 19/0 : 11[66000] -> 8[23000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 23/0 : 11[66000] -> 8[23000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 27/0 : 11[66000] -> 8[23000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 31/0 : 11[66000] -> 8[23000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3614:3794 [1] MCCL INFO MCCL_IB_QPS_PER_CONNECTION set by environment to 1.
+muxi-eval-copy-worker-0:3614:3794 [1] MCCL INFO MCCL_IB_GID_INDEX set by environment to 5.
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO MCCL_IB_GID_INDEX set by environment to 5.
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO MCCL_IB_QPS_PER_CONNECTION set by environment to 1.
+muxi-eval-copy-worker-0:3619:3788 [6] MCCL INFO MCCL_IB_TC set by environment to 128.
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 03/0 : 12[a3000] -> 9[26000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 07/0 : 12[a3000] -> 9[26000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 11/0 : 12[a3000] -> 9[26000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 15/0 : 12[a3000] -> 9[26000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 19/0 : 12[a3000] -> 9[26000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 23/0 : 12[a3000] -> 9[26000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 27/0 : 12[a3000] -> 9[26000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 31/0 : 12[a3000] -> 9[26000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 01/0 : 14[e3000] -> 11[66000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 05/0 : 14[e3000] -> 11[66000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 09/0 : 14[e3000] -> 11[66000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 13/0 : 14[e3000] -> 11[66000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 17/0 : 14[e3000] -> 11[66000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 21/0 : 14[e3000] -> 11[66000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 25/0 : 14[e3000] -> 11[66000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 29/0 : 14[e3000] -> 11[66000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 02/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 06/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 10/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 14/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 18/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 22/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 26/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 30/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 03/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 07/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 11/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 15/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 19/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 23/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 27/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 02/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 31/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 06/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 10/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 14/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 18/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 22/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 26/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 30/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 02/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 06/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 10/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 14/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 18/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 22/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 26/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 30/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 00/0 : 14[e3000] -> 13[a4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 04/0 : 14[e3000] -> 13[a4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 00/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 08/0 : 14[e3000] -> 13[a4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 12/0 : 14[e3000] -> 13[a4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 04/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 00/0 : 12[a3000] -> 11[66000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 16/0 : 14[e3000] -> 13[a4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 04/0 : 12[a3000] -> 11[66000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 08/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 20/0 : 14[e3000] -> 13[a4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 08/0 : 12[a3000] -> 11[66000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 12/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 24/0 : 14[e3000] -> 13[a4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 12/0 : 12[a3000] -> 11[66000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 16/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 16/0 : 12[a3000] -> 11[66000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Channel 28/0 : 14[e3000] -> 13[a4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 20/0 : 12[a3000] -> 11[66000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 20/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 24/0 : 12[a3000] -> 11[66000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 24/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Channel 28/0 : 12[a3000] -> 11[66000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Channel 28/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 00/0 : 10[63000] -> 9[26000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 02/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 04/0 : 10[63000] -> 9[26000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 06/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 08/0 : 10[63000] -> 9[26000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 12/0 : 10[63000] -> 9[26000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 10/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 16/0 : 10[63000] -> 9[26000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 14/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 20/0 : 10[63000] -> 9[26000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 18/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 00/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 24/0 : 10[63000] -> 9[26000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 04/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Channel 28/0 : 10[63000] -> 9[26000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 22/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 00/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 08/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 26/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 04/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 12/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 08/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Channel 30/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 16/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 12/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 20/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 16/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 24/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 20/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Channel 28/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 24/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Channel 28/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3613:4539 [0] MCCL INFO Connected all rings comm 0x5572a82831b0 nRanks 16 busId 23000
+muxi-eval-copy-worker-0:3620:4493 [7] MCCL INFO Connected all rings comm 0x55fbdb1739d0 nRanks 16 busId e4000
+muxi-eval-copy-worker-0:3614:4511 [1] MCCL INFO Connected all rings comm 0x557b3b189fe0 nRanks 16 busId 26000
+muxi-eval-copy-worker-0:3615:4525 [2] MCCL INFO Connected all rings comm 0x5610a32019a0 nRanks 16 busId 63000
+muxi-eval-copy-worker-0:3617:4516 [4] MCCL INFO Connected all rings comm 0x562bb9d27500 nRanks 16 busId a3000
+muxi-eval-copy-worker-0:3619:4510 [6] MCCL INFO Connected all rings comm 0x56167dcb4900 nRanks 16 busId e3000
+muxi-eval-copy-worker-0:3618:4578 [5] MCCL INFO Connected all rings comm 0x562311ceac50 nRanks 16 busId a4000
+muxi-eval-copy-worker-0:3616:4480 [3] MCCL INFO Connected all rings comm 0x5573faed26f0 nRanks 16 busId 66000
+muxi-eval-copy-worker-0:3620:3798 [7] MCCL INFO MCCL_IB_TC set by environment to 128.
+muxi-eval-copy-worker-0:3618:3795 [5] MCCL INFO MCCL_IB_TC set by environment to 128.
+muxi-eval-copy-worker-0:3616:3799 [3] MCCL INFO MCCL_IB_TC set by environment to 128.
+muxi-eval-copy-worker-0:3614:3800 [1] MCCL INFO MCCL_IB_TC set by environment to 128.
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 00/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 04/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 08/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 12/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 16/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 20/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 24/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 28/0 : 8[23000] -> 9[26000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 00/0 : 9[26000] -> 10[63000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 00/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 00/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 04/0 : 9[26000] -> 10[63000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 02/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 01/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 08/0 : 9[26000] -> 10[63000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 04/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 04/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 12/0 : 9[26000] -> 10[63000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 06/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 05/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 16/0 : 9[26000] -> 10[63000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 08/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 08/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 20/0 : 9[26000] -> 10[63000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 00/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 10/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 09/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 24/0 : 9[26000] -> 10[63000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 12/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 12/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 03/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 28/0 : 9[26000] -> 10[63000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 13/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 14/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 04/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 16/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 16/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 07/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 00/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 17/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 18/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 04/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 08/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 20/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 20/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 08/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 11/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 21/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 12/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 22/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 12/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 00/0 : 11[66000] -> 12[a3000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 24/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 15/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 24/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 16/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 04/0 : 11[66000] -> 12[a3000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 25/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 20/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 26/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 16/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 08/0 : 11[66000] -> 12[a3000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 28/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 24/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 28/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 19/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 12/0 : 11[66000] -> 12[a3000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 29/0 : 10[63000] -> 11[66000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 28/0 : 13[a4000] -> 14[e3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 30/0 : 12[a3000] -> 13[a4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 16/0 : 11[66000] -> 12[a3000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 20/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 20/0 : 11[66000] -> 12[a3000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 23/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 24/0 : 11[66000] -> 12[a3000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 24/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 28/0 : 11[66000] -> 12[a3000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 27/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 28/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 31/0 : 14[e3000] -> 15[e4000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 02/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 06/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 10/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 14/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 18/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 22/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 26/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 30/0 : 8[23000] -> 10[63000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 02/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 03/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 06/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 07/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 10/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 11/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 14/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 15/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 18/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 19/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 22/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 23/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 26/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 01/0 : 13[a4000] -> 15[e4000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 27/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 05/0 : 13[a4000] -> 15[e4000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 30/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 09/0 : 13[a4000] -> 15[e4000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 31/0 : 9[26000] -> 11[66000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 13/0 : 13[a4000] -> 15[e4000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 17/0 : 13[a4000] -> 15[e4000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 21/0 : 13[a4000] -> 15[e4000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 25/0 : 13[a4000] -> 15[e4000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 29/0 : 13[a4000] -> 15[e4000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 01/0 : 10[63000] -> 12[a3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 05/0 : 10[63000] -> 12[a3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 09/0 : 10[63000] -> 12[a3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 01/0 : 12[a3000] -> 14[e3000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 13/0 : 10[63000] -> 12[a3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 05/0 : 12[a3000] -> 14[e3000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 17/0 : 10[63000] -> 12[a3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 21/0 : 10[63000] -> 12[a3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 09/0 : 12[a3000] -> 14[e3000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 25/0 : 10[63000] -> 12[a3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 13/0 : 12[a3000] -> 14[e3000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 29/0 : 10[63000] -> 12[a3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 17/0 : 12[a3000] -> 14[e3000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 21/0 : 12[a3000] -> 14[e3000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 25/0 : 12[a3000] -> 14[e3000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 29/0 : 12[a3000] -> 14[e3000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 03/0 : 8[23000] -> 11[66000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 07/0 : 8[23000] -> 11[66000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 11/0 : 8[23000] -> 11[66000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 03/0 : 9[26000] -> 12[a3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 15/0 : 8[23000] -> 11[66000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 07/0 : 9[26000] -> 12[a3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 19/0 : 8[23000] -> 11[66000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 11/0 : 9[26000] -> 12[a3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 23/0 : 8[23000] -> 11[66000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 15/0 : 9[26000] -> 12[a3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 27/0 : 8[23000] -> 11[66000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 03/0 : 10[63000] -> 13[a4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 19/0 : 9[26000] -> 12[a3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 31/0 : 8[23000] -> 11[66000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 07/0 : 10[63000] -> 13[a4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 23/0 : 9[26000] -> 12[a3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 11/0 : 10[63000] -> 13[a4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 27/0 : 9[26000] -> 12[a3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 15/0 : 10[63000] -> 13[a4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 31/0 : 9[26000] -> 12[a3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 19/0 : 10[63000] -> 13[a4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 23/0 : 10[63000] -> 13[a4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 27/0 : 10[63000] -> 13[a4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 31/0 : 10[63000] -> 13[a4000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 01/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 03/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 05/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 02/0 : 12[a3000] -> 15[e4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 07/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 06/0 : 12[a3000] -> 15[e4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 09/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 10/0 : 12[a3000] -> 15[e4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 11/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 14/0 : 12[a3000] -> 15[e4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 13/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 18/0 : 12[a3000] -> 15[e4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 02/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 15/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 22/0 : 12[a3000] -> 15[e4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 03/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 17/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 26/0 : 12[a3000] -> 15[e4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 06/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 19/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 30/0 : 12[a3000] -> 15[e4000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 07/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 21/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 10/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 23/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 11/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 25/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 14/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 27/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 15/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 29/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 18/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 19/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 31/0 : 8[23000] -> 13[a4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 22/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 23/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 26/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 27/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 02/0 : 9[26000] -> 14[e3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 30/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 06/0 : 9[26000] -> 14[e3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 31/0 : 10[63000] -> 14[e3000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 10/0 : 9[26000] -> 14[e3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 14/0 : 9[26000] -> 14[e3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 18/0 : 9[26000] -> 14[e3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 22/0 : 9[26000] -> 14[e3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 26/0 : 9[26000] -> 14[e3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 30/0 : 9[26000] -> 14[e3000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 01/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 05/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 09/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 13/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 17/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 21/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 25/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 29/0 : 8[23000] -> 14[e3000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 02/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 06/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 01/0 : 14[e3000] -> 8[23000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 10/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 05/0 : 14[e3000] -> 8[23000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 14/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 09/0 : 14[e3000] -> 8[23000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 18/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 13/0 : 14[e3000] -> 8[23000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 22/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 17/0 : 14[e3000] -> 8[23000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 26/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 21/0 : 14[e3000] -> 8[23000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 30/0 : 8[23000] -> 15[e4000] via P2P/IPC comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 25/0 : 14[e3000] -> 8[23000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 29/0 : 14[e3000] -> 8[23000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 00/0 : 0[23000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 04/0 : 0[23000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 08/0 : 0[23000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 12/0 : 0[23000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 16/0 : 0[23000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 20/0 : 0[23000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 24/0 : 0[23000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:3787 [0] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 28/0 : 0[23000] -> 8[23000] [receive] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 00/0 : 8[23000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 04/0 : 8[23000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 08/0 : 8[23000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 12/0 : 8[23000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 16/0 : 8[23000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 20/0 : 8[23000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 24/0 : 8[23000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Channel 28/0 : 8[23000] -> 0[23000] [send] via NET/IB/0/GDRDMA comm 0x5572a82831b0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 01/0 : 3[66000] -> 11[66000] [receive] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 05/0 : 3[66000] -> 11[66000] [receive] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 09/0 : 3[66000] -> 11[66000] [receive] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 13/0 : 3[66000] -> 11[66000] [receive] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 17/0 : 3[66000] -> 11[66000] [receive] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 21/0 : 3[66000] -> 11[66000] [receive] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 25/0 : 3[66000] -> 11[66000] [receive] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:3790 [3] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 29/0 : 3[66000] -> 11[66000] [receive] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 01/0 : 11[66000] -> 3[66000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 05/0 : 11[66000] -> 3[66000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 09/0 : 11[66000] -> 3[66000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 13/0 : 11[66000] -> 3[66000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 17/0 : 11[66000] -> 3[66000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 21/0 : 11[66000] -> 3[66000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 25/0 : 11[66000] -> 3[66000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 29/0 : 11[66000] -> 3[66000] [send] via NET/IB/1/GDRDMA comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 02/0 : 5[a4000] -> 13[a4000] [receive] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 06/0 : 5[a4000] -> 13[a4000] [receive] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 10/0 : 5[a4000] -> 13[a4000] [receive] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 14/0 : 5[a4000] -> 13[a4000] [receive] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 18/0 : 5[a4000] -> 13[a4000] [receive] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 22/0 : 5[a4000] -> 13[a4000] [receive] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 26/0 : 5[a4000] -> 13[a4000] [receive] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:3791 [5] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 30/0 : 5[a4000] -> 13[a4000] [receive] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 02/0 : 13[a4000] -> 5[a4000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 06/0 : 13[a4000] -> 5[a4000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 10/0 : 13[a4000] -> 5[a4000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 14/0 : 13[a4000] -> 5[a4000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 18/0 : 13[a4000] -> 5[a4000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 22/0 : 13[a4000] -> 5[a4000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 26/0 : 13[a4000] -> 5[a4000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 30/0 : 13[a4000] -> 5[a4000] [send] via NET/IB/2/GDRDMA comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 03/0 : 7[e4000] -> 15[e4000] [receive] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 07/0 : 7[e4000] -> 15[e4000] [receive] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 11/0 : 7[e4000] -> 15[e4000] [receive] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 15/0 : 7[e4000] -> 15[e4000] [receive] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 19/0 : 7[e4000] -> 15[e4000] [receive] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 23/0 : 7[e4000] -> 15[e4000] [receive] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 27/0 : 7[e4000] -> 15[e4000] [receive] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:3789 [7] MCCL INFO ip=10.120.21.180, port=0
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 31/0 : 7[e4000] -> 15[e4000] [receive] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 03/0 : 15[e4000] -> 7[e4000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 07/0 : 15[e4000] -> 7[e4000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 11/0 : 15[e4000] -> 7[e4000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 15/0 : 15[e4000] -> 7[e4000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 19/0 : 15[e4000] -> 7[e4000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 23/0 : 15[e4000] -> 7[e4000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 27/0 : 15[e4000] -> 7[e4000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 31/0 : 15[e4000] -> 7[e4000] [send] via NET/IB/3/GDRDMA comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 03/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 07/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 11/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 15/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 19/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 23/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 27/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 31/0 : 11[66000] -> 9[26000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 01/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 03/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 05/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 07/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 09/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 11/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 13/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 15/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 17/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 19/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 21/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 23/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 25/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 27/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 29/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 31/0 : 13[a4000] -> 8[23000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 02/0 : 15[e4000] -> 8[23000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 06/0 : 15[e4000] -> 8[23000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 10/0 : 15[e4000] -> 8[23000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 14/0 : 15[e4000] -> 8[23000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 18/0 : 15[e4000] -> 8[23000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 22/0 : 15[e4000] -> 8[23000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 26/0 : 15[e4000] -> 8[23000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 30/0 : 15[e4000] -> 8[23000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 01/0 : 15[e4000] -> 9[26000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 05/0 : 15[e4000] -> 9[26000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 09/0 : 15[e4000] -> 9[26000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 13/0 : 15[e4000] -> 9[26000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 17/0 : 15[e4000] -> 9[26000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 21/0 : 15[e4000] -> 9[26000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 25/0 : 15[e4000] -> 9[26000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 29/0 : 15[e4000] -> 9[26000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 02/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 06/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 10/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 14/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 18/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 22/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 26/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 30/0 : 15[e4000] -> 12[a3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 02/0 : 14[e3000] -> 9[26000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 06/0 : 14[e3000] -> 9[26000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 10/0 : 14[e3000] -> 9[26000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 14/0 : 14[e3000] -> 9[26000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 01/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 18/0 : 14[e3000] -> 9[26000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 22/0 : 14[e3000] -> 9[26000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 05/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 26/0 : 14[e3000] -> 9[26000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 09/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 30/0 : 14[e3000] -> 9[26000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 13/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 17/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 21/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 25/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 29/0 : 15[e4000] -> 13[a4000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 02/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 03/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 01/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 06/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 07/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 05/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 10/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 09/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 13/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 11/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 17/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 14/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 21/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 15/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 18/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 25/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 19/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Channel 29/0 : 12[a3000] -> 10[63000] via P2P/IPC comm 0x562bb9d27500 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 22/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 23/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 03/0 : 13[a4000] -> 10[63000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 26/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 27/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 07/0 : 13[a4000] -> 10[63000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 30/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 11/0 : 13[a4000] -> 10[63000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 31/0 : 14[e3000] -> 10[63000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 15/0 : 13[a4000] -> 10[63000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 00/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 19/0 : 13[a4000] -> 10[63000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 23/0 : 13[a4000] -> 10[63000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 04/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 27/0 : 13[a4000] -> 10[63000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 31/0 : 13[a4000] -> 10[63000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 01/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 05/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 08/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 09/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 12/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 13/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 16/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 17/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 20/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 21/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 24/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 25/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Channel 29/0 : 11[66000] -> 10[63000] via P2P/IPC comm 0x5573faed26f0 nRanks 16
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Channel 28/0 : 9[26000] -> 8[23000] via P2P/IPC comm 0x557b3b189fe0 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 01/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 05/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 09/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 13/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 17/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 21/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 25/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Channel 29/0 : 14[e3000] -> 12[a3000] via P2P/IPC comm 0x56167dcb4900 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 02/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 06/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 10/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 14/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 18/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 22/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 26/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Channel 30/0 : 10[63000] -> 8[23000] via P2P/IPC comm 0x5610a32019a0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 02/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 06/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 03/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 10/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 07/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 14/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 11/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 18/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 15/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 22/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 26/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 19/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Channel 30/0 : 13[a4000] -> 12[a3000] via P2P/IPC comm 0x562311ceac50 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 23/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 27/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Channel 31/0 : 15[e4000] -> 14[e3000] via P2P/IPC comm 0x55fbdb1739d0 nRanks 16
+muxi-eval-copy-worker-0:3613:4583 [0] MCCL INFO Connected all trees
+muxi-eval-copy-worker-0:3619:4586 [6] MCCL INFO Connected all trees
+muxi-eval-copy-worker-0:3620:4580 [7] MCCL INFO Connected all trees
+muxi-eval-copy-worker-0:3614:4581 [1] MCCL INFO Connected all trees
+muxi-eval-copy-worker-0:3615:4584 [2] MCCL INFO Connected all trees
+muxi-eval-copy-worker-0:3616:4585 [3] MCCL INFO Connected all trees
+muxi-eval-copy-worker-0:3617:4582 [4] MCCL INFO Connected all trees
+muxi-eval-copy-worker-0:3618:4579 [5] MCCL INFO Connected all trees
+rank13 wrote /tmp/qp-ecmp-pilot-20260724_152641/qp1/rep1/ranks/scale.rank13.jsonl (1 lines)
+rank12 wrote /tmp/qp-ecmp-pilot-20260724_152641/qp1/rep1/ranks/scale.rank12.jsonl (1 lines)
+rank11 wrote /tmp/qp-ecmp-pilot-20260724_152641/qp1/rep1/ranks/scale.rank11.jsonl (1 lines)
+rank8 wrote /tmp/qp-ecmp-pilot-20260724_152641/qp1/rep1/ranks/scale.rank8.jsonl (1 lines)
+rank15 wrote /tmp/qp-ecmp-pilot-20260724_152641/qp1/rep1/ranks/scale.rank15.jsonl (1 lines)
+rank14 wrote /tmp/qp-ecmp-pilot-20260724_152641/qp1/rep1/ranks/scale.rank14.jsonl (1 lines)
+rank10 wrote /tmp/qp-ecmp-pilot-20260724_152641/qp1/rep1/ranks/scale.rank10.jsonl (1 lines)
+rank9 wrote /tmp/qp-ecmp-pilot-20260724_152641/qp1/rep1/ranks/scale.rank9.jsonl (1 lines)
+muxi-eval-copy-worker-0:3614:3614 [1] MCCL INFO comm 0x557b3b189fe0 rank 9 nranks 16 macaDev 1 busId 26000 - Destroy COMPLETE
+muxi-eval-copy-worker-0:3617:3617 [4] MCCL INFO comm 0x562bb9d27500 rank 12 nranks 16 macaDev 4 busId a3000 - Destroy COMPLETE
+muxi-eval-copy-worker-0:3619:3619 [6] MCCL INFO comm 0x56167dcb4900 rank 14 nranks 16 macaDev 6 busId e3000 - Destroy COMPLETE
+muxi-eval-copy-worker-0:3615:3615 [2] MCCL INFO comm 0x5610a32019a0 rank 10 nranks 16 macaDev 2 busId 63000 - Destroy COMPLETE
+muxi-eval-copy-worker-0:3616:3616 [3] MCCL INFO comm 0x5573faed26f0 rank 11 nranks 16 macaDev 3 busId 66000 - Destroy COMPLETE
+muxi-eval-copy-worker-0:3620:3620 [7] MCCL INFO comm 0x55fbdb1739d0 rank 15 nranks 16 macaDev 7 busId e4000 - Destroy COMPLETE
+muxi-eval-copy-worker-0:3618:3618 [5] MCCL INFO comm 0x562311ceac50 rank 13 nranks 16 macaDev 5 busId a4000 - Destroy COMPLETE
+muxi-eval-copy-worker-0:3613:3613 [0] MCCL INFO comm 0x5572a82831b0 rank 8 nranks 16 macaDev 0 busId 23000 - Destroy COMPLETE
+muxi-eval-copy-worker-0:3617:3617 [4] MCCL INFO user has destroyed the communicators
+muxi-eval-copy-worker-0:3620:3620 [7] MCCL INFO user has destroyed the communicators
+muxi-eval-copy-worker-0:3615:3615 [2] MCCL INFO user has destroyed the communicators
+muxi-eval-copy-worker-0:3613:3613 [0] MCCL INFO user has destroyed the communicators
+muxi-eval-copy-worker-0:3614:3614 [1] MCCL INFO user has destroyed the communicators
+muxi-eval-copy-worker-0:3619:3619 [6] MCCL INFO user has destroyed the communicators
+muxi-eval-copy-worker-0:3616:3616 [3] MCCL INFO user has destroyed the communicators
+muxi-eval-copy-worker-0:3618:3618 [5] MCCL INFO user has destroyed the communicators
+
+muxi-eval-copy-worker-0:3618:3781 [32507] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<46927> failed : Software caused connection abort
+muxi-eval-copy-worker-0:3618:3781 [32507] MCCL INFO /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:711 -> 2
+muxi-eval-copy-worker-0:3618:3781 [128] MCCL INFO /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:738 -> 2
+muxi-eval-copy-worker-0:3618:3781 [32507] MCCL INFO /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/ras/rasnet.cc:125 -> 2
+
+muxi-eval-copy-worker-0:3618:3781 [32507] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<35401> failed : Software caused connection abort
+muxi-eval-copy-worker-0:3618:3781 [32507] MCCL INFO /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:711 -> 2
+muxi-eval-copy-worker-0:3618:3781 [32507] MCCL INFO /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:738 -> 2
+muxi-eval-copy-worker-0:3618:3781 [32507] MCCL INFO /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/ras/rasnet.cc:125 -> 2

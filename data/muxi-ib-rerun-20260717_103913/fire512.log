@@ -1,0 +1,2 @@
+==== FIRE w512 2026-07-17T11:52:55+08:00 ====
+FIRE scale=512 nnodes=64 port=29771 out=/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-rerun-20260717_103913/scale_512.jsonl

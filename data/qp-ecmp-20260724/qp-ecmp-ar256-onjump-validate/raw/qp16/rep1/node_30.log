@@ -1,0 +1,28 @@
+W0724 16:33:12.842000 8193 site-packages/torch/distributed/run.py:792] 
+W0724 16:33:12.842000 8193 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:33:12.842000 8193 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:33:12.842000 8193 site-packages/torch/distributed/run.py:792] *****************************************
+GPU_MAPPING rank=244 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=246 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=243 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=247 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=245 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=241 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=242 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=240 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-125:8260:8260 [3] MCCL INFO muxi-eval-copy-worker-125:8264:8264 [7] MCCL INFO /root/mxlog/mccl/mccl.8260.2026_07_24_16_33_20.log/root/mxlog/mccl/mccl.8264.2026_07_24_16_33_20.log
+
+muxi-eval-copy-worker-125:8259:8259 [2] MCCL INFO /root/mxlog/mccl/mccl.8259.2026_07_24_16_33_20.log
+muxi-eval-copy-worker-125:8257:8257 [0] MCCL INFO /root/mxlog/mccl/mccl.8257.2026_07_24_16_33_20.log
+muxi-eval-copy-worker-125:8258:8258 [1] MCCL INFO /root/mxlog/mccl/mccl.8258.2026_07_24_16_33_20.log
+muxi-eval-copy-worker-125:8262:8262 [5] MCCL INFO /root/mxlog/mccl/mccl.8262.2026_07_24_16_33_20.log
+muxi-eval-copy-worker-125:8263:8263 [6] MCCL INFO /root/mxlog/mccl/mccl.8263.2026_07_24_16_33_20.log
+muxi-eval-copy-worker-125:8261:8261 [4] MCCL INFO /root/mxlog/mccl/mccl.8261.2026_07_24_16_33_20.log
+rank247 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank247.jsonl (1 lines)
+rank245 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank245.jsonl (1 lines)
+rank242 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank242.jsonl (1 lines)rank240 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank240.jsonl (1 lines)
+
+rank243 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank243.jsonl (1 lines)
+rank241 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank241.jsonl (1 lines)
+rank246 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank246.jsonl (1 lines)
+rank244 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank244.jsonl (1 lines)

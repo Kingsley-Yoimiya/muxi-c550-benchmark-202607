@@ -1,0 +1,15 @@
+{
+  "tag": "muxi-card-stall-fast-20260731_122355",
+  "mode": "fast",
+  "platform": "muxi-c550",
+  "backend": "cuda",
+  "duration_s": 3600,
+  "hole_ms": 200,
+  "window_sec": 1.0,
+  "nnodes": 8,
+  "nproc": 8,
+  "stamp": "20260731_122355",
+  "pods": ["yjr-fs64-h1441", "yjr-fs64-h1442", "yjr-fs64-h1443", "yjr-fs64-h1444", "yjr-fs64-h1447", "yjr-fs64-h1448", "yjr-fs64-h1449", "yjr-fs64-h14412"],
+  "pod_out_root": "/tmp/muxi-card-stall-fast-20260731_122355",
+  "afs_out": "/afs-a3-weight-share/yinjinrun.p/results/muxi-card-stall-fast-20260731_122355"
+}

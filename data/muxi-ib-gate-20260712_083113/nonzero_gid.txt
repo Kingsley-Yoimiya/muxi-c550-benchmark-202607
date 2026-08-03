@@ -1,0 +1,23 @@
+NONZERO_GIDS:
+/sys/class/infiniband/xscale_0/ports/1/gids/4 0000:0000:0000:0000:0000:ffff:ac17:a8d2
+/sys/class/infiniband/xscale_0/ports/1/gids/5 0000:0000:0000:0000:0000:ffff:ac17:a8d2
+/sys/class/infiniband/xscale_0/ports/1/gids/6 fe80:0000:0000:0000:5e6a:ecff:fe3f:a434
+/sys/class/infiniband/xscale_0/ports/1/gids/7 fe80:0000:0000:0000:5e6a:ecff:fe3f:a434
+/sys/class/infiniband/xscale_1/ports/1/gids/4 0000:0000:0000:0000:0000:ffff:ac18:a8d0
+/sys/class/infiniband/xscale_1/ports/1/gids/5 0000:0000:0000:0000:0000:ffff:ac18:a8d0
+/sys/class/infiniband/xscale_1/ports/1/gids/6 fe80:0000:0000:0000:5e6a:ecff:fe3f:a408
+/sys/class/infiniband/xscale_1/ports/1/gids/7 fe80:0000:0000:0000:5e6a:ecff:fe3f:a408
+/sys/class/infiniband/xscale_2/ports/1/gids/4 0000:0000:0000:0000:0000:ffff:ac19:abd7
+/sys/class/infiniband/xscale_2/ports/1/gids/5 0000:0000:0000:0000:0000:ffff:ac19:abd7
+/sys/class/infiniband/xscale_2/ports/1/gids/6 fe80:0000:0000:0000:5e6a:ecff:fe3f:a3ff
+/sys/class/infiniband/xscale_2/ports/1/gids/7 fe80:0000:0000:0000:5e6a:ecff:fe3f:a3ff
+/sys/class/infiniband/xscale_3/ports/1/gids/4 0000:0000:0000:0000:0000:ffff:ac1a:aa95
+/sys/class/infiniband/xscale_3/ports/1/gids/5 0000:0000:0000:0000:0000:ffff:ac1a:aa95
+/sys/class/infiniband/xscale_3/ports/1/gids/6 fe80:0000:0000:0000:5e6a:ecff:fe39:002f
+/sys/class/infiniband/xscale_3/ports/1/gids/7 fe80:0000:0000:0000:5e6a:ecff:fe39:002f
+=== netdev addrs ===
+eth0: b6:c4:27:56:7c:e9
+net1: 5c:6a:ec:3f:a4:34
+net2: 5c:6a:ec:3f:a4:08
+net3: 5c:6a:ec:3f:a3:ff
+net4: 5c:6a:ec:39:00:2f

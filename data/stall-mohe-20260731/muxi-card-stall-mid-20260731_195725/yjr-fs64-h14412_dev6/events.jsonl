@@ -1,0 +1,8 @@
+{"t_offset_s": 267.6535, "window_idx": 267, "wall_sec": 1785499329, "gap_ms": 209.587, "kind": "cuda_op"}
+{"t_offset_s": 339.0773, "window_idx": 339, "wall_sec": 1785499400, "gap_ms": 213.47, "kind": "cuda_op"}
+{"t_offset_s": 387.4758, "window_idx": 387, "wall_sec": 1785499449, "gap_ms": 227.88, "kind": "cuda_op"}
+{"t_offset_s": 624.7847, "window_idx": 624, "wall_sec": 1785499686, "gap_ms": 220.856, "kind": "cuda_op"}
+{"t_offset_s": 705.4069, "window_idx": 705, "wall_sec": 1785499767, "gap_ms": 207.043, "kind": "cuda_op"}
+{"t_offset_s": 979.6045, "window_idx": 979, "wall_sec": 1785500041, "gap_ms": 224.67, "kind": "cuda_op"}
+{"t_offset_s": 1016.4567, "window_idx": 1016, "wall_sec": 1785500078, "gap_ms": 212.864, "kind": "cuda_op"}
+{"t_offset_s": 1173.1232, "window_idx": 1173, "wall_sec": 1785500234, "gap_ms": 211.34, "kind": "cuda_op"}

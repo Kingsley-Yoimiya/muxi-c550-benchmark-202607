@@ -1,0 +1,8 @@
+2026-07-12T08:39:03+08:00 poll1 OK=0 FAIL=0 MISS=2 op=all_reduce world=16 size=16777216 avg_ms=86.692 alg=0.19 bus=0.36 GB/s op=all_gather world=16 size=16777216 avg_ms=59.989 alg=0.28 bus=0.26 GB/s /opt/conda/bin/python3.12 /opt/co
+2026-07-12T08:39:11+08:00 poll1 OK=0 FAIL=0 MISS=2;op=reduce_scatter world=16 size=16777216 avg_ms=59.263 alg=0.28 bus=0.27 GB/s;op=broadcast world=16 size=16777216 avg_ms=58.095 alg=0.29 bus=0.29 GB/s;
+2026-07-12T08:39:39+08:00 poll2 OK=0 FAIL=0 MISS=2;op=reduce_scatter world=16 size=67108864 avg_ms=245.139 alg=0.27 bus=0.26 GB/s;op=broadcast world=16 size=67108864 avg_ms=125.721 alg=0.53 bus=0.53 GB/s;
+2026-07-12T08:40:06+08:00 poll3 OK=0 FAIL=0 MISS=2;op=reduce_scatter world=16 size=67108864 avg_ms=245.139 alg=0.27 bus=0.26 GB/s;op=broadcast world=16 size=67108864 avg_ms=125.721 alg=0.53 bus=0.53 GB/s;
+2026-07-12T08:40:34+08:00 poll4 OK=0 FAIL=0 MISS=2;op=broadcast world=16 size=67108864 avg_ms=125.721 alg=0.53 bus=0.53 GB/s;op=all_reduce world=16 size=268435456 avg_ms=1945.423 alg=0.14 bus=0.26 GB/s;
+2026-07-12T08:41:01+08:00 poll5 OK=0 FAIL=0 MISS=2;op=all_reduce world=16 size=268435456 avg_ms=1945.423 alg=0.14 bus=0.26 GB/s;op=all_gather world=16 size=268435456 avg_ms=936.749 alg=0.29 bus=0.27 GB/s;
+2026-07-12T08:41:31+08:00 poll6 OK=0 FAIL=0 MISS=2;op=all_gather world=16 size=268435456 avg_ms=936.749 alg=0.29 bus=0.27 GB/s;op=reduce_scatter world=16 size=268435456 avg_ms=941.234 alg=0.29 bus=0.27 GB/s;
+2026-07-12T08:42:01+08:00 poll7 OK=2 FAIL=0 MISS=0;;yushan-muxi-card-screen-128-cp-copy-master-0:64477:64597 [32677] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.180<60465> failed : Software caused connection abort;

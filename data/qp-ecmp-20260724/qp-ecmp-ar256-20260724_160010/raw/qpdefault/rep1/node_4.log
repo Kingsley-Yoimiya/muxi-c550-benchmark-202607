@@ -1,0 +1,37 @@
+W0724 16:00:37.399000 204 site-packages/torch/distributed/run.py:792] 
+W0724 16:00:37.399000 204 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:00:37.399000 204 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:00:37.399000 204 site-packages/torch/distributed/run.py:792] *****************************************
+[W724 16:00:57.403905685 socket.cpp:204] [c10d] The hostname of the client socket cannot be retrieved. err=-3
+GPU_MAPPING rank=37 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=33 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=36 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=32 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=34 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=35 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=38 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=39 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-101:300:300 [1] MCCL INFO muxi-eval-copy-worker-101:303:303 [4] MCCL INFO muxi-eval-copy-worker-101:306:306 [7] MCCL INFO muxi-eval-copy-worker-101:302:302 [3] MCCL INFO muxi-eval-copy-worker-101:301:301 [2] MCCL INFO muxi-eval-copy-worker-101:304:304 [5] MCCL INFO muxi-eval-copy-worker-101:299:299 [0] MCCL INFO /root/mxlog/mccl/mccl.300.2026_07_24_16_01_07.log/root/mxlog/mccl/mccl.303.2026_07_24_16_01_07.log/root/mxlog/mccl/mccl.306.2026_07_24_16_01_07.log/root/mxlog/mccl/mccl.302.2026_07_24_16_01_07.log/root/mxlog/mccl/mccl.301.2026_07_24_16_01_07.log/root/mxlog/mccl/mccl.304.2026_07_24_16_01_07.log/root/mxlog/mccl/mccl.299.2026_07_24_16_01_07.log
+
+
+
+
+
+
+muxi-eval-copy-worker-101:305:305 [6] MCCL INFO /root/mxlog/mccl/mccl.305.2026_07_24_16_01_07.log
+rank32 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank32.jsonl (1 lines)
+rank33 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank33.jsonl (1 lines)
+rank39 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank39.jsonl (1 lines)
+rank34 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank34.jsonl (1 lines)
+rank35 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank35.jsonl (1 lines)
+rank37 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank37.jsonl (1 lines)
+rank38 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank38.jsonl (1 lines)
+rank36 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank36.jsonl (1 lines)
+
+muxi-eval-copy-worker-101:306:455 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.22.65<38261> failed : Connection reset by peer
+
+muxi-eval-copy-worker-101:305:457 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.22.65<38261> failed : Connection reset by peer
+
+muxi-eval-copy-worker-101:305:457 [32701] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.22.65<38261> failed : Software caused connection abort
+
+muxi-eval-copy-worker-101:299:450 [32558] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.22.65<33907> failed : Software caused connection abort

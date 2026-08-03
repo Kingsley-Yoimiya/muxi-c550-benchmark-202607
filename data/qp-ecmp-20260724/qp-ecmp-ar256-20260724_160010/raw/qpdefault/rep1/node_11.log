@@ -1,0 +1,37 @@
+W0724 16:00:38.964000 204 site-packages/torch/distributed/run.py:792] 
+W0724 16:00:38.964000 204 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:00:38.964000 204 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:00:38.964000 204 site-packages/torch/distributed/run.py:792] *****************************************
+[W724 16:00:58.990521416 socket.cpp:759] [c10d] The IPv6 network addresses of (muxi-eval-copy-worker-0.muxi-eval-copy, 29701) cannot be retrieved (gai error: -2 - Name or service not known).
+GPU_MAPPING rank=93 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=95 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=88 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=91 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=89 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=90 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-108:303:303 [5] MCCL INFO /root/mxlog/mccl/mccl.303.2026_07_24_16_01_10.log
+muxi-eval-copy-worker-108:298:298 [0] MCCL INFO /root/mxlog/mccl/mccl.298.2026_07_24_16_01_10.log
+muxi-eval-copy-worker-108:305:305 [7] MCCL INFO /root/mxlog/mccl/mccl.305.2026_07_24_16_01_10.log
+muxi-eval-copy-worker-108:301:301 [3] MCCL INFO /root/mxlog/mccl/mccl.301.2026_07_24_16_01_10.log
+muxi-eval-copy-worker-108:300:300 [2] MCCL INFO /root/mxlog/mccl/mccl.300.2026_07_24_16_01_10.log
+muxi-eval-copy-worker-108:299:299 [1] MCCL INFO /root/mxlog/mccl/mccl.299.2026_07_24_16_01_10.log
+GPU_MAPPING rank=92 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-108:302:302 [4] MCCL INFO /root/mxlog/mccl/mccl.302.2026_07_24_16_01_10.log
+GPU_MAPPING rank=94 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-108:304:304 [6] MCCL INFO /root/mxlog/mccl/mccl.304.2026_07_24_16_01_11.log
+rank89 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank89.jsonl (1 lines)
+rank88 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank88.jsonl (1 lines)
+rank92 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank92.jsonl (1 lines)
+rank90 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank90.jsonl (1 lines)
+rank91 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank91.jsonl (1 lines)
+rank93 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank93.jsonl (1 lines)
+rank95 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank95.jsonl (1 lines)
+rank94 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank94.jsonl (1 lines)
+
+muxi-eval-copy-worker-108:303:456 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.26.98<41413> failed : Connection reset by peer
+
+muxi-eval-copy-worker-108:300:455 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.26.98<41413> failed : Connection reset by peer
+
+muxi-eval-copy-worker-108:302:453 [32708] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.26.146<35801> failed : Software caused connection abort
+
+muxi-eval-copy-worker-108:303:456 [32559] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.26.98<41413> failed : Software caused connection abort

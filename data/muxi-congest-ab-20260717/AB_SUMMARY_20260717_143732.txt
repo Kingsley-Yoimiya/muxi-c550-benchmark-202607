@@ -1,0 +1,14 @@
+serial 0-1 bw=23.924 n_active=1
+concurrent 0-1 bw=17.858 n_active=4
+serial 2-3 bw=23.947 n_active=1
+concurrent 2-3 bw=17.856 n_active=4
+serial 4-5 bw=20.755 n_active=1
+concurrent 4-5 bw=17.857 n_active=4
+serial 6-7 bw=23.767 n_active=1
+concurrent 6-7 bw=17.856 n_active=4
+---
+serial n=4 med=23.846 min=20.755 max=23.947
+concurrent n=4 med=17.856 min=17.856 max=17.858
+concurrent/serial keep%=74.9
+ok 8 bad 0
+AFS=/afs-a3-weight-share/yinjinrun.p/results/muxi-congest-ab-20260717_143732

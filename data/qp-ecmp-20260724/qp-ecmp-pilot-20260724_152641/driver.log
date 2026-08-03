@@ -1,0 +1,70 @@
+=== QP-ECMP DRIVER run_id=qp-ecmp-pilot-20260724_152641 world=16 nnodes=2 mode=all_reduce ===
+QP_ARMS=default,1,16 repeats=1 sizes=256M incast_sizes=16M debug=INFO
+job=muxi-eval-copy parallel=16 local_root=/Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-pilot-20260724_152641
+ssh 多路复用已建立: /tmp/qp-ecmp-cm-%r-%h.sock
+--- [1/5] 忙闲全扫 ---
+Running pod 总数=128
+STAGE_BEGIN stage=scan pods=128 parallel=16 max_attempts=2 at=2026-07-24T15:26:42+08:00
+STAGE_ATTEMPT stage=scan attempt=1 pending=128
+STAGE_ATTEMPT stage=scan attempt=2 pending=21
+STAGE_END stage=scan fail=muxi-eval-copy-worker-77:1 muxi-eval-copy-worker-80:1 muxi-eval-copy-worker-82:1 muxi-eval-copy-worker-83:1 muxi-eval-copy-worker-84:1 muxi-eval-copy-worker-85:1 muxi-eval-copy-worker-86:1 muxi-eval-copy-worker-87:1 muxi-eval-copy-worker-88:1 muxi-eval-copy-worker-89:1 muxi-eval-copy-worker-9:1 muxi-eval-copy-worker-92:1 muxi-eval-copy-worker-93:1 muxi-eval-copy-worker-94:1 muxi-eval-copy-worker-98:1 muxi-eval-copy-worker-99:1 at=2026-07-24T15:27:05+08:00
+IDLE=112 BUSY/skip=16
+选中 2 台，rendezvous=muxi-eval-copy-master-0 master_addr=muxi-eval-copy-master-0.muxi-eval-copy
+--- [2/5] 打包 bundle 并上传跳板 ---
+bundle sha256=7c30c4219057cd6aaa1917f6868cd93673d39b99ee7f5e029882efb147f0918e
+--- 上传 bundle 到 2 台 ---
+STAGE_BEGIN stage=upload pods=2 parallel=16 max_attempts=3 at=2026-07-24T15:27:09+08:00
+STAGE_ATTEMPT stage=upload attempt=1 pending=2
+STAGE_END stage=upload fail=none at=2026-07-24T15:27:11+08:00
+--- [3/5] QP 扫描编排 ---
+  >>> ARM qpdefault/rep1 mode=all_reduce port=29701 qp=default <<<
+STAGE_BEGIN stage=fire_qpdefault/rep1 pods=2 parallel=16 max_attempts=3 at=2026-07-24T15:27:11+08:00
+STAGE_ATTEMPT stage=fire_qpdefault/rep1 attempt=1 pending=2
+STAGE_END stage=fire_qpdefault/rep1 fail=none at=2026-07-24T15:27:15+08:00
+    poll qpdefault/rep1 done=0 fail=0 / 2
+    poll qpdefault/rep1 done=0 fail=0 / 2
+    poll qpdefault/rep1 done=0 fail=0 / 2
+    poll qpdefault/rep1 done=0 fail=0 / 2
+    poll qpdefault/rep1 done=0 fail=0 / 2
+    poll qpdefault/rep1 done=2 fail=0 / 2
+  ARM qpdefault/rep1 collected rank_files=16 (expect 16)
+  >>> ARM qp1/rep1 mode=all_reduce port=29702 qp=1 <<<
+STAGE_BEGIN stage=fire_qp1/rep1 pods=2 parallel=16 max_attempts=3 at=2026-07-24T15:28:27+08:00
+STAGE_ATTEMPT stage=fire_qp1/rep1 attempt=1 pending=2
+STAGE_END stage=fire_qp1/rep1 fail=none at=2026-07-24T15:28:31+08:00
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=2 fail=0 / 2
+  ARM qp1/rep1 collected rank_files=16 (expect 16)
+  >>> ARM qp16/rep1 mode=all_reduce port=29703 qp=16 <<<
+STAGE_BEGIN stage=fire_qp16/rep1 pods=2 parallel=16 max_attempts=3 at=2026-07-24T15:29:14+08:00
+STAGE_ATTEMPT stage=fire_qp16/rep1 attempt=1 pending=2
+STAGE_END stage=fire_qp16/rep1 fail=none at=2026-07-24T15:29:17+08:00
+    poll qp16/rep1 done=0 fail=0 / 2
+    poll qp16/rep1 done=0 fail=0 / 2
+    poll qp16/rep1 done=0 fail=0 / 2
+    poll qp16/rep1 done=0 fail=0 / 2
+    poll qp16/rep1 done=0 fail=0 / 2
+    poll qp16/rep1 done=2 fail=0 / 2
+  ARM qp16/rep1 collected rank_files=16 (expect 16)
+--- [4/5] 本机聚合 ---
+wrote /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-pilot-20260724_152641/SUMMARY.md
+# QP-ECMP 实验汇总 — qp-ecmp-pilot-20260724_152641
+
+- 口径: **all_reduce**  world=16  repeats=1
+- 主指标: bus_bw(GB/s)（跨 rep 中位）；尾延迟 p50/p99（ms，all_reduce=global_max 口径）
+
+| QP | n_valid | rank_files | bus_bw(GB/s) 中位 | 最好 | p50(ms) | p99(ms) |
+|---|---:|---:|---:|---:|---:|---:|
+| default | 1 | 16/16 | 73.62 | 73.62 | 6.40 | 9.70 |
+| 1 | 1 | 16/16 | 85.86 | 85.86 | 5.59 | 7.59 |
+| 16 | 1 | 16/16 | 82.32 | 82.32 | 5.66 | 10.22 |
+
+## ECMP 判据
+
+**不支持 ECMP 极化**：带宽随 QP 几乎无变化（1.00×）。回到报告 §4 其它候选（大规模同步尾部 stall / rail-NIC 路径差异）。
+
+--- [5/5] 完成（跳板工作目录 + ssh 主连接由 EXIT trap 清理）---
+=== DONE run_id=qp-ecmp-pilot-20260724_152641 → /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-pilot-20260724_152641 ===
+SUMMARY: /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-pilot-20260724_152641/SUMMARY.md ; 跳过节点: /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-pilot-20260724_152641/scan/skipped_nodes.txt

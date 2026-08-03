@@ -1,0 +1,4 @@
+serial n=16 med=24.396 min=12.881 max=24.407
+concurrent n=16 med=24.305 min=24.299 max=24.307
+keep%=99.6
+AFS /afs-a3-weight-share/yinjinrun.p/results/muxi-congest-ab32-256M-20260717_143906

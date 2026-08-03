@@ -1,0 +1,452 @@
+W0724 15:40:19.217000 6021 site-packages/torch/distributed/run.py:792] 
+W0724 15:40:19.217000 6021 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 15:40:19.217000 6021 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 15:40:19.217000 6021 site-packages/torch/distributed/run.py:792] *****************************************
+nccl_incast world=16 root=0 senders=15 sizes=[16777216] (root buffers=15×size)
+muxi-eval-copy-master-0:6105:6105 [0] MCCL INFO /root/mxlog/mccl/mccl.6105.2026_07_24_15_40_29.log
+muxi-eval-copy-master-0:6106:6106 [1] MCCL INFO /root/mxlog/mccl/mccl.6106.2026_07_24_15_40_29.log
+muxi-eval-copy-master-0:6107:6107 [2] MCCL INFO /root/mxlog/mccl/mccl.6107.2026_07_24_15_40_29.log
+muxi-eval-copy-master-0:6108:6108 [3] MCCL INFO /root/mxlog/mccl/mccl.6108.2026_07_24_15_40_30.log
+muxi-eval-copy-master-0:6109:6109 [4] MCCL INFO /root/mxlog/mccl/mccl.6109.2026_07_24_15_40_30.log
+muxi-eval-copy-master-0:6110:6110 [5] MCCL INFO /root/mxlog/mccl/mccl.6110.2026_07_24_15_40_30.log
+muxi-eval-copy-master-0:6111:6111 [6] MCCL INFO /root/mxlog/mccl/mccl.6111.2026_07_24_15_40_30.log
+muxi-eval-copy-master-0:6112:6112 [7] MCCL INFO /root/mxlog/mccl/mccl.6112.2026_07_24_15_40_31.log
+incast N=15→0 size=16777216 avg_ms=6.413 agg_bw=39.24 GB/s per_sender_bw=2.616 GB/s p50/p99_ms=6.31/6.87
+rank3 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank3.jsonl (1 lines)
+rank5 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank5.jsonl (1 lines)
+rank4 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank4.jsonl (1 lines)
+rank6 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank6.jsonl (1 lines)
+rank2 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank2.jsonl (1 lines)
+rank1 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank1.jsonl (1 lines)
+rank7 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank7.jsonl (1 lines)
+rank0 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank0.jsonl (1 lines)
+
+muxi-eval-copy-master-0:6108:6564 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [21994] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [21872] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<41043> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6108:6564 [32646] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32762] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.21.4<55091> failed : Connection reset by peer
+
+muxi-eval-copy-master-0:6107:6417 [32619] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.21.4<55091> failed : Connection reset by peer
+
+muxi-eval-copy-master-0:6111:6955 [32723] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.21.4<55091> failed : Connection reset by peer
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6107:6417 [32617] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6107:6417 [32617] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6107:6417 [32617] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6107:6417 [32617] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [21941] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6107:6417 [32617] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6107:6417 [32617] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6107:6417 [32617] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6105:6187 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.21.4<45199> failed : Connection reset by peer
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6107:6417 [32617] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6105:6187 [32563] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<45199> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<45199> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32762] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.21.4<42381> failed : Connection reset by peer
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6105:6187 [32563] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<45199> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<45199> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<42381> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<42381> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57119> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<57753> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6110:6822 [32760] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32519] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.21.4<47471> failed : Connection reset by peer
+
+muxi-eval-copy-master-0:6105:6187 [32563] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<45199> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<45199> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6111:6955 [32722] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<42381> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.180<37449> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<55091> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<47471> failed : Software caused connection abort
+
+muxi-eval-copy-master-0:6106:6188 [32517] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.21.4<40155> failed : Software caused connection abort

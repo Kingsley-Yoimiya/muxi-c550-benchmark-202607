@@ -1,0 +1,4 @@
+1399 /tmp/run_nccl_p2p_128_node_7.sh
+STARTED 7110
+7104 bash -c setsid nohup bash /tmp/run_nccl_p2p_128_node_7.sh </dev/null >/dev/null 2>&1 & echo STARTED $!; sleep 2; pgrep -af torchrun | head -3
+7114 /opt/conda/bin/python3.12 /opt/conda/bin/torchrun --nnodes=16 --node_rank=7 --nproc_per_node=8 --master_addr=yushan-muxi-card-screen-128-cp-copy-master-0.yushan-muxi-card-screen-128-cp-copy --master_port=29802 /tmp/nccl_p2p_bench.py --sizes 64K,16M --strategies ring --out /afs-a3-weight-share/montyyin/results/nccl-p2p-20260711_150700/p2p_128.jsonl

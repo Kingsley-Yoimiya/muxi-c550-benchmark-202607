@@ -1,0 +1,49 @@
+=== QP-ECMP DRIVER run_id=qp-ecmp-incast-smoke-20260724_153951 world=16 nnodes=2 mode=incast ===
+QP_ARMS=1 repeats=1 sizes=256M incast_sizes=16M debug=WARN
+job=muxi-eval-copy parallel=16 local_root=/Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-incast-smoke-20260724_153951
+ssh 多路复用已建立: /tmp/qp-ecmp-cm-%r-%h.sock
+--- [1/5] 忙闲全扫 ---
+Running pod 总数=128
+STAGE_BEGIN stage=scan pods=128 parallel=16 max_attempts=2 at=2026-07-24T15:39:54+08:00
+STAGE_ATTEMPT stage=scan attempt=1 pending=128
+STAGE_END stage=scan fail=none at=2026-07-24T15:40:12+08:00
+IDLE=128 BUSY/skip=0
+选中 2 台，rendezvous=muxi-eval-copy-master-0 master_addr=muxi-eval-copy-master-0.muxi-eval-copy
+--- [2/5] 打包 bundle 并上传跳板 ---
+bundle sha256=b8d4b3b9c0d6ec7050793a87ad7fa83f92ea007a1ee34d634275ad3e94d72ff6
+--- 上传 bundle 到 2 台 ---
+STAGE_BEGIN stage=upload pods=2 parallel=16 max_attempts=3 at=2026-07-24T15:40:14+08:00
+STAGE_ATTEMPT stage=upload attempt=1 pending=2
+STAGE_END stage=upload fail=none at=2026-07-24T15:40:14+08:00
+--- [3/5] QP 扫描编排 ---
+  >>> ARM qp1/rep1 mode=incast port=29701 qp=1 <<<
+STAGE_BEGIN stage=fire_qp1/rep1 pods=2 parallel=16 max_attempts=3 at=2026-07-24T15:40:14+08:00
+STAGE_ATTEMPT stage=fire_qp1/rep1 attempt=1 pending=2
+STAGE_END stage=fire_qp1/rep1 fail=none at=2026-07-24T15:40:17+08:00
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=0 fail=0 / 2
+    poll qp1/rep1 done=2 fail=0 / 2
+  ARM qp1/rep1 collected rank_files=16 (expect 16)
+--- [4/5] 本机聚合 ---
+wrote /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-incast-smoke-20260724_153951/SUMMARY.md
+# QP-ECMP 实验汇总 — qp-ecmp-incast-smoke-20260724_153951
+
+- 口径: **incast**  world=16  repeats=1
+- 主指标: agg_bw(GB/s)（跨 rep 中位）；尾延迟 p50/p99（ms，all_reduce=global_max 口径）
+
+| QP | n_valid | rank_files | agg_bw(GB/s) 中位 | 最好 | p50(ms) | p99(ms) |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 16/16 | 39.24 | 39.24 | 6.31 | 7.15 |
+
+## ECMP 判据
+
+**不支持 ECMP 极化**：带宽随 QP 几乎无变化（1.00×）。回到报告 §4 其它候选（大规模同步尾部 stall / rail-NIC 路径差异）。
+
+--- [5/5] 完成（跳板工作目录 + ssh 主连接由 EXIT trap 清理）---
+=== DONE run_id=qp-ecmp-incast-smoke-20260724_153951 → /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-incast-smoke-20260724_153951 ===
+SUMMARY: /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-incast-smoke-20260724_153951/SUMMARY.md ; 跳过节点: /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-incast-smoke-20260724_153951/scan/skipped_nodes.txt

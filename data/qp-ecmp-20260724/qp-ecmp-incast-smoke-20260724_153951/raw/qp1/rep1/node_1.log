@@ -1,0 +1,20 @@
+W0724 15:40:19.479000 5876 site-packages/torch/distributed/run.py:792] 
+W0724 15:40:19.479000 5876 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 15:40:19.479000 5876 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 15:40:19.479000 5876 site-packages/torch/distributed/run.py:792] *****************************************
+muxi-eval-copy-worker-0:5955:5955 [0] MCCL INFO /root/mxlog/mccl/mccl.5955.2026_07_24_15_40_31.log
+muxi-eval-copy-worker-0:5956:5956 [1] MCCL INFO /root/mxlog/mccl/mccl.5956.2026_07_24_15_40_32.log
+muxi-eval-copy-worker-0:5957:5957 [2] MCCL INFO /root/mxlog/mccl/mccl.5957.2026_07_24_15_40_32.log
+muxi-eval-copy-worker-0:5958:5958 [3] MCCL INFO /root/mxlog/mccl/mccl.5958.2026_07_24_15_40_33.log
+muxi-eval-copy-worker-0:5959:5959 [4] MCCL INFO /root/mxlog/mccl/mccl.5959.2026_07_24_15_40_33.log
+muxi-eval-copy-worker-0:5960:5960 [5] MCCL INFO /root/mxlog/mccl/mccl.5960.2026_07_24_15_40_33.log
+muxi-eval-copy-worker-0:5961:5961 [6] MCCL INFO /root/mxlog/mccl/mccl.5961.2026_07_24_15_40_35.log
+muxi-eval-copy-worker-0:5962:5962 [7] MCCL INFO /root/mxlog/mccl/mccl.5962.2026_07_24_15_40_35.log
+rank8 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank8.jsonl (1 lines)
+rank14 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank14.jsonl (1 lines)
+rank9 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank9.jsonl (1 lines)
+rank15 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank15.jsonl (1 lines)
+rank13 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank13.jsonl (1 lines)
+rank10 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank10.jsonl (1 lines)
+rank11 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank11.jsonl (1 lines)
+rank12 wrote /tmp/qp-ecmp-incast-smoke-20260724_153951/qp1/rep1/ranks/p2p.rank12.jsonl (1 lines)

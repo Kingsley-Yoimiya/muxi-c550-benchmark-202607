@@ -1,0 +1,3 @@
+{"t_offset_s": 2604.9816, "window_idx": 2604, "wall_sec": 1785503249, "gap_ms": 207.441, "kind": "cuda_op"}
+{"t_offset_s": 3444.3049, "window_idx": 3444, "wall_sec": 1785504089, "gap_ms": 202.742, "kind": "cuda_op"}
+{"t_offset_s": 3597.2867, "window_idx": 3597, "wall_sec": 1785504242, "gap_ms": 225.581, "kind": "cuda_op"}

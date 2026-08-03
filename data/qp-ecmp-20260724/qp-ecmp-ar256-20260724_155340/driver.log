@@ -1,0 +1,20 @@
+=== QP-ECMP DRIVER run_id=qp-ecmp-ar256-20260724_155340 world=256 nnodes=32 mode=all_reduce ===
+QP_ARMS=default,1,2,4,8,16,32 repeats=3 sizes=256M incast_sizes=16M debug=WARN
+job=muxi-eval-copy parallel=16 local_root=/Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-ar256-20260724_155340
+ssh 多路复用已建立: /tmp/qp-ecmp-cm-%r-%h.sock
+--- [1/5] 忙闲全扫 ---
+Running pod 总数=128
+STAGE_BEGIN stage=scan pods=128 parallel=16 max_attempts=2 at=2026-07-24T15:53:43+08:00
+STAGE_ATTEMPT stage=scan attempt=1 pending=128
+STAGE_END stage=scan fail=none at=2026-07-24T15:54:00+08:00
+IDLE=127 BUSY/skip=1
+选中 32 台，rendezvous=muxi-eval-copy-worker-0 master_addr=muxi-eval-copy-worker-0.muxi-eval-copy
+--- [2/5] 打包 bundle 并上传跳板 ---
+bundle sha256=66f038ebe0de2359e87baef00240c4f29cf44d8a60ed32173b3b3c9733a0c491
+--- 上传 bundle 到 32 台 ---
+STAGE_BEGIN stage=upload pods=32 parallel=16 max_attempts=3 at=2026-07-24T15:54:01+08:00
+STAGE_ATTEMPT stage=upload attempt=1 pending=32
+STAGE_ATTEMPT stage=upload attempt=2 pending=31
+STAGE_ATTEMPT stage=upload attempt=3 pending=30
+STAGE_END stage=upload fail=muxi-eval-copy-worker-0:255 muxi-eval-copy-worker-1:255 muxi-eval-copy-worker-10:255 muxi-eval-copy-worker-100:255 muxi-eval-copy-worker-101:255 muxi-eval-copy-worker-102:255 muxi-eval-copy-worker-103:255 muxi-eval-copy-worker-104:255 muxi-eval-copy-worker-105:255 muxi-eval-copy-worker-106:255 muxi-eval-copy-worker-107:255 muxi-eval-copy-worker-108:255 muxi-eval-copy-worker-109:255 muxi-eval-copy-worker-11:255 muxi-eval-copy-worker-110:1 muxi-eval-copy-worker-111:255 muxi-eval-copy-worker-112:255 muxi-eval-copy-worker-113:255 muxi-eval-copy-worker-114:255 muxi-eval-copy-worker-115:1 muxi-eval-copy-worker-116:255 muxi-eval-copy-worker-117:255 muxi-eval-copy-worker-118:1 muxi-eval-copy-worker-119:255 muxi-eval-copy-worker-12:255 muxi-eval-copy-worker-121:255 muxi-eval-copy-worker-122:255 muxi-eval-copy-worker-123:255 muxi-eval-copy-worker-124:255 muxi-eval-copy-worker-126:255 at=2026-07-24T15:54:13+08:00
+FATAL: bundle 上传失败: muxi-eval-copy-worker-0:255 muxi-eval-copy-worker-1:255 muxi-eval-copy-worker-10:255 muxi-eval-copy-worker-100:255 muxi-eval-copy-worker-101:255 muxi-eval-copy-worker-102:255 muxi-eval-copy-worker-103:255 muxi-eval-copy-worker-104:255 muxi-eval-copy-worker-105:255 muxi-eval-copy-worker-106:255 muxi-eval-copy-worker-107:255 muxi-eval-copy-worker-108:255 muxi-eval-copy-worker-109:255 muxi-eval-copy-worker-11:255 muxi-eval-copy-worker-110:1 muxi-eval-copy-worker-111:255 muxi-eval-copy-worker-112:255 muxi-eval-copy-worker-113:255 muxi-eval-copy-worker-114:255 muxi-eval-copy-worker-115:1 muxi-eval-copy-worker-116:255 muxi-eval-copy-worker-117:255 muxi-eval-copy-worker-118:1 muxi-eval-copy-worker-119:255 muxi-eval-copy-worker-12:255 muxi-eval-copy-worker-121:255 muxi-eval-copy-worker-122:255 muxi-eval-copy-worker-123:255 muxi-eval-copy-worker-124:255 muxi-eval-copy-worker-126:255

@@ -1,0 +1,6 @@
+w16 n 256
+all_reduce 256M med=0.2587 n=16
+broadcast 256M med=0.2849 n=16
+all_gather 256M med=0.2687 n=16
+reduce_scatter 256M med=0.2674 n=16
+retain_vs_w8=0.128%

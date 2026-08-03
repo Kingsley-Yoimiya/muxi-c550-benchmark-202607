@@ -1,0 +1,61 @@
+glob /afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-smoke512/smoke.*.jsonl
+================================================================
+集群汇总   nodes=64   cards=1024
+分桶中位数:
+  [backend=metax, device_name=MetaX C550-PL, driver_version=unknown, firmware_version=unknown] func_tflops=168.4  hbm_gbps=1475.0  sustained_tflops=259.7
+判定: good=976  slow=48
+================================================================
+问题卡 (host / device / verdict / reasons):
+  yinjinrun-cs512-20260716-221823-worker-0  dev6  SLOW        sustained_tflops=60.6<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-0  dev6  SLOW        sustained_tflops=60.6<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-17  dev7  SLOW        sustained_tflops=68.5<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-17  dev7  SLOW        sustained_tflops=68.5<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-19  dev3  SLOW        func_tflops=129.1<134.7(med=168.4); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-19  dev3  SLOW        func_tflops=129.1<134.7(med=168.4); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-2  dev5  SLOW        func_tflops=134.1<134.7(med=168.4); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-2  dev5  SLOW        func_tflops=134.1<134.7(med=168.4); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-22  dev2  SLOW        sustained_tflops=58.1<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-22  dev2  SLOW        sustained_tflops=58.1<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-27  dev6  SLOW        sustained_tflops=60.5<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-27  dev6  SLOW        sustained_tflops=60.5<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-32  dev2  SLOW        sustained_tflops=60.0<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-32  dev2  SLOW        sustained_tflops=60.0<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-32  dev7  SLOW        sustained_tflops=63.4<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-32  dev7  SLOW        sustained_tflops=63.4<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-34  dev6  SLOW        sustained_tflops=58.4<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-34  dev6  SLOW        sustained_tflops=58.4<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-36  dev2  SLOW        sustained_tflops=60.5<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-36  dev2  SLOW        sustained_tflops=60.5<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-36  dev7  SLOW        sustained_tflops=53.8<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-36  dev7  SLOW        sustained_tflops=53.8<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-38  dev3  SLOW        sustained_tflops=66.1<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-38  dev3  SLOW        sustained_tflops=66.1<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-39  dev4  SLOW        sustained_tflops=56.6<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-39  dev4  SLOW        sustained_tflops=56.6<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-42  dev6  SLOW        sustained_tflops=55.3<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-42  dev6  SLOW        sustained_tflops=55.3<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-46  dev7  SLOW        sustained_tflops=194.4<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-46  dev7  SLOW        sustained_tflops=194.4<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-47  dev0  SLOW        sustained_tflops=59.9<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-47  dev0  SLOW        sustained_tflops=59.9<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-47  dev1  SLOW        sustained_tflops=68.6<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-47  dev1  SLOW        sustained_tflops=68.6<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-54  dev3  SLOW        sustained_tflops=58.0<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-54  dev3  SLOW        sustained_tflops=58.0<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-54  dev4  SLOW        sustained_tflops=58.1<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-54  dev4  SLOW        sustained_tflops=58.1<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-56  dev0  SLOW        sustained_tflops=62.5<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-56  dev0  SLOW        sustained_tflops=62.5<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-57  dev2  SLOW        sustained_tflops=66.8<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-57  dev2  SLOW        sustained_tflops=66.8<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-57  dev3  SLOW        sustained_tflops=70.7<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-57  dev3  SLOW        sustained_tflops=70.7<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-6  dev1  SLOW        sustained_tflops=14.1<207.8(med=259.7); slow-cause:power_cap(功耗墙,查功耗上限-pl/供电)
+  yinjinrun-cs512-20260716-221823-worker-6  dev1  SLOW        sustained_tflops=14.1<207.8(med=259.7); slow-cause:power_cap(功耗墙,查功耗上限-pl/供电)
+  yinjinrun-cs512-20260716-221823-worker-6  dev5  SLOW        sustained_tflops=32.9<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+  yinjinrun-cs512-20260716-221823-worker-6  dev5  SLOW        sustained_tflops=32.9<207.8(med=259.7); slow-cause:intrinsic(无降频/功耗有余量,疑似本征次品,建议换卡)
+================================================================
+[written] /afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-smoke512/smoke.cluster.json
+n_cards 1024
+summary {'good': 976, 'slow': 48}
+func_tflops n 1024 median 168.4036705745669

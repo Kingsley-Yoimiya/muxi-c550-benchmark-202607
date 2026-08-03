@@ -1,0 +1,1 @@
+AFS=/afs-a3-weight-share/yinjinrun.p/results/muxi-ar64-info-20260717_140105

@@ -1,0 +1,121 @@
+[rank7]:     return func(*args, **kwargs)
+[rank7]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank7]:     work = group.allreduce([tensor], opts)
+[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank7]: ncclInternalError: Internal check failed.
+[rank7]: Last error:
+[rank7]: Proxy Call to rank 7 failed (Connect)
+
+yushan-muxi-card-screen-128-cp-copy-master-0:60066:60216 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1335 MCCL WARN [Proxy Service 0] Failed to execute operation Connect from rank 0, retcode 2
+
+yushan-muxi-card-screen-128-cp-copy-master-0:60066:60929 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:68 MCCL WARN socketProgress: Connection closed by remote peer yushan-muxi-card-screen-128-cp-copy-master-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local<45487>
+
+yushan-muxi-card-screen-128-cp-copy-master-0:60066:60929 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1005 MCCL WARN Proxy Call to rank 0 failed (Connect)
+
+yushan-muxi-card-screen-128-cp-copy-master-0:60066:60066 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:403 MCCL WARN Rank 0 has no transport for recv peer 1 on channel 0/0
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/tmp/nccl_torch_bench.py", line 170, in <module>
+[rank0]:     main()
+[rank0]:   File "/tmp/nccl_torch_bench.py", line 50, in main
+[rank0]:     _run_bench(args)
+[rank0]:   File "/tmp/nccl_torch_bench.py", line 104, in _run_bench
+[rank0]:     dist.all_reduce(t)
+[rank0]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank0]:     return func(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank0]:     work = group.allreduce([tensor], opts)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank0]: ncclInternalError: Internal check failed.
+[rank0]: Last error:
+[rank0]: Proxy Call to rank 0 failed (Connect)
+
+yushan-muxi-card-screen-128-cp-copy-master-0:60073:60209 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.28<57091> failed : Connection reset by peer
+
+yushan-muxi-card-screen-128-cp-copy-master-0:60067:60204 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.180<58949> failed : Connection reset by peer
+
+yushan-muxi-card-screen-128-cp-copy-master-0:60071:60203 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.180<58949> failed : Connection reset by peer
+W0712 08:36:06.875000 59999 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 60066 closing signal SIGTERM
+W0712 08:36:06.876000 59999 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 60067 closing signal SIGTERM
+W0712 08:36:06.877000 59999 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 60068 closing signal SIGTERM
+W0712 08:36:06.878000 59999 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 60070 closing signal SIGTERM
+W0712 08:36:06.881000 59999 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 60071 closing signal SIGTERM
+W0712 08:36:06.884000 59999 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 60072 closing signal SIGTERM
+W0712 08:36:06.886000 59999 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 60073 closing signal SIGTERM
+E0712 08:36:07.337000 59999 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 3 (pid: 60069) of binary: /opt/conda/bin/python3.12
+Traceback (most recent call last):
+  File "/opt/conda/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/run.py", line 918, in main
+    run(args)
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/tmp/nccl_torch_bench.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-07-12_08:36:06
+  host      : yushan-muxi-card-screen-128-cp-copy-master-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 60069)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+====
+W0712 08:36:06.261000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21929 closing signal SIGTERM
+E0712 08:36:06.742000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 2 (pid: 21924) of binary: /opt/conda/bin/python3.12
+Traceback (most recent call last):
+  File "/opt/conda/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/run.py", line 918, in main
+    run(args)
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/tmp/nccl_torch_bench.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-07-12_08:36:06
+  host      : yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local
+  rank      : 12 (local_rank: 4)
+  exitcode  : 1 (pid: 21926)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-07-12_08:36:06
+  host      : yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local
+  rank      : 10 (local_rank: 2)
+  exitcode  : 1 (pid: 21924)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

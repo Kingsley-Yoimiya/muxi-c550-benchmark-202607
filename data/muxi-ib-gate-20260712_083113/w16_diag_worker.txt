@@ -1,0 +1,180 @@
+W0712 08:35:52.892000 21858 site-packages/torch/distributed/run.py:792] 
+W0712 08:35:52.892000 21858 site-packages/torch/distributed/run.py:792] *****************************************
+W0712 08:35:52.892000 21858 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0712 08:35:52.892000 21858 site-packages/torch/distributed/run.py:792] *****************************************
+yushan-muxi-card-screen-128-cp-copy-worker-0:21926:21926 [4] MCCL INFO yushan-muxi-card-screen-128-cp-copy-worker-0:21928:21928 [6] MCCL INFO /root/mxlog/mccl/mccl.21926.2026_07_12_08_35_59.log/root/mxlog/mccl/mccl.21928.2026_07_12_08_35_59.log
+yushan-muxi-card-screen-128-cp-copy-worker-0:21929:21929 [7] MCCL INFO /root/mxlog/mccl/mccl.21929.2026_07_12_08_35_59.log
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:21922 [0] MCCL INFO yushan-muxi-card-screen-128-cp-copy-worker-0:21927:21927 [5] MCCL INFO /root/mxlog/mccl/mccl.21922.2026_07_12_08_35_59.log/root/mxlog/mccl/mccl.21927.2026_07_12_08_35_59.log
+yushan-muxi-card-screen-128-cp-copy-worker-0:21924:21924 [2] MCCL INFO /root/mxlog/mccl/mccl.21924.2026_07_12_08_35_59.log
+yushan-muxi-card-screen-128-cp-copy-worker-0:21923:21923 [1] MCCL INFO /root/mxlog/mccl/mccl.21923.2026_07_12_08_35_59.log
+yushan-muxi-card-screen-128-cp-copy-worker-0:21925:21925 [3] MCCL INFO /root/mxlog/mccl/mccl.21925.2026_07_12_08_35_59.log
+yushan-muxi-card-screen-128-cp-copy-worker-0:21925:22068 [3] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1335 MCCL WARN [Proxy Service 11] Failed to execute operation Connect from rank 11, retcode 2
+yushan-muxi-card-screen-128-cp-copy-worker-0:21925:22843 [3] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:68 MCCL WARN socketProgress: Connection closed by remote peer yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local<49271>
+yushan-muxi-card-screen-128-cp-copy-worker-0:21925:22843 [3] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1005 MCCL WARN Proxy Call to rank 11 failed (Connect)
+yushan-muxi-card-screen-128-cp-copy-worker-0:21925:21925 [3] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:403 MCCL WARN Rank 11 has no transport for recv peer 13 on channel 0/0
+[rank11]: Traceback (most recent call last):
+[rank11]:   File "/tmp/nccl_torch_bench.py", line 170, in <module>
+[rank11]:   File "/tmp/nccl_torch_bench.py", line 50, in main
+[rank11]:   File "/tmp/nccl_torch_bench.py", line 104, in _run_bench
+[rank11]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank11]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank11]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank11]: ncclInternalError: Internal check failed.
+[rank11]: Last error:
+[rank11]: Proxy Call to rank 11 failed (Connect)
+yushan-muxi-card-screen-128-cp-copy-worker-0:21926:22070 [4] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1335 MCCL WARN [Proxy Service 12] Failed to execute operation Connect from rank 12, retcode 2
+yushan-muxi-card-screen-128-cp-copy-worker-0:21926:22830 [4] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:68 MCCL WARN socketProgress: Connection closed by remote peer yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local<34577>
+yushan-muxi-card-screen-128-cp-copy-worker-0:21926:22830 [4] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1005 MCCL WARN Proxy Call to rank 12 failed (Connect)
+yushan-muxi-card-screen-128-cp-copy-worker-0:21926:21926 [4] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:403 MCCL WARN Rank 12 has no transport for recv peer 14 on channel 0/0
+[rank12]: Traceback (most recent call last):
+[rank12]:   File "/tmp/nccl_torch_bench.py", line 170, in <module>
+[rank12]:   File "/tmp/nccl_torch_bench.py", line 50, in main
+[rank12]:   File "/tmp/nccl_torch_bench.py", line 104, in _run_bench
+[rank12]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank12]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank12]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank12]: ncclInternalError: Internal check failed.
+[rank12]: Last error:
+[rank12]: Proxy Call to rank 12 failed (Connect)
+yushan-muxi-card-screen-128-cp-copy-worker-0:21929:22074 [7] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1335 MCCL WARN [Proxy Service 15] Failed to execute operation Connect from rank 15, retcode 2
+yushan-muxi-card-screen-128-cp-copy-worker-0:21929:22848 [7] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:68 MCCL WARN socketProgress: Connection closed by remote peer yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local<50719>
+yushan-muxi-card-screen-128-cp-copy-worker-0:21929:22848 [7] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1005 MCCL WARN Proxy Call to rank 15 failed (Connect)
+yushan-muxi-card-screen-128-cp-copy-worker-0:21929:21929 [7] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:403 MCCL WARN Rank 15 has no transport for send peer 13 on channel 0/0
+[rank15]: Traceback (most recent call last):
+[rank15]:   File "/tmp/nccl_torch_bench.py", line 170, in <module>
+[rank15]:   File "/tmp/nccl_torch_bench.py", line 50, in main
+[rank15]:   File "/tmp/nccl_torch_bench.py", line 104, in _run_bench
+[rank15]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank15]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank15]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank15]: ncclInternalError: Internal check failed.
+[rank15]: Last error:
+[rank15]: Proxy Call to rank 15 failed (Connect)
+yushan-muxi-card-screen-128-cp-copy-worker-0:21924:22852 [2] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.28<58463> failed : Software caused connection abort
+yushan-muxi-card-screen-128-cp-copy-worker-0:21924:21924 [2] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:403 MCCL WARN Rank 10 has no transport for recv peer 11 on channel 0/0
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:22072 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1335 MCCL WARN [Proxy Service 8] Failed to execute operation Connect from rank 8, retcode 2
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:22857 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:68 MCCL WARN socketProgress: Connection closed by remote peer yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local<53661>
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:22857 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1005 MCCL WARN Proxy Call to rank 8 failed (Connect)
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:21922 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:403 MCCL WARN Rank 8 has no transport for recv peer 9 on channel 0/0
+[rank8]: Traceback (most recent call last):
+[rank8]:   File "/tmp/nccl_torch_bench.py", line 170, in <module>
+[rank8]:   File "/tmp/nccl_torch_bench.py", line 50, in main
+[rank8]:   File "/tmp/nccl_torch_bench.py", line 104, in _run_bench
+[rank8]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank8]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank8]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank8]: ncclInternalError: Internal check failed.
+[rank8]: Last error:
+[rank8]: Proxy Call to rank 8 failed (Connect)
+[rank10]: Traceback (most recent call last):
+[rank10]:   File "/tmp/nccl_torch_bench.py", line 170, in <module>
+[rank10]:   File "/tmp/nccl_torch_bench.py", line 50, in main
+[rank10]:   File "/tmp/nccl_torch_bench.py", line 104, in _run_bench
+[rank10]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank10]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank10]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank10]: ncclInternalError: Internal check failed.
+[rank10]: Last error:
+[rank10]: socketStartConnect: Connect to 10.120.29.28<58463> failed : Software caused connection abort
+W0712 08:36:06.253000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21922 closing signal SIGTERM
+W0712 08:36:06.254000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21923 closing signal SIGTERM
+[rank15]:     return func(*args, **kwargs)
+[rank15]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank15]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank15]:     work = group.allreduce([tensor], opts)
+[rank15]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank15]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank15]: ncclInternalError: Internal check failed.
+[rank15]: Last error:
+[rank15]: Proxy Call to rank 15 failed (Connect)
+
+yushan-muxi-card-screen-128-cp-copy-worker-0:21924:22852 [2] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.28<58463> failed : Software caused connection abort
+
+yushan-muxi-card-screen-128-cp-copy-worker-0:21924:21924 [2] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:403 MCCL WARN Rank 10 has no transport for recv peer 11 on channel 0/0
+
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:22072 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1335 MCCL WARN [Proxy Service 8] Failed to execute operation Connect from rank 8, retcode 2
+
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:22857 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:68 MCCL WARN socketProgress: Connection closed by remote peer yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local<53661>
+
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:22857 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:1005 MCCL WARN Proxy Call to rank 8 failed (Connect)
+
+yushan-muxi-card-screen-128-cp-copy-worker-0:21922:21922 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/proxy.cc:403 MCCL WARN Rank 8 has no transport for recv peer 9 on channel 0/0
+[rank8]: Traceback (most recent call last):
+[rank8]:   File "/tmp/nccl_torch_bench.py", line 170, in <module>
+[rank8]:     main()
+[rank8]:   File "/tmp/nccl_torch_bench.py", line 50, in main
+[rank8]:     _run_bench(args)
+[rank8]:   File "/tmp/nccl_torch_bench.py", line 104, in _run_bench
+[rank8]:     dist.all_reduce(t)
+[rank8]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank8]:     return func(*args, **kwargs)
+[rank8]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank8]:     work = group.allreduce([tensor], opts)
+[rank8]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank8]: ncclInternalError: Internal check failed.
+[rank8]: Last error:
+[rank8]: Proxy Call to rank 8 failed (Connect)
+[rank10]: Traceback (most recent call last):
+[rank10]:   File "/tmp/nccl_torch_bench.py", line 170, in <module>
+[rank10]:     main()
+[rank10]:   File "/tmp/nccl_torch_bench.py", line 50, in main
+[rank10]:     _run_bench(args)
+[rank10]:   File "/tmp/nccl_torch_bench.py", line 104, in _run_bench
+[rank10]:     dist.all_reduce(t)
+[rank10]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank10]:     return func(*args, **kwargs)
+[rank10]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/opt/conda/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py", line 2932, in all_reduce
+[rank10]:     work = group.allreduce([tensor], opts)
+[rank10]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]: torch.distributed.DistBackendError: NCCL error in: /workspace/framework/mcPytorch/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:3150, internal error, NCCL version 2.16.5
+[rank10]: ncclInternalError: Internal check failed.
+[rank10]: Last error:
+[rank10]: socketStartConnect: Connect to 10.120.29.28<58463> failed : Software caused connection abort
+W0712 08:36:06.253000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21922 closing signal SIGTERM
+W0712 08:36:06.254000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21923 closing signal SIGTERM
+W0712 08:36:06.255000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21925 closing signal SIGTERM
+W0712 08:36:06.257000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21927 closing signal SIGTERM
+W0712 08:36:06.258000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21928 closing signal SIGTERM
+W0712 08:36:06.261000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 21929 closing signal SIGTERM
+E0712 08:36:06.742000 21858 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 2 (pid: 21924) of binary: /opt/conda/bin/python3.12
+Traceback (most recent call last):
+  File "/opt/conda/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/run.py", line 918, in main
+    run(args)
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/tmp/nccl_torch_bench.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-07-12_08:36:06
+  host      : yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local
+  rank      : 12 (local_rank: 4)
+  exitcode  : 1 (pid: 21926)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-07-12_08:36:06
+  host      : yushan-muxi-card-screen-128-cp-copy-worker-0.yushan-muxi-card-screen-128-cp-copy.default.svc.cluster.local
+  rank      : 10 (local_rank: 2)
+  exitcode  : 1 (pid: 21924)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

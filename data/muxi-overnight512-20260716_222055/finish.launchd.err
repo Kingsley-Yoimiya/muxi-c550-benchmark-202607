@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/Users/yinjinrun/random-thing/logs/muxi-overnight512-20260716_222055/finish_watch.py", line 111, in <module>
+    bash(
+  File "/Users/yinjinrun/random-thing/logs/muxi-overnight512-20260716_222055/finish_watch.py", line 30, in bash
+    r = subprocess.run(["bash", "-lc", full], capture_output=True, text=True, timeout=timeout, env=env)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 507, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1134, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1980, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1178, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['bash', '-lc', 'cd /Users/yinjinrun/random-thing/project/lab-workspace && source scripts/cluster/muxi.env && source scripts/cluster/job_helpers.sh && set +e && cluster_pod_exec_i "$CLUSTER_POD" "tar -C /afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-smoke512 -cf - --exclude=\'*.run.log\' ." > /tmp/pull_smoke_durable.tar']' timed out after 600 seconds
+./smoke.merged.jsonl: Truncated tar archive: Unknown error: -1
+tar: Error exit delayed from previous errors.

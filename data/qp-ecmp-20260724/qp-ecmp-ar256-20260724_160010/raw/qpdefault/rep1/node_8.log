@@ -1,0 +1,50 @@
+W0724 16:00:39.508000 205 site-packages/torch/distributed/run.py:792] 
+W0724 16:00:39.508000 205 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:00:39.508000 205 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:00:39.508000 205 site-packages/torch/distributed/run.py:792] *****************************************
+GPU_MAPPING rank=70 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:306:306 [6] MCCL INFO /root/mxlog/mccl/mccl.306.2026_07_24_16_01_10.log
+GPU_MAPPING rank=67 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:303:303 [3] MCCL INFO /root/mxlog/mccl/mccl.303.2026_07_24_16_01_11.log
+GPU_MAPPING rank=68 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:304:304 [4] MCCL INFO /root/mxlog/mccl/mccl.304.2026_07_24_16_01_11.log
+GPU_MAPPING rank=64 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:300:300 [0] MCCL INFO /root/mxlog/mccl/mccl.300.2026_07_24_16_01_11.log
+GPU_MAPPING rank=71 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:307:307 [7] MCCL INFO /root/mxlog/mccl/mccl.307.2026_07_24_16_01_11.log
+GPU_MAPPING rank=65 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:301:301 [1] MCCL INFO /root/mxlog/mccl/mccl.301.2026_07_24_16_01_11.log
+GPU_MAPPING rank=66 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:302:302 [2] MCCL INFO /root/mxlog/mccl/mccl.302.2026_07_24_16_01_11.log
+GPU_MAPPING rank=69 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:305:305 [5] MCCL INFO /root/mxlog/mccl/mccl.305.2026_07_24_16_01_12.log
+rank66 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank66.jsonl (1 lines)
+rank71 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank71.jsonl (1 lines)
+rank67 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank67.jsonl (1 lines)
+rank64 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank64.jsonl (1 lines)
+rank68 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank68.jsonl (1 lines)
+rank69 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank69.jsonl (1 lines)
+rank70 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank70.jsonl (1 lines)
+rank65 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank65.jsonl (1 lines)
+
+muxi-eval-copy-worker-105:306:453 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.181<34661> failed : Connection reset by peer
+
+muxi-eval-copy-worker-105:306:453 [32681] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.181<34661> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:301:456 [32657] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.28.221<60531> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:306:453 [32681] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.181<34661> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:307:451 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.166<50101> failed : Connection reset by peer
+
+muxi-eval-copy-worker-105:302:452 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.166<50101> failed : Connection reset by peer
+
+muxi-eval-copy-worker-105:301:456 [32657] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.28.221<60531> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:305:455 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.166<34555> failed : Connection reset by peer
+
+muxi-eval-copy-worker-105:305:455 [32642] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.166<43219> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:304:458 [32636] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.166<58253> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:304:458 [32636] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.166<51969> failed : Software caused connection abort

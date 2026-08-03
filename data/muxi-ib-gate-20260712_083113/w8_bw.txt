@@ -1,0 +1,16 @@
+all_reduce          1M  n= 8  med=   8.984  max=   9.533
+all_reduce         16M  n= 8  med=  65.166  max=  65.183
+all_reduce         64M  n= 8  med= 138.050  max= 138.074
+all_reduce        256M  n= 8  med= 202.543  max= 202.649
+all_gather          1M  n= 8  med=   2.152  max=   2.156
+all_gather         16M  n= 8  med=  21.936  max=  21.941
+all_gather         64M  n= 8  med=  59.802  max=  59.820
+all_gather        256M  n= 8  med= 116.334  max= 116.364
+reduce_scatter      1M  n= 8  med=   1.966  max=   1.967
+reduce_scatter     16M  n= 8  med=  21.047  max=  21.058
+reduce_scatter     64M  n= 8  med=  59.855  max=  59.879
+reduce_scatter    256M  n= 8  med= 113.435  max= 113.483
+broadcast           1M  n= 8  med=   6.728  max=   6.732
+broadcast          16M  n= 8  med=  22.222  max=  22.237
+broadcast          64M  n= 8  med=  58.536  max=  58.541
+broadcast         256M  n= 8  med= 115.533  max= 115.540

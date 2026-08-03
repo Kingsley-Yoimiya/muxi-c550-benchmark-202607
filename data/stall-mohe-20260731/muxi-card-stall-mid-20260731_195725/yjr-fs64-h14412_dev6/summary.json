@@ -1,0 +1,30 @@
+{
+  "card_id": "yjr-fs64-h14412_dev6",
+  "device": 6,
+  "backend": "cuda",
+  "started_at": "2026-07-31T19:57:34",
+  "npu": {
+    "card_id": "yjr-fs64-h14412_dev6",
+    "device": 6,
+    "backend": "cuda",
+    "hostname": "yjr-fs64-h14412",
+    "planned_duration_s": 1200.0,
+    "elapsed_s": 1200.0,
+    "duration_s": 1200.0,
+    "window_sec": 1.0,
+    "hole_threshold_ms": 200.0,
+    "n_windows": 1201,
+    "n_hit_windows": 8,
+    "p_window_empirical": 0.006661115736885929,
+    "n_stall_events": 8,
+    "n_ops": 10025860,
+    "gap_ms_min": 207.0427171420306,
+    "gap_ms_max": 227.88038500584662,
+    "gap_ms_p50": 213.46960100345314,
+    "run_status": "complete",
+    "status": "ok"
+  },
+  "status": "ok",
+  "finished_at": "2026-07-31T20:17:41",
+  "updated_at": "2026-07-31T20:17:41"
+}

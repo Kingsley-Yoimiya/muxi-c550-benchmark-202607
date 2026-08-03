@@ -1,0 +1,53 @@
+{
+  "run_dir": "/Users/yinjinrun/Codespace/myportal/results/muxi-mohe/muxi-card-stall-fast-20260731_122355",
+  "n_cards": 64,
+  "n_cards_with_stall": 6,
+  "total_stall_events": 40,
+  "total_card_sec": 230400.0,
+  "total_ops": 1992876460,
+  "lambda_per_card_per_s": 0.00017361108323085906,
+  "lambda_per_card_per_min": 0.010416664993851544,
+  "ops_per_s_median": 8795.5,
+  "p_sync": 1.9738625800791207e-08,
+  "p_sync_one_in_N": 50662088.13583749,
+  "Lambda_cluster_per_s": 0.01111110932677498,
+  "stall_gap_ms_p50_across_hot_cards": 212.04752137418836,
+  "hot_cards_top10": [
+    {
+      "card_id": "yjr-fs64-h14412_dev1",
+      "n_stall_events": 17,
+      "rate_per_min": 0.2833333333333333,
+      "gap_ms_p50": 209.23347608186305
+    },
+    {
+      "card_id": "yjr-fs64-h1444_dev5",
+      "n_stall_events": 13,
+      "rate_per_min": 0.21666666666666665,
+      "gap_ms_p50": 213.47834612242877
+    },
+    {
+      "card_id": "yjr-fs64-h1442_dev1",
+      "n_stall_events": 3,
+      "rate_per_min": 0.05,
+      "gap_ms_p50": 207.4412249494344
+    },
+    {
+      "card_id": "yjr-fs64-h1443_dev4",
+      "n_stall_events": 3,
+      "rate_per_min": 0.05,
+      "gap_ms_p50": 211.8198019452393
+    },
+    {
+      "card_id": "yjr-fs64-h1448_dev0",
+      "n_stall_events": 3,
+      "rate_per_min": 0.05,
+      "gap_ms_p50": 212.27524080313742
+    },
+    {
+      "card_id": "yjr-fs64-h1447_dev4",
+      "n_stall_events": 1,
+      "rate_per_min": 0.016666666666666666,
+      "gap_ms_p50": 218.08321308344603
+    }
+  ]
+}

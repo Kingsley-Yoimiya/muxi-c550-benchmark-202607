@@ -1,0 +1,8 @@
+=== QP-ECMP DRIVER run_id=qp-ecmp-ar512-20260724_161041 world=512 nnodes=64 mode=all_reduce ===
+QP_ARMS=1,4,16 repeats=5 sizes=256M incast_sizes=16M debug=WARN
+job=muxi-eval-copy parallel=16 local_root=/Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-ar512-20260724_161041
+ssh 多路复用已建立: /tmp/qp-ecmp-cm-%r-%h.sock
+--- [1/5] 忙闲全扫 ---
+Running pod 总数=128
+STAGE_BEGIN stage=scan pods=128 parallel=16 max_attempts=2 at=2026-07-24T16:10:42+08:00
+STAGE_ATTEMPT stage=scan attempt=1 pending=128

@@ -1,0 +1,370 @@
+[2026-07-16 22:52:28] finish_watch start
+[2026-07-16 22:52:30] constit[1] rc=0 DONE=63 JSONL=63
+[2026-07-16 22:52:31] constitution coverage ok
+[2026-07-16 22:52:31] aggregate constitution
+[2026-07-16 22:52:36] scale campaign
+[2026-07-16 22:52:36] MASTER_IP=10.120.19.4
+[2026-07-16 22:52:36] FIRE 32
+[2026-07-16 22:53:19] w32[0] error: error sending request: Post "https://10.140.158.130:3231/api/v1/namespaces/default/pods/yinjinrun-cs512-20260716-221823-master-0/exec?command=bash&command=-lc&command=ok%3D0%3B+fail%3D0%3B+miss%3D0%3B+for+r+in+%24%28seq+0+3%29%3B+do+if+%5B%5B+-f+%2Fafs-a3-weight-share%2Fyinjinrun.p%2Fresults%2Fmuxi-ib-gate-20260716_222055%2Fscale_32.node_%24r.done+%5D%5D%3B+then+ok%3D%24%28%28ok%2B1%29%29%3B+elif+%5B%5B+-f+%2Fafs-a3-weight-share%2Fyinjinrun.p%2Fresults%2Fmuxi-ib-gate-20260716_222055%2Fscale_32.node_%24r.fail+%5D%5D%3B+then+fail%3D%24%28%28fail%2B1%29%29%3B+else+miss%3D%24%28%28miss%2B1%29%29%3B+fi%3B+done%3B+echo+OK%3D%24ok+FAIL%3D%24fail+MISS%3D%24miss&container=pytorch&stderr=true&stdout=true": EOF
+[2026-07-16 22:53:41] w32[1] OK=0 FAIL=0 MISS=4
+[2026-07-16 22:54:03] w32[2] OK=4 FAIL=0 MISS=0
+[2026-07-16 22:54:03] FIRE 64
+[2026-07-16 22:55:15] w64[0] OK=0 FAIL=0 MISS=8
+[2026-07-16 22:55:37] w64[1] OK=0 FAIL=0 MISS=8
+[2026-07-16 22:56:00] w64[2] OK=8 FAIL=0 MISS=0
+[2026-07-16 22:56:00] FIRE 128
+[2026-07-16 22:58:16] w128[0] OK=0 FAIL=0 MISS=16
+[2026-07-16 22:58:38] w128[1] OK=0 FAIL=0 MISS=16
+[2026-07-16 22:59:01] w128[2] OK=2 FAIL=0 MISS=14
+[2026-07-16 22:59:24] w128[3] OK=16 FAIL=0 MISS=0
+[2026-07-16 22:59:24] FIRE 256
+[2026-07-16 23:03:45] w256[0] OK=0 FAIL=0 MISS=32
+[2026-07-16 23:04:08] w256[1] OK=0 FAIL=0 MISS=32
+[2026-07-16 23:04:32] w256[2] OK=0 FAIL=0 MISS=32
+[2026-07-16 23:04:54] w256[3] OK=32 FAIL=0 MISS=0
+[2026-07-16 23:04:54] FIRE 512
+[2026-07-16 23:13:28] w512[0] OK=0 FAIL=0 MISS=64
+[2026-07-16 23:13:50] w512[1] OK=0 FAIL=0 MISS=64
+[2026-07-16 23:14:12] w512[2] OK=0 FAIL=0 MISS=64
+[2026-07-16 23:14:34] w512[3] OK=0 FAIL=0 MISS=64
+[2026-07-16 23:14:56] w512[4] OK=64 FAIL=0 MISS=0
+[2026-07-16 23:14:56] pull
+[2026-07-16 23:24:56] finish_watch start
+[2026-07-16 23:24:58] constit[1] rc=0 DONE=64 JSONL=64
+[2026-07-16 23:24:58] constitution coverage ok
+[2026-07-16 23:24:58] aggregate constitution
+[2026-07-16 23:25:03] scale campaign
+[2026-07-16 23:25:04] MASTER_IP=10.120.19.4
+[2026-07-16 23:25:04] FIRE 32
+[2026-07-16 23:25:44] w32[0] OK=0 FAIL=0 MISS=4
+[2026-07-16 23:26:06] w32[1] OK=4 FAIL=0 MISS=0
+[2026-07-16 23:26:06] FIRE 64
+[2026-07-19 11:49:32] finish_watch start
+[2026-07-19 11:49:40] constit[1] rc=0 DONE=64 JSONL=64
+[2026-07-19 11:49:40] constitution coverage ok
+[2026-07-19 11:49:40] aggregate constitution
+[2026-07-19 11:49:46] scale campaign
+[2026-07-19 11:49:46] MASTER_IP=10.120.19.4
+[2026-07-19 11:49:46] FIRE 32
+[2026-07-19 11:50:11] w32[0] OK=0 FAIL=0 MISS=4
+[2026-07-19 11:50:33] w32[1] OK=4 FAIL=0 MISS=0
+[2026-07-19 11:50:33] FIRE 64
+[2026-07-19 11:50:55] w64[0] OK=0 FAIL=0 MISS=8
+[2026-07-19 11:51:17] w64[1] OK=0 FAIL=0 MISS=8
+[2026-07-19 11:51:40] w64[2] OK=8 FAIL=0 MISS=0
+[2026-07-19 11:51:40] FIRE 128
+[2026-07-19 11:52:05] w128[0] OK=0 FAIL=0 MISS=16
+[2026-07-19 11:52:27] w128[1] OK=0 FAIL=0 MISS=16
+[2026-07-19 11:52:49] w128[2] OK=16 FAIL=0 MISS=0
+[2026-07-19 11:52:49] FIRE 256
+[2026-07-19 11:53:19] w256[0] OK=0 FAIL=0 MISS=32
+[2026-07-19 11:53:41] w256[1] OK=0 FAIL=0 MISS=32
+[2026-07-19 11:54:03] w256[2] OK=0 FAIL=0 MISS=32
+[2026-07-19 11:54:25] w256[3] OK=32 FAIL=0 MISS=0
+[2026-07-19 11:54:25] FIRE 512
+[2026-07-19 11:55:19] w512[0] OK=0 FAIL=0 MISS=64
+[2026-07-19 11:55:41] w512[1] OK=0 FAIL=0 MISS=64
+[2026-07-19 11:56:03] w512[2] OK=0 FAIL=0 MISS=64
+[2026-07-19 11:56:26] w512[3] OK=0 FAIL=0 MISS=64
+[2026-07-19 11:56:48] w512[4] OK=64 FAIL=0 MISS=0
+[2026-07-19 11:56:48] pull
+[2026-07-19 11:59:37] FINISH_DONE
+[2026-07-26 23:32:42] finish_watch start
+[2026-07-26 23:32:46] constit[1] rc=1 The connection to the server 10.140.158.130:3231 was refused - did you specify the right host or port?
+[2026-07-26 23:34:47] constit[2] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:36:47] constit[3] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:38:47] constit[4] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:40:50] constit[5] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:42:51] constit[6] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:44:53] constit[7] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:46:54] constit[8] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:48:54] constit[9] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:50:54] constit[10] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:52:55] constit[11] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:54:55] constit[12] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:56:56] constit[13] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-26 23:58:57] constit[14] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:00:57] constit[15] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:02:58] constit[16] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:04:59] constit[17] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:07:01] constit[18] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:09:02] constit[19] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:11:02] constit[20] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:13:03] constit[21] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:15:03] constit[22] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:17:04] constit[23] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:19:04] constit[24] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:21:05] constit[25] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:23:05] constit[26] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:25:06] constit[27] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:27:06] constit[28] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:29:07] constit[29] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:31:07] constit[30] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:33:08] constit[31] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:35:08] constit[32] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:37:09] constit[33] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:39:09] constit[34] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:41:10] constit[35] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:43:10] constit[36] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:45:11] constit[37] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:47:11] constit[38] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:49:12] constit[39] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:51:13] constit[40] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:53:13] constit[41] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:55:14] constit[42] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:57:14] constit[43] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 00:59:14] constit[44] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:01:15] constit[45] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:03:15] constit[46] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:05:16] constit[47] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:07:16] constit[48] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:09:17] constit[49] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:11:17] constit[50] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:13:18] constit[51] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:15:18] constit[52] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:17:19] constit[53] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:19:19] constit[54] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:21:19] constit[55] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:23:20] constit[56] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:25:20] constit[57] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:27:21] constit[58] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:29:21] constit[59] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:31:22] constit[60] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:33:22] constit[61] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:35:23] constit[62] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:37:24] constit[63] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:39:24] constit[64] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:41:25] constit[65] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:43:25] constit[66] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:45:26] constit[67] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:47:26] constit[68] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:49:27] constit[69] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:51:27] constit[70] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:53:27] constit[71] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:55:28] constit[72] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:57:28] constit[73] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 01:59:29] constit[74] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:01:29] constit[75] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:03:30] constit[76] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:05:32] constit[77] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:07:35] constit[78] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:09:42] constit[79] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:11:43] constit[80] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:13:43] constit[81] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:15:44] constit[82] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:17:45] constit[83] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:19:45] constit[84] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:21:46] constit[85] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:23:47] constit[86] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:25:48] constit[87] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:27:48] constit[88] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:29:49] constit[89] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:31:49] constit[90] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:33:50] constit[91] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:35:51] constit[92] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:37:51] constit[93] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:39:52] constit[94] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:41:52] constit[95] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:43:53] constit[96] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:45:54] constit[97] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:47:54] constit[98] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:49:55] constit[99] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:51:55] constit[100] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:53:56] constit[101] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:55:57] constit[102] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:57:57] constit[103] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 02:59:58] constit[104] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:01:59] constit[105] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:04:03] constit[106] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:06:03] constit[107] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:08:04] constit[108] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:10:04] constit[109] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:12:05] constit[110] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:14:05] constit[111] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:16:06] constit[112] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:18:06] constit[113] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:20:07] constit[114] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:22:08] constit[115] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:24:08] constit[116] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:26:09] constit[117] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:28:09] constit[118] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:30:10] constit[119] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:32:10] constit[120] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:34:11] constit[121] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:36:12] constit[122] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:38:12] constit[123] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:40:13] constit[124] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:42:13] constit[125] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:44:13] constit[126] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:46:14] constit[127] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:48:15] constit[128] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:50:15] constit[129] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:52:16] constit[130] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:54:16] constit[131] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:56:17] constit[132] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 03:58:17] constit[133] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:00:18] constit[134] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:02:18] constit[135] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:04:19] constit[136] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:06:20] constit[137] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:08:20] constit[138] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:10:21] constit[139] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:12:22] constit[140] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:14:22] constit[141] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:16:23] constit[142] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:18:23] constit[143] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:20:24] constit[144] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:22:25] constit[145] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:24:26] constit[146] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:26:26] constit[147] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:28:27] constit[148] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:30:28] constit[149] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:32:28] constit[150] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:34:28] constit[151] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:36:29] constit[152] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:38:30] constit[153] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:40:31] constit[154] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:42:31] constit[155] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:44:32] constit[156] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:46:32] constit[157] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:48:33] constit[158] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:50:33] constit[159] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:52:34] constit[160] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:54:35] constit[161] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:56:35] constit[162] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 04:58:36] constit[163] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:00:36] constit[164] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:02:37] constit[165] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:04:37] constit[166] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:06:38] constit[167] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:08:39] constit[168] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:10:39] constit[169] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:12:40] constit[170] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:14:40] constit[171] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:16:41] constit[172] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:18:41] constit[173] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:20:42] constit[174] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:22:42] constit[175] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:24:43] constit[176] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:26:43] constit[177] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:28:44] constit[178] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:30:44] constit[179] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:32:45] constit[180] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:34:46] constit[181] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:36:47] constit[182] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:38:47] constit[183] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:40:48] constit[184] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:42:48] constit[185] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:44:49] constit[186] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:46:50] constit[187] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:48:50] constit[188] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:50:51] constit[189] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:52:51] constit[190] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:54:52] constit[191] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:56:52] constit[192] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 05:58:53] constit[193] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:00:53] constit[194] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:02:54] constit[195] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:04:55] constit[196] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:06:55] constit[197] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:08:56] constit[198] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:10:56] constit[199] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:12:57] constit[200] rc=1 Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:14:57] constitution wait timeout — continue anyway
+[2026-07-27 06:14:57] aggregate constitution
+[2026-07-27 06:14:57] scale campaign
+[2026-07-27 06:14:58] MASTER_IP=Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:14:58] FIRE 32
+[2026-07-27 06:14:58] w32[0] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:15:18] w32[1] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:15:39] w32[2] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:15:59] w32[3] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:16:23] w32[4] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:16:44] w32[5] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:17:05] w32[6] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:17:25] w32[7] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:17:46] w32[8] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:18:06] w32[9] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:18:27] w32[10] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:18:47] w32[11] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:19:08] w32[12] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:19:28] w32[13] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:19:49] w32[14] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:20:10] w32[15] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:20:30] w32[16] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:20:51] w32[17] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:21:11] w32[18] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:21:32] w32[19] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:21:52] w32[20] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:22:12] w32[21] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:22:33] w32[22] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:22:54] w32[23] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:23:14] w32[24] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:23:35] w32[25] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:23:55] w32[26] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:24:16] w32[27] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:24:36] w32[28] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:24:56] w32[29] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:25:17] w32[30] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:25:38] w32[31] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:25:58] w32[32] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:26:19] w32[33] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:26:39] w32[34] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:26:59] w32[35] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:27:20] w32[36] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:27:42] w32[37] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:28:02] w32[38] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:28:23] w32[39] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:28:43] w32[40] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:29:03] w32[41] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:29:24] w32[42] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:29:45] w32[43] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:30:05] w32[44] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:30:26] w32[45] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:30:46] w32[46] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:31:07] w32[47] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:31:27] w32[48] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:31:48] w32[49] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:32:08] w32[50] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:32:29] w32[51] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:32:49] w32[52] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:33:10] w32[53] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:33:31] w32[54] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:33:51] w32[55] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:34:12] w32[56] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:34:32] w32[57] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:34:53] w32[58] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:35:13] w32[59] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:35:34] w32[60] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:35:55] w32[61] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:36:15] w32[62] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:36:35] w32[63] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:36:56] w32[64] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:37:17] w32[65] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:37:37] w32[66] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:37:58] w32[67] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:38:18] w32[68] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:38:39] w32[69] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:38:59] w32[70] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:39:20] w32[71] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:39:40] w32[72] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:40:01] w32[73] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:40:22] w32[74] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:40:43] w32[75] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:41:03] w32[76] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:41:24] w32[77] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:41:44] w32[78] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:42:05] w32[79] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:42:26] w32[80] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:42:46] w32[81] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:43:07] w32[82] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:43:27] w32[83] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:43:48] w32[84] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:44:08] w32[85] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:44:29] w32[86] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:44:50] w32[87] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:45:10] w32[88] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:45:31] w32[89] Error from server (NotFound): pods "yinjinrun-cs512-20260716-221823-master-0" not found
+[2026-07-27 06:45:51] STOP_SCALE 32
+[2026-07-27 06:45:51] pull
+[2026-07-27 06:45:53] FINISH_DONE

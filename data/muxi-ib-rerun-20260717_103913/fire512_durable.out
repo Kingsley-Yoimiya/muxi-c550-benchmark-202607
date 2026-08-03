@@ -1,0 +1,4 @@
+DURABLE_FIRE world=512 port=29773 master=10.120.19.4 2026-07-17T11:58:40+08:00
+fired r=0 pod=yinjinrun-cs512-20260716-221823-master-0
+fired r=1 pod=yinjinrun-cs512-20260716-221823-worker-0
+fired r=2 pod=yinjinrun-cs512-20260716-221823-worker-1

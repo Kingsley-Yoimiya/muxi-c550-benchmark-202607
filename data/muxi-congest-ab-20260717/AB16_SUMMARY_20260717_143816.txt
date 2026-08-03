@@ -1,0 +1,21 @@
+serial 0-1 23.829
+concurrent 0-1 23.749
+serial 10-11 23.853
+concurrent 10-11 23.751
+serial 12-13 23.371
+concurrent 12-13 23.753
+serial 14-15 23.800
+concurrent 14-15 23.744
+serial 2-3 21.433
+concurrent 2-3 23.754
+serial 4-5 23.575
+concurrent 4-5 23.755
+serial 6-7 23.819
+concurrent 6-7 23.752
+serial 8-9 23.859
+concurrent 8-9 23.757
+---
+serial n=8 med=23.809 min=21.433 max=23.859
+concurrent n=8 med=23.753 min=23.744 max=23.757
+keep%=99.8
+AFS=/afs-a3-weight-share/yinjinrun.p/results/muxi-congest-ab16-20260717_143816

@@ -1,0 +1,125 @@
++ export HTTPS_PROXY=http://127.0.0.1:7897 HTTP_PROXY=http://127.0.0.1:7897
++ HTTPS_PROXY=http://127.0.0.1:7897
++ HTTP_PROXY=http://127.0.0.1:7897
++ export NO_PROXY=127.0.0.1,localhost
++ NO_PROXY=127.0.0.1,localhost
++ export KUBECONFIG=/Users/yinjinrun/.kube/config-vc-c550-h3c-test.yaml
++ KUBECONFIG=/Users/yinjinrun/.kube/config-vc-c550-h3c-test.yaml
++ export CLUSTER_JOB_OVERRIDE=yinjinrun-cs512-20260716-221823
++ CLUSTER_JOB_OVERRIDE=yinjinrun-cs512-20260716-221823
++ export CLUSTER_N_WORKERS=63
++ CLUSTER_N_WORKERS=63
++ cd /Users/yinjinrun/random-thing/project/lab-workspace
++ source scripts/cluster/muxi.env
+++ export CLUSTER_PROFILE=muxi
+++ CLUSTER_PROFILE=muxi
+++ export CLUSTER_SSH_HOST=ais-cf3e61a5
+++ CLUSTER_SSH_HOST=ais-cf3e61a5
+++ [[ '' == \1 ]]
+++ export CLUSTER_KUBECONFIG=/Users/yinjinrun/.kube/config-vc-c550-h3c-test.yaml
+++ CLUSTER_KUBECONFIG=/Users/yinjinrun/.kube/config-vc-c550-h3c-test.yaml
+++ export KUBECONFIG=/Users/yinjinrun/.kube/config-vc-c550-h3c-test.yaml
+++ KUBECONFIG=/Users/yinjinrun/.kube/config-vc-c550-h3c-test.yaml
+++ export CLUSTER_EXEC_MODE=kubectl
+++ CLUSTER_EXEC_MODE=kubectl
+++ [[ kubectl == \k\u\b\e\c\t\l ]]
+++ export HTTPS_PROXY=http://127.0.0.1:7897
+++ HTTPS_PROXY=http://127.0.0.1:7897
+++ export HTTP_PROXY=http://127.0.0.1:7897
+++ HTTP_PROXY=http://127.0.0.1:7897
+++ export https_proxy=http://127.0.0.1:7897
+++ https_proxy=http://127.0.0.1:7897
+++ export http_proxy=http://127.0.0.1:7897
+++ http_proxy=http://127.0.0.1:7897
+++ export NO_PROXY=127.0.0.1,localhost
+++ NO_PROXY=127.0.0.1,localhost
+++ export no_proxy=127.0.0.1,localhost
+++ no_proxy=127.0.0.1,localhost
+++ unset ALL_PROXY all_proxy
+++ export CLUSTER_JOB=yinjinrun-cs512-20260716-221823
+++ CLUSTER_JOB=yinjinrun-cs512-20260716-221823
+++ export CLUSTER_POD=yinjinrun-cs512-20260716-221823-master-0
+++ CLUSTER_POD=yinjinrun-cs512-20260716-221823-master-0
+++ export AFS_ROOT=/afs-a3-weight-share
+++ AFS_ROOT=/afs-a3-weight-share
+++ export AFS_USER=yinjinrun.p
+++ AFS_USER=yinjinrun.p
+++ export AFS_HOME=/afs-a3-weight-share/yinjinrun.p
+++ AFS_HOME=/afs-a3-weight-share/yinjinrun.p
+++ export AFS_WORKSPACE=/afs-a3-weight-share/yinjinrun.p/lab-workspace
+++ AFS_WORKSPACE=/afs-a3-weight-share/yinjinrun.p/lab-workspace
+++ export AFS_CS=/afs-a3-weight-share/yinjinrun.p/lab-workspace/projects/CARD_SCREEN
+++ AFS_CS=/afs-a3-weight-share/yinjinrun.p/lab-workspace/projects/CARD_SCREEN
+++ export AFS_RESULTS=/afs-a3-weight-share/yinjinrun.p/results
+++ AFS_RESULTS=/afs-a3-weight-share/yinjinrun.p/results
+++ export SHARED_CS_READONLY=/afs-a3-weight-share/yushan/CARD_SCREEN
+++ SHARED_CS_READONLY=/afs-a3-weight-share/yushan/CARD_SCREEN
+++ export DEVICES_PER_NODE=8
+++ DEVICES_PER_NODE=8
+++ export CLUSTER_N_WORKERS=63
+++ CLUSTER_N_WORKERS=63
+++ export CLUSTER_FANOUT_PARALLEL=16
+++ CLUSTER_FANOUT_PARALLEL=16
+++ export NCCL_SOCKET_IFNAME=eth0
+++ NCCL_SOCKET_IFNAME=eth0
+++ export MCCL_SOCKET_IFNAME=eth0
+++ MCCL_SOCKET_IFNAME=eth0
+++ export GLOO_SOCKET_IFNAME=eth0
+++ GLOO_SOCKET_IFNAME=eth0
+++ export NCCL_IB_HCA=xscale_0,xscale_1,xscale_2,xscale_3
+++ NCCL_IB_HCA=xscale_0,xscale_1,xscale_2,xscale_3
+++ export MCCL_IB_HCA=xscale_0,xscale_1,xscale_2,xscale_3
+++ MCCL_IB_HCA=xscale_0,xscale_1,xscale_2,xscale_3
+++ export NCCL_IB_GID_INDEX=5
+++ NCCL_IB_GID_INDEX=5
+++ export MCCL_IB_GID_INDEX=5
+++ MCCL_IB_GID_INDEX=5
+++ export MCCL_IB_TC=128
+++ MCCL_IB_TC=128
+++ export MCCL_ENABLE_VSWITCH=1
+++ MCCL_ENABLE_VSWITCH=1
+++ export MCCL_PCIE_BUFFER_MODE=0
+++ MCCL_PCIE_BUFFER_MODE=0
++ source scripts/cluster/job_helpers.sh
+++ set -euo pipefail
+++ CLUSTER_SSH_HOST=ais-cf3e61a5
+++ CLUSTER_JOB=yinjinrun-cs512-20260716-221823
+++ CLUSTER_POD=yinjinrun-cs512-20260716-221823-master-0
+++ CLUSTER_IMAGE=registry2.d.pjlab.org.cn/ccr-yangxiaolei/mindspeed-llm:openeuler22.03-mindspeed-llm-2.3.0-a3-arm
+++ AFS_ROOT=/afs-a3-weight-share
+++ AFS_USER=yinjinrun.p
+++ AFS_HOME=/afs-a3-weight-share/yinjinrun.p
+++ AFS_WORKSPACE=/afs-a3-weight-share/yinjinrun.p/lab-workspace
+++ AFS_RESULTS=/afs-a3-weight-share/yinjinrun.p/results
+++++ dirname scripts/cluster/job_helpers.sh
++++ cd scripts/cluster
++++ pwd
+++ _JH_DIR=/Users/yinjinrun/random-thing/project/lab-workspace/scripts/cluster
+++ source /Users/yinjinrun/random-thing/project/lab-workspace/scripts/cluster/afs_guard.sh
+++ unset _JH_DIR
+++ CLUSTER_KUBECONFIG=/Users/yinjinrun/.kube/config-vc-c550-h3c-test.yaml
+++ CLUSTER_EXEC_MODE=kubectl
+++ DEVICES_PER_NODE=8
+++ CLUSTER_N_WORKERS=63
+++ CLUSTER_FANOUT_PARALLEL=16
+++ [[ scripts/cluster/job_helpers.sh == \b\a\s\h ]]
++ export CLUSTER_POD=yinjinrun-cs512-20260716-221823-master-0
++ CLUSTER_POD=yinjinrun-cs512-20260716-221823-master-0
+++ kubectl get pod yinjinrun-cs512-20260716-221823-master-0 -o 'jsonpath={.status.podIP}'
++ export MASTER_ADDR=10.120.19.4
++ MASTER_ADDR=10.120.19.4
++ export AFS_OUT=/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-rerun-20260717_103913
++ AFS_OUT=/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-rerun-20260717_103913
++ export LOG_DIR=/Users/yinjinrun/random-thing/logs/muxi-ib-rerun-20260717_103913/comm
++ LOG_DIR=/Users/yinjinrun/random-thing/logs/muxi-ib-rerun-20260717_103913/comm
++ export OPS=all_reduce SIZES=256M
++ OPS=all_reduce
++ SIZES=256M
+++ date -Iseconds
++ echo START 2026-07-17T11:55:19+08:00 MASTER=10.120.19.4
+START 2026-07-17T11:55:19+08:00 MASTER=10.120.19.4
++ OPS=all_reduce
++ SIZES=256M
++ bash scripts/cluster/fire_nccl_scale_muxi.sh 512 29772
+FIRE scale=512 nnodes=64 port=29772 out=/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-rerun-20260717_103913/scale_512.jsonl
+  fired node_rank=0 pod=yinjinrun-cs512-20260716-221823-master-0 -> 1736 /tmp/run_nccl_scale_512_node_0.sh STARTED 34194 34179 bash -lc setsid nohup bash /tmp/run_nccl_scale_512_node_0.sh </dev/null >/dev/null 2>&1 & echo STARTED $!; sleep 2; pgrep -af torchrun | head -3 34198 /opt/conda/bin/python3.12 /opt/conda/bin/torchrun --nnodes=64 --node_rank=0 --nproc_per_node=8 --master_addr=10.120.19.4 --master_port=29772 /tmp/nccl_torch_bench.py --ops all_reduce --sizes 256M --out /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-rerun-20260717_103913/scale_512.jsonl 

@@ -1,0 +1,12 @@
+hca_id:	xscale_0
+			state:			PORT_ACTIVE (4)
+			link_layer:		Ethernet
+hca_id:	xscale_1
+			state:			PORT_ACTIVE (4)
+			link_layer:		Ethernet
+hca_id:	xscale_2
+			state:			PORT_ACTIVE (4)
+			link_layer:		Ethernet
+hca_id:	xscale_3
+			state:			PORT_ACTIVE (4)
+			link_layer:		Ethernet

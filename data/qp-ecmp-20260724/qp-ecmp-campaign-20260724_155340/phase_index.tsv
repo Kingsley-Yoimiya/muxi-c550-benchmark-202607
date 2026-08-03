@@ -1,0 +1,3 @@
+ar256	qp-ecmp-ar256-20260724_155340	all_reduce	rc=4	elapsed=34s
+ar512	qp-ecmp-ar512-20260724_155434	all_reduce	rc=4	elapsed=38s
+ic256	qp-ecmp-ic256-20260724_155532	incast	rc=1	elapsed=17s

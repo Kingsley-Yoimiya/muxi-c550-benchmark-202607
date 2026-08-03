@@ -1,0 +1,34 @@
+W0724 16:33:58.466000 9357 site-packages/torch/distributed/run.py:792] 
+W0724 16:33:58.466000 9357 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:33:58.466000 9357 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:33:58.466000 9357 site-packages/torch/distributed/run.py:792] *****************************************
+GPU_MAPPING rank=194 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-12:9442:9442 [2] MCCL INFO /root/mxlog/mccl/mccl.9442.2026_07_24_16_34_11.log
+GPU_MAPPING rank=193 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=198 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=195 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=192 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=196 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-12:9446:9446 [6] MCCL INFO /root/mxlog/mccl/mccl.9446.2026_07_24_16_34_12.log
+muxi-eval-copy-worker-12:9443:9443 [3] MCCL INFO /root/mxlog/mccl/mccl.9443.2026_07_24_16_34_12.log
+muxi-eval-copy-worker-12:9441:9441 [1] MCCL INFO /root/mxlog/mccl/mccl.9441.2026_07_24_16_34_12.log
+muxi-eval-copy-worker-12:9440:9440 [0] MCCL INFO /root/mxlog/mccl/mccl.9440.2026_07_24_16_34_12.log
+muxi-eval-copy-worker-12:9444:9444 [4] MCCL INFO /root/mxlog/mccl/mccl.9444.2026_07_24_16_34_12.log
+GPU_MAPPING rank=197 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-12:9445:9445 [5] MCCL INFO /root/mxlog/mccl/mccl.9445.2026_07_24_16_34_13.log
+GPU_MAPPING rank=199 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-12:9447:9447 [7] MCCL INFO /root/mxlog/mccl/mccl.9447.2026_07_24_16_34_13.log
+rank194 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp32/rep1/ranks/scale.rank194.jsonl (1 lines)
+rank192 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp32/rep1/ranks/scale.rank192.jsonl (1 lines)
+rank196 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp32/rep1/ranks/scale.rank196.jsonl (1 lines)
+rank193 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp32/rep1/ranks/scale.rank193.jsonl (1 lines)
+rank195 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp32/rep1/ranks/scale.rank195.jsonl (1 lines)
+rank199 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp32/rep1/ranks/scale.rank199.jsonl (1 lines)
+rank197 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp32/rep1/ranks/scale.rank197.jsonl (1 lines)
+rank198 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp32/rep1/ranks/scale.rank198.jsonl (1 lines)
+
+muxi-eval-copy-worker-12:9440:9601 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.28.221<51677> failed : Connection reset by peer
+
+muxi-eval-copy-worker-12:9444:9600 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.28.221<51677> failed : Connection reset by peer
+
+muxi-eval-copy-worker-12:9443:9597 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.28.221<35149> failed : Connection reset by peer

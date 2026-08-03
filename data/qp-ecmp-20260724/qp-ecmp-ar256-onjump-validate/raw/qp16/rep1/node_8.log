@@ -1,0 +1,40 @@
+W0724 16:33:12.271000 8173 site-packages/torch/distributed/run.py:792] 
+W0724 16:33:12.271000 8173 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:33:12.271000 8173 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:33:12.271000 8173 site-packages/torch/distributed/run.py:792] *****************************************
+GPU_MAPPING rank=67 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:8259:8259 [3] MCCL INFO /root/mxlog/mccl/mccl.8259.2026_07_24_16_33_21.log
+GPU_MAPPING rank=70 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:8262:8262 [6] MCCL INFO /root/mxlog/mccl/mccl.8262.2026_07_24_16_33_21.log
+GPU_MAPPING rank=64 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:8256:8256 [0] MCCL INFO /root/mxlog/mccl/mccl.8256.2026_07_24_16_33_22.log
+GPU_MAPPING rank=71 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:8263:8263 [7] MCCL INFO /root/mxlog/mccl/mccl.8263.2026_07_24_16_33_22.log
+GPU_MAPPING rank=68 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:8260:8260 [4] MCCL INFO /root/mxlog/mccl/mccl.8260.2026_07_24_16_33_22.log
+GPU_MAPPING rank=66 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:8258:8258 [2] MCCL INFO /root/mxlog/mccl/mccl.8258.2026_07_24_16_33_22.log
+GPU_MAPPING rank=69 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:8261:8261 [5] MCCL INFO /root/mxlog/mccl/mccl.8261.2026_07_24_16_33_23.log
+GPU_MAPPING rank=65 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-105:8257:8257 [1] MCCL INFO /root/mxlog/mccl/mccl.8257.2026_07_24_16_33_23.log
+rank70 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank70.jsonl (1 lines)
+rank71 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank71.jsonl (1 lines)rank66 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank66.jsonl (1 lines)
+
+rank64 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank64.jsonl (1 lines)
+rank65 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank65.jsonl (1 lines)
+rank68 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank68.jsonl (1 lines)
+rank69 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank69.jsonl (1 lines)
+rank67 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank67.jsonl (1 lines)
+
+muxi-eval-copy-worker-105:8263:8417 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.181<33237> failed : Connection reset by peer
+
+muxi-eval-copy-worker-105:8258:8411 [32655] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.28.221<55429> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:8263:8417 [32569] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.181<33237> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:8258:8411 [32655] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.28.221<55429> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:8263:8417 [32569] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.181<33237> failed : Software caused connection abort
+
+muxi-eval-copy-worker-105:8260:8415 [32745] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.166<52593> failed : Software caused connection abort

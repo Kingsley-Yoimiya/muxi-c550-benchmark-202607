@@ -1,0 +1,1 @@
+{"record": "nccl_incast", "backend": "nccl", "role": "send", "root": 0, "n_senders": 15, "nbytes": 16777216, "avg_s": 0.0059467858945329985, "sender_bw_GBps": 2.821224153273054, "p50_s": 0.006313539110124111, "p99_s": 0.006483158096671104, "world_size": 16, "host": "muxi-eval-copy-worker-0", "local_rank": 5, "rank": 13}

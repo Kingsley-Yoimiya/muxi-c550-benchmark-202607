@@ -1,0 +1,2 @@
+STARTED_6150
+      00:03 python -u screen.py --device all --config config.constitution128.yaml --sdc-rounds 5 --gemm-n 8192 --sustained-s 30 --no-require-idle --out /afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-constitution512/constitution512.jsonl --no-plot

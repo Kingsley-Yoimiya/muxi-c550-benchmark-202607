@@ -1,0 +1,8 @@
+w8 n=8 med=258.587 keep%=100.0
+w16 n=16 med=78.006 keep%=30.2
+w32 n=32 med=55.996 keep%=21.7
+w64 n=64 med=37.990 keep%=14.7
+w128 n=128 med=32.988 keep%=12.8
+w256 n=256 med=13.043 keep%=5.0
+w512 n=512 med=7.643 keep%=3.0
+WROTE RERUN_SUMMARY.json

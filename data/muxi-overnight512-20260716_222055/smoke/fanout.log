@@ -1,0 +1,33 @@
+==> PROFILE=muxi KUBECONFIG=/Users/yinjinrun/.kube/config-vc-c550-h3c-test.yaml
+==> JOB=yinjinrun-cs512-20260716-221823 MODE=all PARALLEL=16
+==> AFS_CS=/afs-a3-weight-share/yinjinrun.p/lab-workspace/projects/CARD_SCREEN
+==> AFS_OUT_DIR=/afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-smoke512
+==> LOG_DIR=/Users/yinjinrun/random-thing/logs/muxi-overnight512-20260716_222055/smoke
+==> SDC_ROUNDS=3 GEMM_N=4096 SUSTAINED_S=10
+==> pods (64): yinjinrun-cs512-20260716-221823-master-0 yinjinrun-cs512-20260716-221823-worker-0 yinjinrun-cs512-20260716-221823-worker-1 yinjinrun-cs512-20260716-221823-worker-10 yinjinrun-cs512-20260716-221823-worker-11 yinjinrun-cs512-20260716-221823-worker-12 yinjinrun-cs512-20260716-221823-worker-13 yinjinrun-cs512-20260716-221823-worker-14 yinjinrun-cs512-20260716-221823-worker-15 yinjinrun-cs512-20260716-221823-worker-16 yinjinrun-cs512-20260716-221823-worker-17 yinjinrun-cs512-20260716-221823-worker-18 yinjinrun-cs512-20260716-221823-worker-19 yinjinrun-cs512-20260716-221823-worker-2 yinjinrun-cs512-20260716-221823-worker-20 yinjinrun-cs512-20260716-221823-worker-21 yinjinrun-cs512-20260716-221823-worker-22 yinjinrun-cs512-20260716-221823-worker-23 yinjinrun-cs512-20260716-221823-worker-24 yinjinrun-cs512-20260716-221823-worker-25 yinjinrun-cs512-20260716-221823-worker-26 yinjinrun-cs512-20260716-221823-worker-27 yinjinrun-cs512-20260716-221823-worker-28 yinjinrun-cs512-20260716-221823-worker-29 yinjinrun-cs512-20260716-221823-worker-3 yinjinrun-cs512-20260716-221823-worker-30 yinjinrun-cs512-20260716-221823-worker-31 yinjinrun-cs512-20260716-221823-worker-32 yinjinrun-cs512-20260716-221823-worker-33 yinjinrun-cs512-20260716-221823-worker-34 yinjinrun-cs512-20260716-221823-worker-35 yinjinrun-cs512-20260716-221823-worker-36 yinjinrun-cs512-20260716-221823-worker-37 yinjinrun-cs512-20260716-221823-worker-38 yinjinrun-cs512-20260716-221823-worker-39 yinjinrun-cs512-20260716-221823-worker-4 yinjinrun-cs512-20260716-221823-worker-40 yinjinrun-cs512-20260716-221823-worker-41 yinjinrun-cs512-20260716-221823-worker-42 yinjinrun-cs512-20260716-221823-worker-43 yinjinrun-cs512-20260716-221823-worker-44 yinjinrun-cs512-20260716-221823-worker-45 yinjinrun-cs512-20260716-221823-worker-46 yinjinrun-cs512-20260716-221823-worker-47 yinjinrun-cs512-20260716-221823-worker-48 yinjinrun-cs512-20260716-221823-worker-49 yinjinrun-cs512-20260716-221823-worker-5 yinjinrun-cs512-20260716-221823-worker-50 yinjinrun-cs512-20260716-221823-worker-51 yinjinrun-cs512-20260716-221823-worker-52 yinjinrun-cs512-20260716-221823-worker-53 yinjinrun-cs512-20260716-221823-worker-54 yinjinrun-cs512-20260716-221823-worker-55 yinjinrun-cs512-20260716-221823-worker-56 yinjinrun-cs512-20260716-221823-worker-57 yinjinrun-cs512-20260716-221823-worker-58 yinjinrun-cs512-20260716-221823-worker-59 yinjinrun-cs512-20260716-221823-worker-6 yinjinrun-cs512-20260716-221823-worker-60 yinjinrun-cs512-20260716-221823-worker-61 yinjinrun-cs512-20260716-221823-worker-62 yinjinrun-cs512-20260716-221823-worker-7 yinjinrun-cs512-20260716-221823-worker-8 yinjinrun-cs512-20260716-221823-worker-9
+torch 2.6.0+metax3.3.0.2 ndev 8 MetaX C550-PL
+/opt/mxdriver/bin/mx-smi
+mx-smi  version: 2.2.9
+
+=================== MetaX System Management Interface Log ===================
+Timestamp                                         : Thu Jul 16 22:21:08 2026
+
+Attached GPUs                                     : 8
++---------------------------------------------------------------------------------+
+| MX-SMI 2.2.9                       Kernel Mode Driver Version: 3.4.24           |
+==> start yinjinrun-cs512-20260716-221823-master-0
+==> start yinjinrun-cs512-20260716-221823-worker-0
+==> start yinjinrun-cs512-20260716-221823-worker-1
+==> start yinjinrun-cs512-20260716-221823-worker-10
+==> start yinjinrun-cs512-20260716-221823-worker-12
+==> start yinjinrun-cs512-20260716-221823-worker-11
+==> start yinjinrun-cs512-20260716-221823-worker-13
+==> start yinjinrun-cs512-20260716-221823-worker-14
+==> start yinjinrun-cs512-20260716-221823-worker-15
+==> start yinjinrun-cs512-20260716-221823-worker-16
+==> start yinjinrun-cs512-20260716-221823-worker-18
+==> start yinjinrun-cs512-20260716-221823-worker-17
+==> start yinjinrun-cs512-20260716-221823-worker-19
+==> start yinjinrun-cs512-20260716-221823-worker-20
+==> start yinjinrun-cs512-20260716-221823-worker-21
+==> start yinjinrun-cs512-20260716-221823-worker-2

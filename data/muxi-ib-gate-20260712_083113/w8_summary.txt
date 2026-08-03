@@ -1,0 +1,32 @@
+n 128 keys ['alg_bw_GBps', 'avg_s', 'backend', 'bus_bw_GBps', 'dtype', 'host', 'local_rank', 'nbytes', 'op', 'rank', 'record', 'world_size']
+256M rows 32
+all_reduce 268435456 None world 8
+all_gather 268435456 None world 8
+reduce_scatter 268435456 None world 8
+broadcast 268435456 None world 8
+all_reduce 268435456 None world 8
+all_gather 268435456 None world 8
+reduce_scatter 268435456 None world 8
+broadcast 268435456 None world 8
+all_reduce 268435456 None world 8
+all_gather 268435456 None world 8
+reduce_scatter 268435456 None world 8
+broadcast 268435456 None world 8
+AR256 median None n 0 all []
+W0712 08:31:23.043000 58803 site-packages/torch/distributed/run.py:792] 
+W0712 08:31:23.043000 58803 site-packages/torch/distributed/run.py:792] *****************************************
+W0712 08:31:23.043000 58803 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0712 08:31:23.043000 58803 site-packages/torch/distributed/run.py:792] *****************************************
+rank6 wrote /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_8.rank6.jsonl (16 lines)
+rank5 wrote /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_8.rank5.jsonl (16 lines)
+rank2 wrote /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_8.rank2.jsonl (16 lines)
+rank0 wrote /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_8.rank0.jsonl (16 lines)
+rank1 wrote /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_8.rank1.jsonl (16 lines)
+rank3 wrote /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_8.rank3.jsonl (16 lines)
+rank4 wrote /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_8.rank4.jsonl (16 lines)
+rank7 wrote /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_8.rank7.jsonl (16 lines)
+yushan-muxi-card-screen-128-cp-copy-master-0:58872:59008 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.180<34193> failed : Connection reset by peer
+yushan-muxi-card-screen-128-cp-copy-master-0:58872:59008 [32742] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.180<34193> failed : Software caused connection abort
+yushan-muxi-card-screen-128-cp-copy-master-0:58871:59010 [32733] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.180<41125> failed : Software caused connection abort
+yushan-muxi-card-screen-128-cp-copy-master-0:58870:59011 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.29.180<52837> failed : Connection reset by peer
+yushan-muxi-card-screen-128-cp-copy-master-0:58872:59008 [32742] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.180<34193> failed : Software caused connection abort

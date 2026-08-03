@@ -1,0 +1,6 @@
+NAME=metrics ATTEMPT=1 STARTED_AT=2026-07-19T11:54:33+08:00
+SOURCE=/Users/yinjinrun/random-thing/project/lab-workspace/scripts/cluster/nccl_torch_bench_metrics.py REMOTE=/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/code/nccl_torch_bench_metrics.py EXPECTED_SIZE=6564 EXPECTED_SHA256=3eb72ec4664d38db0ec7c67a64270aa9a450d7c2208bb57e389d422f41b7ce23
+UPLOAD_EXIT_CODE=0
+SIZE=6564
+SHA256=3eb72ec4664d38db0ec7c67a64270aa9a450d7c2208bb57e389d422f41b7ce23
+ENDED_AT=2026-07-19T11:54:36+08:00 EXIT_CODE=0 HASH_VERIFIED=1

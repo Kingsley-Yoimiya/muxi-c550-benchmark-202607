@@ -1,0 +1,51 @@
+=== D0 verbs ===
+hca_id:	xscale_0
+			state:			PORT_ACTIVE (4)
+			link_layer:		Ethernet
+hca_id:	xscale_1
+			state:			PORT_ACTIVE (4)
+			link_layer:		Ethernet
+hca_id:	xscale_2
+			state:			PORT_ACTIVE (4)
+			link_layer:		Ethernet
+hca_id:	xscale_3
+			state:			PORT_ACTIVE (4)
+			link_layer:		Ethernet
+=== ifaces ===
+lo [{'addr': '127.0.0.1', 'netmask': '255.0.0.0', 'peer': '127.0.0.1'}]
+net1 [{'addr': '172.23.168.87', 'netmask': '255.255.252.0', 'broadcast': '172.23.171.255'}]
+net2 [{'addr': '172.24.171.133', 'netmask': '255.255.252.0', 'broadcast': '172.24.171.255'}]
+net3 [{'addr': '172.25.170.245', 'netmask': '255.255.252.0', 'broadcast': '172.25.171.255'}]
+net4 [{'addr': '172.26.168.171', 'netmask': '255.255.252.0', 'broadcast': '172.26.171.255'}]
+eth0 [{'addr': '10.120.19.4', 'netmask': '255.255.240.0', 'broadcast': '10.120.31.255'}]
+=== env ===
+MCCL_ENABLE_VSWITCH=1
+MCCL_IB_GID_INDEX=5
+MCCL_IB_HCA=xscale_0,xscale_1,xscale_2,xscale_3
+MCCL_IB_TC=128
+MCCL_PCIE_BUFFER_MODE=0
+MCCL_SOCKET_IFNAME=eth0
+NCCL_IB_GID_INDEX=5
+NCCL_IB_HCA=xscale_0,xscale_1,xscale_2,xscale_3
+NCCL_SOCKET_IFNAME=eth0
+=== mx-smi topo ===
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  MX   = Connection traversing MetaXLink
+  ETH  = Connection traversing Eth
+  NA   = Connection type is unknown
+
+NIC Legend:
+
+  NIC0: xscale_0
+  NIC1: mlx5_0
+  NIC2: mlx5_1
+  NIC3: xscale_1
+  NIC4: mlx5_bond_0
+  NIC5: xscale_2
+  NIC6: xscale_3
+

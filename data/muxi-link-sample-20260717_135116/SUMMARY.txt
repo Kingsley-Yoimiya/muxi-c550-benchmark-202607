@@ -1,0 +1,39 @@
+16
+HOST=yinjinrun-cs512-20260716-221823-master-0
+TS=2026-07-17T13:51:44.062314
+=== ibv_devinfo xscale ===
+state:			PORT_ACTIVE (4) hca=xscale_0
+link_layer:		Ethernet hca=xscale_0
+state:			PORT_ACTIVE (4) hca=xscale_1
+link_layer:		Ethernet hca=xscale_1
+state:			PORT_ACTIVE (4) hca=xscale_2
+link_layer:		Ethernet hca=xscale_2
+state:			PORT_ACTIVE (4) hca=xscale_3
+link_layer:		Ethernet hca=xscale_3
+=== GID index 5 ===
+xscale_0 gid5=0000:0000:0000:0000:0000:ffff:ac17:a857
+xscale_1 gid5=0000:0000:0000:0000:0000:ffff:ac18:ab85
+xscale_2 gid5=0000:0000:0000:0000:0000:ffff:ac19:aaf5
+xscale_3 gid5=0000:0000:0000:0000:0000:ffff:ac1a:a8ab
+=== counters ===
+OK
+---
+files 16
+=== state ===
+16 state:			PORT_ACTIVE (4) hca=xscale_0
+16 state:			PORT_ACTIVE (4) hca=xscale_1
+16 state:			PORT_ACTIVE (4) hca=xscale_2
+16 state:			PORT_ACTIVE (4) hca=xscale_3
+=== rate ===
+=== gid5 ===
+1 0000:0000:0000:0000:0000:ffff:ac17:a857
+1 0000:0000:0000:0000:0000:ffff:ac18:ab85
+1 0000:0000:0000:0000:0000:ffff:ac19:aaf5
+1 0000:0000:0000:0000:0000:ffff:ac1a:a8ab
+1 0000:0000:0000:0000:0000:ffff:ac17:aa66
+1 0000:0000:0000:0000:0000:ffff:ac18:a975
+1 0000:0000:0000:0000:0000:ffff:ac19:a980
+1 0000:0000:0000:0000:0000:ffff:ac1a:aad2
+1 0000:0000:0000:0000:0000:ffff:ac17:a8bf
+1 0000:0000:0000:0000:0000:ffff:ac18:abc8
+ports 0 hard 0 xmit_wait_nz 0

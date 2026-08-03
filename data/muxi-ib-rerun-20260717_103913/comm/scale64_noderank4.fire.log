@@ -1,0 +1,4 @@
+1729 /tmp/run_nccl_scale_64_node_4.sh
+STARTED 13052
+13037 bash -lc setsid nohup bash /tmp/run_nccl_scale_64_node_4.sh </dev/null >/dev/null 2>&1 & echo STARTED $!; sleep 2; pgrep -af torchrun | head -3
+13056 /opt/conda/bin/python3.12 /opt/conda/bin/torchrun --nnodes=8 --node_rank=4 --nproc_per_node=8 --master_addr=10.120.19.4 --master_port=29742 /tmp/nccl_torch_bench.py --ops all_reduce --sizes 256M --out /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-rerun-20260717_103913/scale_64.jsonl

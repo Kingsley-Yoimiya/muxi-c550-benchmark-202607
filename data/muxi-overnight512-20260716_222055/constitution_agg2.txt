@@ -1,0 +1,11 @@
+/afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-constitution512/constitution512.cluster.json
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.node_0.done
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.node_0.log
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.node_1.done
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.node_1.log
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.node_2.done
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.node_2.log
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.node_3.done
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.node_3.log
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.rank0.jsonl
+/afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_32.rank1.jsonl

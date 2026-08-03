@@ -1,0 +1,36 @@
+W0724 16:33:12.192000 8221 site-packages/torch/distributed/run.py:792] 
+W0724 16:33:12.192000 8221 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:33:12.192000 8221 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:33:12.192000 8221 site-packages/torch/distributed/run.py:792] *****************************************
+GPU_MAPPING rank=25 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-100:8305:8305 [1] MCCL INFO /root/mxlog/mccl/mccl.8305.2026_07_24_16_33_29.log
+GPU_MAPPING rank=26 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-100:8306:8306 [2] MCCL INFO /root/mxlog/mccl/mccl.8306.2026_07_24_16_33_29.log
+GPU_MAPPING rank=30 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-100:8310:8310 [6] MCCL INFO /root/mxlog/mccl/mccl.8310.2026_07_24_16_33_30.log
+GPU_MAPPING rank=28 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-100:8308:8308 [4] MCCL INFO /root/mxlog/mccl/mccl.8308.2026_07_24_16_33_30.log
+GPU_MAPPING rank=24 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-100:8304:8304 [0] MCCL INFO /root/mxlog/mccl/mccl.8304.2026_07_24_16_33_30.log
+GPU_MAPPING rank=27 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-100:8307:8307 [3] MCCL INFO /root/mxlog/mccl/mccl.8307.2026_07_24_16_33_30.log
+GPU_MAPPING rank=29 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-100:8309:8309 [5] MCCL INFO /root/mxlog/mccl/mccl.8309.2026_07_24_16_33_31.log
+GPU_MAPPING rank=31 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-100:8311:8311 [7] MCCL INFO /root/mxlog/mccl/mccl.8311.2026_07_24_16_33_31.log
+rank24 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank24.jsonl (1 lines)
+rank28 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank28.jsonl (1 lines)
+rank31 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank31.jsonl (1 lines)
+rank26 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank26.jsonl (1 lines)
+rank25 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank25.jsonl (1 lines)
+rank27 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank27.jsonl (1 lines)
+rank29 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank29.jsonl (1 lines)
+rank30 wrote /tmp/qp-ecmp-ar256-20260724_082910/qp16/rep1/ranks/scale.rank30.jsonl (1 lines)
+
+muxi-eval-copy-worker-100:8304:8459 [32663] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.23.66<35761> failed : Software caused connection abort
+
+muxi-eval-copy-worker-100:8307:8466 [32678] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.22.250<58169> failed : Software caused connection abort
+
+muxi-eval-copy-worker-100:8307:8466 [32678] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.22.250<58169> failed : Software caused connection abort
+
+muxi-eval-copy-worker-100:8307:8466 [32678] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.22.250<58169> failed : Software caused connection abort

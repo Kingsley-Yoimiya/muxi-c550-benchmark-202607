@@ -1,0 +1,41 @@
+{
+  "run_dir": "results/muxi-mohe/muxi-card-stall-mid-20260731_195725",
+  "n_cards": 64,
+  "n_cards_with_stall": 4,
+  "total_stall_events": 15,
+  "total_card_sec": 76800.0,
+  "total_ops": 671821088,
+  "lambda_per_card_per_s": 0.0001953124974568685,
+  "lambda_per_card_per_min": 0.01171874984741211,
+  "ops_per_s_median": 8871.5,
+  "p_sync": 2.2015724224411713e-08,
+  "p_sync_one_in_N": 45422080.59143334,
+  "Lambda_cluster_per_s": 0.012499999837239584,
+  "stall_gap_ms_p50_across_hot_cards": 211.44506300333887,
+  "hot_cards_top10": [
+    {
+      "card_id": "yjr-fs64-h14412_dev6",
+      "n_stall_events": 8,
+      "rate_per_min": 0.4,
+      "gap_ms_p50": 213.46960100345314
+    },
+    {
+      "card_id": "yjr-fs64-h1444_dev6",
+      "n_stall_events": 3,
+      "rate_per_min": 0.15,
+      "gap_ms_p50": 207.36400713212788
+    },
+    {
+      "card_id": "yjr-fs64-h1442_dev3",
+      "n_stall_events": 2,
+      "rate_per_min": 0.1,
+      "gap_ms_p50": 209.4205250032246
+    },
+    {
+      "card_id": "yjr-fs64-h1447_dev3",
+      "n_stall_events": 2,
+      "rate_per_min": 0.1,
+      "gap_ms_p50": 220.45587794855237
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+=== w16 poll 1 2026-07-12T08:36:14+08:00 ===
+OK=0 FAIL=2 MISS=0
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+FAILED scale=16

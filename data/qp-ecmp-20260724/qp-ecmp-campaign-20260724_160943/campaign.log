@@ -1,0 +1,40 @@
+=== QP-ECMP CAMPAIGN qp-ecmp-campaign-20260724_160943 ===
+phases=1 2 3 4 include_incast=1 reps: ar256=3 ar512=5 ic=2
+结果根: /Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-campaign-20260724_160943
+开始: 2026-07-24T16:09:43+08:00
+
+########## 阶段 ar256: nnodes=32 mode=all_reduce arms=default,1,2,4,8,16,32 reps=3 ##########
+2026-07-24T16:09:43+08:00 START ar256 run_id=qp-ecmp-ar256-20260724_160943
+=== QP-ECMP DRIVER run_id=qp-ecmp-ar256-20260724_160943 world=256 nnodes=32 mode=all_reduce ===
+QP_ARMS=default,1,2,4,8,16,32 repeats=3 sizes=256M incast_sizes=16M debug=WARN
+job=muxi-eval-copy parallel=16 local_root=/Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-ar256-20260724_160943
+ssh 多路复用已建立: /tmp/qp-ecmp-cm-%r-%h.sock
+--- [1/5] 忙闲全扫 ---
+Running pod 总数=128
+STAGE_BEGIN stage=scan pods=128 parallel=16 max_attempts=2 at=2026-07-24T16:09:44+08:00
+STAGE_ATTEMPT stage=scan attempt=1 pending=128
+STAGE_ATTEMPT stage=scan attempt=2 pending=59
+STAGE_END stage=scan fail=muxi-eval-copy-worker-36:1 muxi-eval-copy-worker-41:1 muxi-eval-copy-worker-42:1 muxi-eval-copy-worker-45:1 muxi-eval-copy-worker-46:1 muxi-eval-copy-worker-47:1 muxi-eval-copy-worker-48:1 muxi-eval-copy-worker-49:1 muxi-eval-copy-worker-5:1 muxi-eval-copy-worker-50:1 muxi-eval-copy-worker-51:1 muxi-eval-copy-worker-52:1 muxi-eval-copy-worker-53:1 muxi-eval-copy-worker-54:1 muxi-eval-copy-worker-55:1 muxi-eval-copy-worker-56:1 muxi-eval-copy-worker-57:1 muxi-eval-copy-worker-58:1 muxi-eval-copy-worker-59:1 muxi-eval-copy-worker-6:1 muxi-eval-copy-worker-60:1 muxi-eval-copy-worker-61:1 muxi-eval-copy-worker-62:1 muxi-eval-copy-worker-63:1 muxi-eval-copy-worker-64:1 muxi-eval-copy-worker-65:1 muxi-eval-copy-worker-66:1 muxi-eval-copy-worker-67:1 muxi-eval-copy-worker-68:1 muxi-eval-copy-worker-69:1 muxi-eval-copy-worker-7:1 muxi-eval-copy-worker-70:1 muxi-eval-copy-worker-71:1 muxi-eval-copy-worker-72:1 muxi-eval-copy-worker-76:1 muxi-eval-copy-worker-77:1 muxi-eval-copy-worker-78:1 muxi-eval-copy-worker-79:1 muxi-eval-copy-worker-8:1 muxi-eval-copy-worker-80:1 muxi-eval-copy-worker-81:1 muxi-eval-copy-worker-82:1 muxi-eval-copy-worker-83:1 muxi-eval-copy-worker-84:1 muxi-eval-copy-worker-85:1 muxi-eval-copy-worker-87:1 muxi-eval-copy-worker-88:1 muxi-eval-copy-worker-89:1 muxi-eval-copy-worker-9:1 muxi-eval-copy-worker-90:1 muxi-eval-copy-worker-91:1 muxi-eval-copy-worker-92:1 muxi-eval-copy-worker-93:1 muxi-eval-copy-worker-94:1 muxi-eval-copy-worker-95:1 at=2026-07-24T16:10:04+08:00
+IDLE=72 BUSY/skip=56
+选中 32 台，rendezvous=muxi-eval-copy-worker-0 master_addr=muxi-eval-copy-worker-0.muxi-eval-copy
+--- [2/5] 打包 bundle 并上传跳板 ---
+bundle sha256=87452c0c81c582cf2cc1023af5ec6bbcac4cc1c5b616b252bb15e88b55c35fe1
+--- 上传 bundle 到 32 台 ---
+STAGE_BEGIN stage=upload pods=32 parallel=16 max_attempts=3 at=2026-07-24T16:10:07+08:00
+STAGE_ATTEMPT stage=upload attempt=1 pending=32
+STAGE_ATTEMPT stage=upload attempt=2 pending=29
+STAGE_ATTEMPT stage=upload attempt=3 pending=23
+STAGE_END stage=upload fail=muxi-eval-copy-worker-0:255 muxi-eval-copy-worker-10:255 muxi-eval-copy-worker-100:255 muxi-eval-copy-worker-102:255 muxi-eval-copy-worker-103:255 muxi-eval-copy-worker-105:255 muxi-eval-copy-worker-108:255 muxi-eval-copy-worker-109:255 muxi-eval-copy-worker-11:255 muxi-eval-copy-worker-110:255 muxi-eval-copy-worker-111:255 muxi-eval-copy-worker-112:255 muxi-eval-copy-worker-113:255 muxi-eval-copy-worker-114:255 muxi-eval-copy-worker-115:255 muxi-eval-copy-worker-116:255 muxi-eval-copy-worker-117:255 muxi-eval-copy-worker-12:255 muxi-eval-copy-worker-122:255 muxi-eval-copy-worker-124:255 at=2026-07-24T16:10:20+08:00
+FATAL: bundle 上传失败: muxi-eval-copy-worker-0:255 muxi-eval-copy-worker-10:255 muxi-eval-copy-worker-100:255 muxi-eval-copy-worker-102:255 muxi-eval-copy-worker-103:255 muxi-eval-copy-worker-105:255 muxi-eval-copy-worker-108:255 muxi-eval-copy-worker-109:255 muxi-eval-copy-worker-11:255 muxi-eval-copy-worker-110:255 muxi-eval-copy-worker-111:255 muxi-eval-copy-worker-112:255 muxi-eval-copy-worker-113:255 muxi-eval-copy-worker-114:255 muxi-eval-copy-worker-115:255 muxi-eval-copy-worker-116:255 muxi-eval-copy-worker-117:255 muxi-eval-copy-worker-12:255 muxi-eval-copy-worker-122:255 muxi-eval-copy-worker-124:255
+2026-07-24T16:10:21+08:00 END ar256 rc=4 elapsed=38s run_id=qp-ecmp-ar256-20260724_160943
+
+########## 阶段 ar512: nnodes=64 mode=all_reduce arms=1,4,16 reps=5 ##########
+2026-07-24T16:10:41+08:00 START ar512 run_id=qp-ecmp-ar512-20260724_161041
+=== QP-ECMP DRIVER run_id=qp-ecmp-ar512-20260724_161041 world=512 nnodes=64 mode=all_reduce ===
+QP_ARMS=1,4,16 repeats=5 sizes=256M incast_sizes=16M debug=WARN
+job=muxi-eval-copy parallel=16 local_root=/Users/yinjinrun/Codespace/myportal/results/muxi-h3c/qp-ecmp-ar512-20260724_161041
+ssh 多路复用已建立: /tmp/qp-ecmp-cm-%r-%h.sock
+--- [1/5] 忙闲全扫 ---
+Running pod 总数=128
+STAGE_BEGIN stage=scan pods=128 parallel=16 max_attempts=2 at=2026-07-24T16:10:42+08:00
+STAGE_ATTEMPT stage=scan attempt=1 pending=128

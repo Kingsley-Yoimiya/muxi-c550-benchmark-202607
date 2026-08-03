@@ -1,0 +1,17 @@
+Connection closed by 8.133.166.67 port 22
+Connection closed by UNKNOWN port 65535
+tar: This does not look like a tar archive
+tar: Exiting with failure status due to previous errors
+command terminated with exit code 2
+Error: exit status 2
+Usage:
+  vcctl pod exec <pod-name> [command] [flags]
+
+Flags:
+  -c, --container string   the container name
+  -h, --help               help for exec
+  -n, --namespace string   the namespace of the pod (default "default")
+  -i, --stdin              pass stdin to the container
+  -t, --tty                allocate a TTY for the container
+
+Error: exit status 2

@@ -1,0 +1,8 @@
+PHASE smoke poll
+==== RUN EXPECT_PODS=64 LOG_DIR=/Users/yinjinrun/random-thing/logs/muxi-overnight512-20260716_222055/smoke_durable POLL_SEC=60 POLL_MAX=90 ./scripts/cluster/poll_screen_durable_muxi.sh
+poll[1] expect=64 DONE=0 FAIL=0 LINES=43678
+==== RESTART 2026-07-16T22:30:17+08:00 ====
+[2026-07-16 22:30:17] PHASE wait smoke
+[2026-07-16 22:30:17] PHASE wait smoke
+[2026-07-16 22:30:19] wait /afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-smoke512 :: DONE=3 JSONL=35
+[2026-07-16 22:30:19] wait /afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-smoke512 :: DONE=3 JSONL=35

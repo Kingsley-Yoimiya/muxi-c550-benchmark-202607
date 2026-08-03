@@ -1,0 +1,40 @@
+W0724 16:00:39.588000 204 site-packages/torch/distributed/run.py:792] 
+W0724 16:00:39.588000 204 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:00:39.588000 204 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:00:39.588000 204 site-packages/torch/distributed/run.py:792] *****************************************
+GPU_MAPPING rank=234 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-124:300:300 [2] MCCL INFO /root/mxlog/mccl/mccl.300.2026_07_24_16_01_09.log
+GPU_MAPPING rank=235 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-124:301:301 [3] MCCL INFO /root/mxlog/mccl/mccl.301.2026_07_24_16_01_09.log
+GPU_MAPPING rank=239 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-124:305:305 [7] MCCL INFO /root/mxlog/mccl/mccl.305.2026_07_24_16_01_09.log
+GPU_MAPPING rank=233 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-124:299:299 [1] MCCL INFO /root/mxlog/mccl/mccl.299.2026_07_24_16_01_09.log
+GPU_MAPPING rank=237 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-124:303:303 [5] MCCL INFO /root/mxlog/mccl/mccl.303.2026_07_24_16_01_09.log
+GPU_MAPPING rank=236 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-124:302:302 [4] MCCL INFO /root/mxlog/mccl/mccl.302.2026_07_24_16_01_09.log
+GPU_MAPPING rank=238 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=232 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-124:304:304 [6] MCCL INFO /root/mxlog/mccl/mccl.304.2026_07_24_16_01_09.log
+muxi-eval-copy-worker-124:298:298 [0] MCCL INFO /root/mxlog/mccl/mccl.298.2026_07_24_16_01_09.log
+rank239 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank239.jsonl (1 lines)
+rank233 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank233.jsonl (1 lines)
+rank237 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank237.jsonl (1 lines)
+rank235 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank235.jsonl (1 lines)
+rank236 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank236.jsonl (1 lines)
+rank234 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank234.jsonl (1 lines)
+rank238 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank238.jsonl (1 lines)
+rank232 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank232.jsonl (1 lines)
+
+muxi-eval-copy-worker-124:299:450 [32583] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.24.24<33125> failed : Software caused connection abort
+
+muxi-eval-copy-worker-124:299:450 [32583] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.24.24<33125> failed : Software caused connection abort
+
+muxi-eval-copy-worker-124:298:455 [32714] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.23.253<55179> failed : Software caused connection abort
+
+muxi-eval-copy-worker-124:299:450 [32583] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.23.253<55179> failed : Software caused connection abort
+
+muxi-eval-copy-worker-124:299:450 [32583] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.24.24<33125> failed : Software caused connection abort
+
+muxi-eval-copy-worker-124:301:453 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.23.253<52367> failed : Connection reset by peer

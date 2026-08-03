@@ -1,0 +1,15 @@
+{
+  "tag": "muxi-card-stall-smoke-20260731_195522",
+  "mode": "smoke",
+  "platform": "muxi-c550",
+  "backend": "cuda",
+  "duration_s": 60,
+  "hole_ms": 200,
+  "window_sec": 1.0,
+  "nnodes": 8,
+  "nproc": 8,
+  "stamp": "20260731_195522",
+  "pods": ["yjr-fs64-h1441", "yjr-fs64-h1442", "yjr-fs64-h1443", "yjr-fs64-h1444", "yjr-fs64-h1447", "yjr-fs64-h1448", "yjr-fs64-h1449", "yjr-fs64-h14412"],
+  "pod_out_root": "/tmp/muxi-card-stall-smoke-20260731_195522",
+  "afs_out": "/afs-a3-weight-share/yinjinrun.p/results/muxi-card-stall-smoke-20260731_195522"
+}

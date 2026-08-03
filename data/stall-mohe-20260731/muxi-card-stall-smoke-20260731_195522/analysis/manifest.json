@@ -1,0 +1,40 @@
+{
+  "run_dir": "/Users/yinjinrun/Codespace/myportal/results/muxi-mohe/muxi-card-stall-smoke-20260731_195522",
+  "manifest": {
+    "tag": "muxi-card-stall-smoke-20260731_195522",
+    "mode": "smoke",
+    "platform": "muxi-c550",
+    "backend": "cuda",
+    "duration_s": 60,
+    "hole_ms": 200,
+    "window_sec": 1.0,
+    "nnodes": 8,
+    "nproc": 8,
+    "stamp": "20260731_195522",
+    "pods": [
+      "yjr-fs64-h1441",
+      "yjr-fs64-h1442",
+      "yjr-fs64-h1443",
+      "yjr-fs64-h1444",
+      "yjr-fs64-h1447",
+      "yjr-fs64-h1448",
+      "yjr-fs64-h1449",
+      "yjr-fs64-h14412"
+    ],
+    "pod_out_root": "/tmp/muxi-card-stall-smoke-20260731_195522",
+    "afs_out": "/afs-a3-weight-share/yinjinrun.p/results/muxi-card-stall-smoke-20260731_195522"
+  },
+  "p_target": 0.001,
+  "alpha_per_card": 0.05,
+  "n_cards": 64,
+  "n_pass": 63,
+  "n_suspect": 0,
+  "n_fail": 0,
+  "global_verdict": "PASS",
+  "sync_analysis": {
+    "max_cards_same_wall_sec": 1,
+    "burst_threshold": 8,
+    "burst_count": 0,
+    "top_bursts": []
+  }
+}

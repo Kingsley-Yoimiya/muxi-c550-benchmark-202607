@@ -1,0 +1,40 @@
+W0724 16:00:40.010000 230 site-packages/torch/distributed/run.py:792] 
+W0724 16:00:40.010000 230 site-packages/torch/distributed/run.py:792] *****************************************
+W0724 16:00:40.010000 230 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0724 16:00:40.010000 230 site-packages/torch/distributed/run.py:792] *****************************************
+GPU_MAPPING rank=255 local_rank=7 physical_gpu=7 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=249 local_rank=1 physical_gpu=1 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=251 local_rank=3 physical_gpu=3 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=253 local_rank=5 physical_gpu=5 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=252 local_rank=4 physical_gpu=4 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=248 local_rank=0 physical_gpu=0 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=254 local_rank=6 physical_gpu=6 CUDA_VISIBLE_DEVICES=unset
+GPU_MAPPING rank=250 local_rank=2 physical_gpu=2 CUDA_VISIBLE_DEVICES=unset
+muxi-eval-copy-worker-126:331:331 [7] MCCL INFO /root/mxlog/mccl/mccl.331.2026_07_24_16_01_07.log
+muxi-eval-copy-worker-126:330:330 [6] MCCL INFO /root/mxlog/mccl/mccl.330.2026_07_24_16_01_07.log
+muxi-eval-copy-worker-126:329:329 [5] MCCL INFO muxi-eval-copy-worker-126:326:326 [2] MCCL INFO /root/mxlog/mccl/mccl.329.2026_07_24_16_01_07.log/root/mxlog/mccl/mccl.326.2026_07_24_16_01_07.log
+
+muxi-eval-copy-worker-126:327:327 [3] MCCL INFO /root/mxlog/mccl/mccl.327.2026_07_24_16_01_07.log
+muxi-eval-copy-worker-126:324:324 [0] MCCL INFO /root/mxlog/mccl/mccl.324.2026_07_24_16_01_07.log
+muxi-eval-copy-worker-126:325:325 [1] MCCL INFO /root/mxlog/mccl/mccl.325.2026_07_24_16_01_07.log
+muxi-eval-copy-worker-126:328:328 [4] MCCL INFO /root/mxlog/mccl/mccl.328.2026_07_24_16_01_07.log
+rank250 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank250.jsonl (1 lines)
+rank255 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank255.jsonl (1 lines)
+rank248 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank248.jsonl (1 lines)
+rank254 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank254.jsonl (1 lines)
+rank253 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank253.jsonl (1 lines)
+rank249 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank249.jsonl (1 lines)
+rank251 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank251.jsonl (1 lines)
+rank252 wrote /tmp/qp-ecmp-ar256-20260724_160010/qpdefault/rep1/ranks/scale.rank252.jsonl (1 lines)
+
+muxi-eval-copy-worker-126:324:478 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.24.208<33051> failed : Connection reset by peer
+
+muxi-eval-copy-worker-126:326:475 [32723] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.24.208<40707> failed : Software caused connection abort
+
+muxi-eval-copy-worker-126:325:480 [32653] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.24.208<40707> failed : Software caused connection abort
+
+muxi-eval-copy-worker-126:324:478 [32645] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.24.208<33051> failed : Software caused connection abort
+
+muxi-eval-copy-worker-126:326:475 [32723] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.24.208<48693> failed : Software caused connection abort
+
+muxi-eval-copy-worker-126:328:482 [32529] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.24.208<48693> failed : Software caused connection abort

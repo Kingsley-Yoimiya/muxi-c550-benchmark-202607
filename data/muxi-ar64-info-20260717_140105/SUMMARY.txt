@@ -1,0 +1,47 @@
+AR64 n=64 med=36.550
+HIT Using network count 8
+  yinjinrun-cs512-20260716-221823-master-0:39013:39087 [1] MCCL INFO Using network IB
+  yinjinrun-cs512-20260716-221823-master-0:39015:39082 [3] MCCL INFO Using network IB
+  yinjinrun-cs512-20260716-221823-master-0:39016:39084 [4] MCCL INFO Using network IB
+  yinjinrun-cs512-20260716-221823-master-0:39017:39085 [5] MCCL INFO Using network IB
+  yinjinrun-cs512-20260716-221823-master-0:39018:39086 [6] MCCL INFO Using network IB
+HIT NET/ count 72
+  yinjinrun-cs512-20260716-221823-master-0:39013:39087 [1] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.19.4<0>
+  yinjinrun-cs512-20260716-221823-master-0:39015:39082 [3] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.19.4<0>
+  yinjinrun-cs512-20260716-221823-master-0:39016:39084 [4] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.19.4<0>
+  yinjinrun-cs512-20260716-221823-master-0:39017:39085 [5] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.19.4<0>
+  yinjinrun-cs512-20260716-221823-master-0:39018:39086 [6] MCCL INFO NET/IB : Using [0]xscale_0:1/RoCE [1]xscale_1:1/RoCE [2]xscale_2:1/RoCE [3]xscale_3:1/RoCE [RO]; OOB eth0:10.120.19.4<0>
+HIT Channel count 552
+  yinjinrun-cs512-20260716-221823-master-0:39012:39079 [0] MCCL INFO Channel 00/32 :    0   7   6   5   4   3   2   1   8  15  14  13  12  11  10   9  16  23  22  21  20  19  18  17  24  31  30  29  28 
+  yinjinrun-cs512-20260716-221823-master-0:39012:39079 [0] MCCL INFO Channel 01/32 :    0   1   7   4   5   6   3  10   8   9  15  12  13  14  11  18  16  17  23  20  21  22  19  26  24  25  31  28  29 
+  yinjinrun-cs512-20260716-221823-master-0:39012:39079 [0] MCCL INFO Channel 02/32 :    0   6   7   5  12  10  11   9   8  14  15  13  20  18  19  17  16  22  23  21  28  26  27  25  24  30  31  29  36 
+  yinjinrun-cs512-20260716-221823-master-0:39012:39079 [0] MCCL INFO Channel 03/32 :    0   2   7  14  12   9  13  11   8  10  15  22  20  17  21  19  16  18  23  30  28  25  29  27  24  26  31  38  36 
+  yinjinrun-cs512-20260716-221823-master-0:39012:39079 [0] MCCL INFO Channel 04/32 :    0   7   6   5   4   3   2   1   8  15  14  13  12  11  10   9  16  23  22  21  20  19  18  17  24  31  30  29  28 
+HIT Algo count 0
+HIT Protocol count 0
+HIT IB/ count 64
+  yinjinrun-cs512-20260716-221823-master-0:39015:39910 [3] MCCL INFO Channel 05/0 : 3[66000] -> 11[66000] [send] via NET/IB/1/GDRDMA comm 0x55b0f0c2a5e0 nRanks 64
+  yinjinrun-cs512-20260716-221823-master-0:39015:39910 [3] MCCL INFO Channel 13/0 : 3[66000] -> 11[66000] [send] via NET/IB/1/GDRDMA comm 0x55b0f0c2a5e0 nRanks 64
+  yinjinrun-cs512-20260716-221823-master-0:39015:39910 [3] MCCL INFO Channel 21/0 : 3[66000] -> 11[66000] [send] via NET/IB/1/GDRDMA comm 0x55b0f0c2a5e0 nRanks 64
+  yinjinrun-cs512-20260716-221823-master-0:39015:39910 [3] MCCL INFO Channel 29/0 : 3[66000] -> 11[66000] [send] via NET/IB/1/GDRDMA comm 0x55b0f0c2a5e0 nRanks 64
+  yinjinrun-cs512-20260716-221823-master-0:39017:39941 [5] MCCL INFO Channel 06/0 : 5[a4000] -> 13[a4000] [send] via NET/IB/2/GDRDMA comm 0x558c5442c740 nRanks 64
+HIT Socket count 40
+  yinjinrun-cs512-20260716-221823-master-0:39012:39012 [0] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+  yinjinrun-cs512-20260716-221823-master-0:39012:39079 [0] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+  yinjinrun-cs512-20260716-221823-master-0:39015:39015 [3] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+  yinjinrun-cs512-20260716-221823-master-0:39015:39082 [3] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+  yinjinrun-cs512-20260716-221823-master-0:39016:39016 [4] MCCL INFO MCCL_SOCKET_IFNAME set by environment to eth0
+HIT xscale count 24
+  yinjinrun-cs512-20260716-221823-master-0:39012:39079 [0] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+  yinjinrun-cs512-20260716-221823-master-0:39015:39082 [3] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+  yinjinrun-cs512-20260716-221823-master-0:39014:39083 [2] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+  yinjinrun-cs512-20260716-221823-master-0:39016:39084 [4] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+  yinjinrun-cs512-20260716-221823-master-0:39017:39085 [5] MCCL INFO MCCL_IB_HCA set to xscale_0,xscale_1,xscale_2,xscale_3
+HIT tree count 16
+  yinjinrun-cs512-20260716-221823-master-0:39014:39083 [2] MCCL INFO Trees [0] 3/-1/-1->2->1 [1] 4/-1/-1->2->3 [2] 6/-1/-1->2->0 [3] 5/-1/-1->2->6 [4] 3/-1/-1->2->1 [5] 4/-1/-1->2->3 [6] 6/-1/-1->2->0 [
+  yinjinrun-cs512-20260716-221823-master-0:39017:39085 [5] MCCL INFO Trees [0] 6/-1/-1->5->4 [1] 7/-1/-1->5->0 [2] 4/37/-1->5->-1 [3] 0/-1/-1->5->2 [4] 6/-1/-1->5->4 [5] 7/-1/-1->5->0 [6] 4/-1/-1->5->13
+  yinjinrun-cs512-20260716-221823-master-0:39016:39084 [4] MCCL INFO Trees [0] 5/-1/-1->4->3 [1] 6/-1/-1->4->2 [2] 7/-1/-1->4->5 [3] -1/-1/-1->4->1 [4] 5/-1/-1->4->3 [5] 6/-1/-1->4->2 [6] 7/-1/-1->4->5 
+  yinjinrun-cs512-20260716-221823-master-0:39015:39082 [3] MCCL INFO Trees [0] 4/-1/-1->3->2 [1] 2/35/-1->3->-1 [2] -1/-1/-1->3->1 [3] 1/-1/-1->3->0 [4] 4/-1/-1->3->2 [5] 2/-1/-1->3->11 [6] -1/-1/-1->3-
+  yinjinrun-cs512-20260716-221823-master-0:39013:39087 [1] MCCL INFO Trees [0] 2/-1/-1->1->0 [1] -1/-1/-1->1->7 [2] 3/-1/-1->1->6 [3] 4/-1/-1->1->3 [4] 2/-1/-1->1->0 [5] -1/-1/-1->1->7 [6] 3/-1/-1->1->6
+HIT ring count 0
+HIT CollNet count 0

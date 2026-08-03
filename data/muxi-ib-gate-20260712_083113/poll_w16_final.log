@@ -1,0 +1,6 @@
+OK=2 FAIL=0 MISS=0
+
+yushan-muxi-card-screen-128-cp-copy-master-0:64477:64597 [32677] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.29.180<60465> failed : Software caused connection abort
+MERGED_16
+256 /afs-a3-weight-share/montyyin/results/muxi-ib-gate-20260712_083113/scale_16.jsonl
+COMPLETE scale=16

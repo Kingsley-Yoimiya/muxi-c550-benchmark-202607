@@ -1,0 +1,40 @@
+{
+  "run_dir": "/tmp/muxi-stall-results/muxi-card-stall-fast-20260731_122355",
+  "manifest": {
+    "tag": "muxi-card-stall-fast-20260731_122355",
+    "mode": "fast",
+    "platform": "muxi-c550",
+    "backend": "cuda",
+    "duration_s": 3600,
+    "hole_ms": 200,
+    "window_sec": 1.0,
+    "nnodes": 8,
+    "nproc": 8,
+    "stamp": "20260731_122355",
+    "pods": [
+      "yjr-fs64-h1441",
+      "yjr-fs64-h1442",
+      "yjr-fs64-h1443",
+      "yjr-fs64-h1444",
+      "yjr-fs64-h1447",
+      "yjr-fs64-h1448",
+      "yjr-fs64-h1449",
+      "yjr-fs64-h14412"
+    ],
+    "pod_out_root": "/tmp/muxi-card-stall-fast-20260731_122355",
+    "afs_out": "/afs-a3-weight-share/yinjinrun.p/results/muxi-card-stall-fast-20260731_122355"
+  },
+  "p_target": 0.001,
+  "alpha_per_card": 0.05,
+  "n_cards": 64,
+  "n_pass": 58,
+  "n_suspect": 0,
+  "n_fail": 6,
+  "global_verdict": "FAIL_SOME_CARDS",
+  "sync_analysis": {
+    "max_cards_same_wall_sec": 1,
+    "burst_threshold": 8,
+    "burst_count": 0,
+    "top_bursts": []
+  }
+}

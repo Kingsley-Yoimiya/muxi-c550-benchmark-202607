@@ -1,0 +1,2 @@
+STARTED_4260
+      00:04 python -u screen.py --device all --config config.phase1_sentinel.yaml --sdc-rounds 1 --gemm-n 4096 --sustained-s 8 --no-require-idle --out /afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-sentinel512/sentinel.jsonl --no-plot

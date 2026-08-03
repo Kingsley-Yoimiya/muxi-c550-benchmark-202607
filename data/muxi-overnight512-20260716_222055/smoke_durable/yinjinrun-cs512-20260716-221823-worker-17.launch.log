@@ -1,0 +1,2 @@
+STARTED_2138
+      00:04 python -u screen.py --device all --sdc-rounds 3 --gemm-n 4096 --sustained-s 10 --no-require-idle --out /afs-a3-weight-share/yinjinrun.p/results/card_screen-20260716_222055-muxi-smoke512/smoke.jsonl --no-plot

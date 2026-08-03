@@ -1,0 +1,2 @@
+[19:55:34.064][MCR][E]mc_device.cpp            :428 : Signal SIGUSR2 already has a custom handler, will not overwrite it!
+DONE yjr-fs64-h1443_dev5 windows=61 hits=0 p=0.000000 ops=524729 elapsed=60.0s

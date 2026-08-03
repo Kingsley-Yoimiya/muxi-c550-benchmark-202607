@@ -1,0 +1,412 @@
+HOST=yushan-muxi-card-screen-128-cp-copy-worker-12
+POD=yushan-muxi-card-screen-128-cp-copy-worker-12
+TS=2026-07-11T15:04:15
+=== mx-smi -L ===
+mx-smi  version: 2.2.9
+GPU#0    MXC550-PL   0000:48:00.0   Available (UUID: GPU-4a8d39c1-d191-55f3-0e3f-438b3bfb97cd)
+GPU#1    MXC550-PL   0000:49:00.0   Available (UUID: GPU-9bb845cc-4ba4-8969-3508-2734c5cc1333)
+GPU#2    MXC550-PL   0000:64:00.0   Available (UUID: GPU-f838472f-a471-8040-c888-b149ccdb80c0)
+GPU#3    MXC550-PL   0000:65:00.0   Available (UUID: GPU-a93443d5-db36-6226-73fc-9d17f56a36da)
+GPU#4    MXC550-PL   0000:c8:00.0   Available (UUID: GPU-985e8ed8-815b-3c96-6892-62a84b75a48a)
+GPU#5    MXC550-PL   0000:c9:00.0   Available (UUID: GPU-048258b7-857d-53d4-2c16-282167af2ddc)
+GPU#6    MXC550-PL   0000:e4:00.0   Available (UUID: GPU-e1dc3c22-ff9f-30e5-eb84-a4f6b919d0c7)
+GPU#7    MXC550-PL   0000:e5:00.0   Available (UUID: GPU-a5a44b79-b0d5-79c3-07cc-c5835017831d)
+
+=== mx-smi topo -t ===
+mx-smi  version: 2.2.9
+
+=================== MetaX System Management Interface Log ===================
+Timestamp                                         : Sat Jul 11 15:04:15 2026
+
+Attached GPUs                                     : 8
+Device topology tree
++-pci0000:40-+-40:03.1-+-41:00.0-+-42:05.0-+-48:00.0 GPU#0
+|                                \-42:06.0-+-49:00.0 GPU#1
++-pci0000:60-+-60:01.1-+-61:00.0-+-62:01.0-+-64:00.0 GPU#2
+|                                \-62:02.0-+-65:00.0 GPU#3
++-pci0000:c0-+-c0:03.1-+-c1:00.0-+-c2:05.0-+-c8:00.0 GPU#4
+|                                \-c2:06.0-+-c9:00.0 GPU#5
+\-pci0000:e0-+-e0:01.1-+-e1:00.0-+-e2:01.0-+-e4:00.0 GPU#6
+                                 \-e2:02.0-+-e5:00.0 GPU#7
+
+=== mx-smi topo -d ===
+mx-smi  version: 2.2.9
+
+=================== MetaX System Management Interface Log ===================
+Timestamp                                         : Sat Jul 11 15:04:15 2026
+
+Attached GPUs                                     : 8
+Device link distance matrix
+        GPU0    GPU1    GPU2    GPU3    GPU4    GPU5    GPU6    GPU7    
+GPU0    0       0       0       8       0       0       0       8       
+GPU1    0       0       0       0       0       0       8       8       
+GPU2    0       0       0       0       8       8       0       0       
+GPU3    8       0       0       0       8       0       0       0       
+GPU4    0       0       8       8       0       0       0       0       
+GPU5    0       0       8       0       0       0       8       0       
+GPU6    0       8       0       0       0       8       0       0       
+GPU7    8       8       0       0       0       0       0       0       
+
+=== mx-smi topo -m ===
+mx-smi  version: 2.2.9
+
+=================== MetaX System Management Interface Log ===================
+Timestamp                                         : Sat Jul 11 15:04:15 2026
+
+Attached GPUs                                     : 8
+Device link type matrix
+        GPU0    GPU1    GPU2    GPU3    GPU4    GPU5    GPU6    GPU7    Node Affinity  CPU Affinity
+GPU0    X       MX      MX      SYS     MX      MX      MX      SYS     2              16-23,80-87
+GPU1    MX      X       MX      MX      MX      MX      SYS     SYS     2              16-23,80-87
+GPU2    MX      MX      X       MX      SYS     SYS     MX      MX      3              24-31,88-95
+GPU3    SYS     MX      MX      X       SYS     MX      MX      MX      3              24-31,88-95
+GPU4    MX      MX      SYS     SYS     X       MX      MX      MX      6              48-55,112-119
+GPU5    MX      MX      SYS     MX      MX      X       SYS     MX      6              48-55,112-119
+GPU6    MX      SYS     MX      MX      MX      SYS     X       MX      7              56-63,120-127
+GPU7    SYS     SYS     MX      MX      MX      MX      MX      X       7              56-63,120-127
+
+Legend:
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  MX   = Connection traversing MetaXLink
+  ETH  = Connection traversing Eth
+  NA   = Connection type is unknown
+
+=== mx-smi topo -n ===
+mx-smi  version: 2.2.9
+
+=================== MetaX System Management Interface Log ===================
+Timestamp                                         : Sat Jul 11 15:04:15 2026
+
+Attached GPUs                                     : 8
+Device link type matrix
+        GPU0    GPU1    GPU2    GPU3    GPU4    GPU5    GPU6    GPU7    NIC0    NIC1    NIC2    NIC3    NIC4    NIC5    Node Affinity  CPU Affinity
+GPU0    X       MX      MX      SYS     MX      MX      MX      SYS     SYS     SYS     PIX     SYS     SYS     SYS     2              16-23,80-87
+GPU1    MX      X       MX      MX      MX      MX      SYS     SYS     SYS     SYS     PIX     SYS     SYS     SYS     2              16-23,80-87
+GPU2    MX      MX      X       MX      SYS     SYS     MX      MX      SYS     SYS     SYS     PIX     SYS     SYS     3              24-31,88-95
+GPU3    SYS     MX      MX      X       SYS     MX      MX      MX      SYS     SYS     SYS     PIX     SYS     SYS     3              24-31,88-95
+GPU4    MX      MX      SYS     SYS     X       MX      MX      MX      SYS     SYS     SYS     SYS     PIX     SYS     6              48-55,112-119
+GPU5    MX      MX      SYS     MX      MX      X       SYS     MX      SYS     SYS     SYS     SYS     PIX     SYS     6              48-55,112-119
+GPU6    MX      SYS     MX      MX      MX      SYS     X       MX      SYS     SYS     SYS     SYS     SYS     PIX     7              56-63,120-127
+GPU7    SYS     SYS     MX      MX      MX      MX      MX      X       SYS     SYS     SYS     SYS     SYS     PIX     7              56-63,120-127
+NIC0    SYS     SYS     SYS     SYS     SYS     SYS     SYS     SYS     X       PIX     SYS     SYS     SYS     SYS     
+NIC1    SYS     SYS     SYS     SYS     SYS     SYS     SYS     SYS     PIX     X       SYS     SYS     SYS     SYS     
+NIC2    PIX     PIX     SYS     SYS     SYS     SYS     SYS     SYS     SYS     SYS     X       SYS     SYS     SYS     
+NIC3    SYS     SYS     PIX     PIX     SYS     SYS     SYS     SYS     SYS     SYS     SYS     X       SYS     SYS     
+NIC4    SYS     SYS     SYS     SYS     PIX     PIX     SYS     SYS     SYS     SYS     SYS     SYS     X       SYS     
+NIC5    SYS     SYS     SYS     SYS     SYS     SYS     PIX     PIX     SYS     SYS     SYS     SYS     SYS     X       
+
+Legend:
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  MX   = Connection traversing MetaXLink
+  ETH  = Connection traversing Eth
+  NA   = Connection type is unknown
+
+NIC Legend:
+
+  NIC0: mlx5_0
+  NIC1: mlx5_1
+  NIC2: xscale_0
+  NIC3: xscale_1
+  NIC4: xscale_2
+  NIC5: xscale_3
+
+=== mx-smi --show-metaxlink-bandwidth ===
+mx-smi  version: 2.2.9
+
+=================== MetaX System Management Interface Log ===================
+Timestamp                                         : Sat Jul 11 15:04:15 2026
+
+Attached GPUs                                     : 8
+GPU#0  MXC550-PL  0000:48:00.0
+    MetaXLink RX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+    MetaXLink TX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+GPU#1  MXC550-PL  0000:49:00.0
+    MetaXLink RX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+    MetaXLink TX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+GPU#2  MXC550-PL  0000:64:00.0
+    MetaXLink RX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+    MetaXLink TX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+GPU#3  MXC550-PL  0000:65:00.0
+    MetaXLink RX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+    MetaXLink TX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+GPU#4  MXC550-PL  0000:c8:00.0
+    MetaXLink RX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+    MetaXLink TX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+GPU#5  MXC550-PL  0000:c9:00.0
+    MetaXLink RX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+    MetaXLink TX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+GPU#6  MXC550-PL  0000:e4:00.0
+    MetaXLink RX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+    MetaXLink TX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+GPU#7  MXC550-PL  0000:e5:00.0
+    MetaXLink RX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+    MetaXLink TX Bandwidth
+        metaxlink1                                : 0 MBytes/s
+        metaxlink2                                : 0 MBytes/s
+        metaxlink3                                : 0 MBytes/s
+        metaxlink4                                : 0 MBytes/s
+        metaxlink5                                : 0 MBytes/s
+        metaxlink6                                : 0 MBytes/s
+        metaxlink7                                : 0 MBytes/s
+
+End of Log
+=== mx-smi --show-pcie-bandwidth ===
+mx-smi  version: 2.2.9
+
+=================== MetaX System Management Interface Log ===================
+Timestamp                                         : Sat Jul 11 15:04:15 2026
+
+Attached GPUs                                     : 8
+GPU#0  MXC550-PL  0000:48:00.0
+    Pcie Bandwidth
+        RX                                        : 0 MBytes/s
+        TX                                        : 0 MBytes/s
+
+GPU#1  MXC550-PL  0000:49:00.0
+    Pcie Bandwidth
+        RX                                        : 0 MBytes/s
+        TX                                        : 0 MBytes/s
+
+GPU#2  MXC550-PL  0000:64:00.0
+    Pcie Bandwidth
+        RX                                        : 0 MBytes/s
+        TX                                        : 0 MBytes/s
+
+GPU#3  MXC550-PL  0000:65:00.0
+    Pcie Bandwidth
+        RX                                        : 0 MBytes/s
+        TX                                        : 0 MBytes/s
+
+GPU#4  MXC550-PL  0000:c8:00.0
+    Pcie Bandwidth
+        RX                                        : 0 MBytes/s
+        TX                                        : 0 MBytes/s
+
+GPU#5  MXC550-PL  0000:c9:00.0
+    Pcie Bandwidth
+        RX                                        : 0 MBytes/s
+        TX                                        : 0 MBytes/s
+
+GPU#6  MXC550-PL  0000:e4:00.0
+    Pcie Bandwidth
+        RX                                        : 0 MBytes/s
+        TX                                        : 0 MBytes/s
+
+GPU#7  MXC550-PL  0000:e5:00.0
+    Pcie Bandwidth
+        RX                                        : 0 MBytes/s
+        TX                                        : 0 MBytes/s
+
+End of Log
+=== net ifaces ===
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo: 22486968   55437    0    0    0     0          0         0 22486968   55437    0    0    0     0       0          0
+  net1: 20705054  397765    0    0    0     0          0      5451   660926   15361    0    0    0     0       0          0
+  net2: 20696180  397597    0    0    0     0          0      5414   660350   15351    0    0    0     0       0          0
+  net3: 20862552  400802    0    0    0     0          0      5342   659876   15344    0    0    0     0       0          0
+  net4: 20860966  400773    0    0    0     0          0      5315   659722   15341    0    0    0     0       0          0
+  eth0: 44652991000 9400299    0  220    0     0          0         0 44458796690 6591958    0    0    0     0       0          0
+=== ibv_devinfo (head) ===
+hca_id:	xscale_0
+	transport:			InfiniBand (0)
+	fw_ver:				v17.25.1621
+	node_guid:			5e6a:ecff:fe39:004c
+	sys_image_guid:			5c6a:ec30:0039:004c
+	vendor_id:			0x1f67
+	vendor_part_id:			4369
+	hw_ver:				0xA100000
+	phys_port_cnt:			1
+		port:	1
+			state:			PORT_ACTIVE (4)
+			max_mtu:		4096 (5)
+			active_mtu:		4096 (5)
+			sm_lid:			0
+			port_lid:		0
+			port_lmc:		0x00
+			link_layer:		Ethernet
+
+hca_id:	xscale_1
+	transport:			InfiniBand (0)
+	fw_ver:				v17.25.1621
+	node_guid:			5e6a:ecff:fe39:0015
+	sys_image_guid:			5c6a:ec30:0039:0015
+	vendor_id:			0x1f67
+	vendor_part_id:			4369
+	hw_ver:				0xA100000
+	phys_port_cnt:			1
+		port:	1
+			state:			PORT_ACTIVE (4)
+			max_mtu:		4096 (5)
+			active_mtu:		4096 (5)
+			sm_lid:			0
+			port_lid:		0
+			port_lmc:		0x00
+			link_layer:		Ethernet
+
+hca_id:	xscale_2
+	transport:			InfiniBand (0)
+	fw_ver:				v17.25.1621
+	node_guid:			5e6a:ecff:fe3f:a41a
+	sys_image_guid:			5c6a:ec30:003f:a41a
+	vendor_id:			0x1f67
+	vendor_part_id:			4369
+	hw_ver:				0xA100000
+	phys_port_cnt:			1
+		port:	1
+			state:			PORT_ACTIVE (4)
+			max_mtu:		4096 (5)
+			active_mtu:		4096 (5)
+			sm_lid:			0
+			port_lid:		0
+			port_lmc:		0x00
+			link_layer:		Ethernet
+
+hca_id:	xscale_3
+	transport:			InfiniBand (0)
+	fw_ver:				v17.25.1621
+	node_guid:			5e6a:ecff:fe39:004b
+	sys_image_guid:			5c6a:ec30:0039:004b
+	vendor_id:			0x1f67
+	vendor_part_id:			4369
+	hw_ver:				0xA100000
+	phys_port_cnt:			1
+		port:	1
+			state:			PORT_ACTIVE (4)
+			max_mtu:		4096 (5)
+			active_mtu:		4096 (5)
+			sm_lid:			0
+			port_lid:		0
+			port_lmc:		0x00
+			link_layer:		Ethernet
+

@@ -1,0 +1,4 @@
+serial agg=15.168 per=15.168 senders 15
+concurrent agg=24.230 per=1.615 senders 15
+per_sender keep%=10.6
+AFS /afs-a3-weight-share/yinjinrun.p/results/muxi-incast16-20260717_144048

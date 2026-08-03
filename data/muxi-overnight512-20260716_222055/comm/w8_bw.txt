@@ -1,0 +1,33 @@
+samples 0
+sample_keys ['alg_bw_GBps', 'avg_s', 'backend', 'bus_bw_GBps', 'dtype', 'host', 'local_rank', 'nbytes', 'op', 'rank', 'record', 'world_size']
+sample {'record': 'nccl_bench', 'backend': 'nccl', 'op': 'broadcast', 'world_size': 8, 'rank': 0, 'host': 'yinjinrun-cs512-20260716-221823-master-0', 'local_rank': 0, 'nbytes': 268435456, 'avg_s': 0.003715233155526221, 'alg_bw_GBps': 72.25265407655932, 'bus_bw_GBps': 72.25265407655932, 'dtype': 'fp32'}
+op=all_reduce world=8 size=1048576 avg_ms=0.547 alg=1.92 bus=3.36 GB/s
+op=all_gather world=8 size=1048576 avg_ms=0.573 alg=1.83 bus=1.60 GB/s
+op=reduce_scatter world=8 size=1048576 avg_ms=0.550 alg=1.91 bus=1.67 GB/s
+op=broadcast world=8 size=1048576 avg_ms=0.303 alg=3.46 bus=3.46 GB/s
+op=all_reduce world=8 size=16777216 avg_ms=0.683 alg=24.58 bus=43.02 GB/s
+op=all_gather world=8 size=16777216 avg_ms=0.705 alg=23.81 bus=20.83 GB/s
+op=reduce_scatter world=8 size=16777216 avg_ms=0.747 alg=22.47 bus=19.66 GB/s
+op=broadcast world=8 size=16777216 avg_ms=0.674 alg=24.88 bus=24.88 GB/s
+op=all_reduce world=8 size=67108864 avg_ms=0.909 alg=73.84 bus=129.21 GB/s
+op=all_gather world=8 size=67108864 avg_ms=2.778 alg=24.15 bus=21.14 GB/s
+op=reduce_scatter world=8 size=67108864 avg_ms=1.479 alg=45.37 bus=39.70 GB/s
+op=broadcast world=8 size=67108864 avg_ms=2.465 alg=27.23 bus=27.23 GB/s
+op=all_reduce world=8 size=268435456 avg_ms=3.700 alg=72.55 bus=126.97 GB/s
+op=all_gather world=8 size=268435456 avg_ms=4.312 alg=62.25 bus=54.47 GB/s
+op=reduce_scatter world=8 size=268435456 avg_ms=4.408 alg=60.90 bus=53.29 GB/s
+rank3 wrote /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_8.rank3.jsonl (16 lines)
+rank4 wrote /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_8.rank4.jsonl (16 lines)
+op=broadcast world=8 size=268435456 avg_ms=3.715 alg=72.25 bus=72.25 GB/s
+rank6 wrote /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_8.rank6.jsonl (16 lines)
+rank1 wrote /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_8.rank1.jsonl (16 lines)
+rank7 wrote /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_8.rank7.jsonl (16 lines)
+rank5 wrote /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_8.rank5.jsonl (16 lines)
+rank2 wrote /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_8.rank2.jsonl (16 lines)
+rank0 wrote /afs-a3-weight-share/yinjinrun.p/results/muxi-ib-gate-20260716_222055/scale_8.rank0.jsonl (16 lines)
+
+yinjinrun-cs512-20260716-221823-master-0:1091:2392 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.19.4<60637> failed : Connection reset by peer
+
+yinjinrun-cs512-20260716-221823-master-0:1086:2395 [0] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:40 MCCL WARN socketProgressOpt: Call to recv from 10.120.19.4<60637> failed : Connection reset by peer
+
+yinjinrun-cs512-20260716-221823-master-0:1090:2391 [32755] /workspace/out/Release/build/linux/x86_64/mccl/macaify/src/misc/socket.cc:608 MCCL WARN socketStartConnect: Connect to 10.120.19.4<51025> failed : Software caused connection abort

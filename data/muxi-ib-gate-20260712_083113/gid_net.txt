@@ -1,0 +1,30 @@
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo: 295325697  849266    0    0    0     0          0         0 295325697  849266    0    0    0     0       0          0
+  net1: 61014492 1021824    0    0    0     0          0     31208 10262594   51939    0    0    0     0       0          0
+  net2: 52598434 1009179    0    0    0     0          0     30989  1770768   39642    0    0    0     0       0          0
+  net3: 52451252 1006340    0    0    0     0          0     30872  1776172   39704    0    0    0     0       0          0
+  net4: 52456022 1006455    0    0    0     0          0     30646  2152690   40397    0    0    0     0       0          0
+  eth0: 205680190920 39527597    0 2326    0     0          0         0 240171147947 25552845    0    0    0     0       0          0
+=== GID xscale_0 ===
+/sys/class/infiniband/xscale_0/ports/1/gids/0 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/1 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/10 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/100 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/101 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/102 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/103 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/104 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/105 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/106 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/107 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/108 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/109 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/11 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/110 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/111 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/112 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/113 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/114 0000:0000:0000:0000:0000:0000:0000:0000
+/sys/class/infiniband/xscale_0/ports/1/gids/115 0000:0000:0000:0000:0000:0000:0000:0000
+=== env sample ===

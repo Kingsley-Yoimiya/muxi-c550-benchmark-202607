@@ -1,0 +1,17 @@
+{"t_offset_s": 290.2672, "window_idx": 290, "wall_sec": 1785500935, "gap_ms": 208.876, "kind": "cuda_op"}
+{"t_offset_s": 334.0374, "window_idx": 334, "wall_sec": 1785500979, "gap_ms": 203.082, "kind": "cuda_op"}
+{"t_offset_s": 410.0746, "window_idx": 410, "wall_sec": 1785501055, "gap_ms": 208.279, "kind": "cuda_op"}
+{"t_offset_s": 963.1026, "window_idx": 963, "wall_sec": 1785501608, "gap_ms": 272.272, "kind": "cuda_op"}
+{"t_offset_s": 1299.4228, "window_idx": 1299, "wall_sec": 1785501944, "gap_ms": 208.401, "kind": "cuda_op"}
+{"t_offset_s": 1598.9864, "window_idx": 1598, "wall_sec": 1785502244, "gap_ms": 256.051, "kind": "cuda_op"}
+{"t_offset_s": 1693.399, "window_idx": 1693, "wall_sec": 1785502338, "gap_ms": 200.655, "kind": "cuda_op"}
+{"t_offset_s": 1909.9755, "window_idx": 1909, "wall_sec": 1785502555, "gap_ms": 201.159, "kind": "cuda_op"}
+{"t_offset_s": 2552.8001, "window_idx": 2552, "wall_sec": 1785503197, "gap_ms": 213.723, "kind": "cuda_op"}
+{"t_offset_s": 2564.329, "window_idx": 2564, "wall_sec": 1785503209, "gap_ms": 222.694, "kind": "cuda_op"}
+{"t_offset_s": 2725.6081, "window_idx": 2725, "wall_sec": 1785503370, "gap_ms": 221.718, "kind": "cuda_op"}
+{"t_offset_s": 2727.9077, "window_idx": 2727, "wall_sec": 1785503373, "gap_ms": 213.301, "kind": "cuda_op"}
+{"t_offset_s": 3022.8156, "window_idx": 3022, "wall_sec": 1785503667, "gap_ms": 209.233, "kind": "cuda_op"}
+{"t_offset_s": 3032.0519, "window_idx": 3032, "wall_sec": 1785503677, "gap_ms": 233.457, "kind": "cuda_op"}
+{"t_offset_s": 3317.7289, "window_idx": 3317, "wall_sec": 1785503962, "gap_ms": 214.641, "kind": "cuda_op"}
+{"t_offset_s": 3511.2609, "window_idx": 3511, "wall_sec": 1785504156, "gap_ms": 206.551, "kind": "cuda_op"}
+{"t_offset_s": 3513.5632, "window_idx": 3513, "wall_sec": 1785504158, "gap_ms": 208.861, "kind": "cuda_op"}

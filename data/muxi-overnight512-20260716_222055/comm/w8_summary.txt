@@ -1,0 +1,15 @@
+exists False size 0
+ar256 bus_bw samples 0 median None
+total 332
+drwxr-xr-x  2 root root 4096 Jul 16 22:23 .
+drwxr-xr-x 62 root root 8192 Jul 16 22:20 ..
+-rw-r--r--  1 root root    3 Jul 16 22:23 scale_8.node_0.done
+-rw-r--r--  1 root root 4523 Jul 16 22:23 scale_8.node_0.log
+-rw-r--r--  1 root root 4791 Jul 16 22:23 scale_8.rank0.jsonl
+-rw-r--r--  1 root root 4792 Jul 16 22:23 scale_8.rank1.jsonl
+-rw-r--r--  1 root root 4788 Jul 16 22:23 scale_8.rank2.jsonl
+-rw-r--r--  1 root root 4785 Jul 16 22:23 scale_8.rank3.jsonl
+-rw-r--r--  1 root root 4799 Jul 16 22:23 scale_8.rank4.jsonl
+-rw-r--r--  1 root root 4799 Jul 16 22:23 scale_8.rank5.jsonl
+-rw-r--r--  1 root root 4789 Jul 16 22:23 scale_8.rank6.jsonl
+-rw-r--r--  1 root root 4790 Jul 16 22:23 scale_8.rank7.jsonl
